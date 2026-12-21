@@ -1,0 +1,134 @@
+{
+  "mosei768_unaligned_carat": {
+    "Core": {
+      "Micro": 56.743,
+      "Macro": 37.123,
+      "mAP": 41.388
+    },
+    "kNN": {
+      "Micro": 57.745,
+      "Macro": 38.422,
+      "mAP": 43.862
+    },
+    "Q0B": {
+      "Micro": 58.907,
+      "Macro": 42.796,
+      "mAP": 46.75
+    },
+    "Q0C": {
+      "Micro": 59.002,
+      "Macro": 44.101,
+      "mAP": 46.75
+    }
+  },
+  "mosei768_unaligned_lddu": {
+    "Core": {
+      "Micro": 56.76,
+      "Macro": 41.36,
+      "mAP": 42.703
+    },
+    "kNN": {
+      "Micro": 57.432,
+      "Macro": 42.129,
+      "mAP": 43.536
+    },
+    "Q0B": {
+      "Micro": 58.32,
+      "Macro": 43.643,
+      "mAP": 45.081
+    },
+    "Q0C": {
+      "Micro": 58.25,
+      "Macro": 44.08,
+      "mAP": 45.081
+    }
+  },
+  "mosei768_aligned_carat": {
+    "Core": {
+      "Micro": 56.975,
+      "Macro": 39.081,
+      "mAP": 42.374
+    },
+    "kNN": {
+      "Micro": 56.998,
+      "Macro": 38.752,
+      "mAP": 42.586
+    },
+    "Q0B": {
+      "Micro": 57.967,
+      "Macro": 40.783,
+      "mAP": 44.163
+    },
+    "Q0C": {
+      "Micro": 57.808,
+      "Macro": 42.866,
+      "mAP": 44.163
+    }
+  },
+  "mosei768_aligned_lddu": {
+    "Core": {
+      "Micro": 57.062,
+      "Macro": 43.664,
+      "mAP": 43.359
+    },
+    "kNN": {
+      "Micro": 57.384,
+      "Macro": 43.772,
+      "mAP": 43.595
+    },
+    "Q0B": {
+      "Micro": 57.93,
+      "Macro": 45.203,
+      "mAP": 44.612
+    },
+    "Q0C": {
+      "Micro": 57.754,
+      "Macro": 45.703,
+      "mAP": 44.612
+    }
+  },
+  "mosei768_unaligned_tailor": {
+    "Core": {
+      "Micro": 56.669,
+      "Macro": 41.261,
+      "mAP": 42.469
+    },
+    "kNN": {
+      "Micro": 57.191,
+      "Macro": 42.006,
+      "mAP": 43.067
+    },
+    "Q0B": {
+      "Micro": 58.745,
+      "Macro": 45.024,
+      "mAP": 46.265
+    },
+    "Q0C": {
+      "Micro": 58.535,
+      "Macro": 46.313,
+      "mAP": 46.265
+    }
+  },
+  "mosei768_aligned_tailor": {
+    "Core": {
+      "Micro": 56.725,
+      "Macro": 36.806,
+      "mAP": 41.043
+    },
+    "kNN": {
+      "Micro": 56.81,
+      "Macro": 36.895,
+      "mAP": 41.141
+    },
+    "Q0B": {
+      "Micro": 58.252,
+      "Macro": 39.73,
+      "mAP": 44.34
+    },
+    "Q0C": {
+      "Micro": 58.154,
+      "Macro": 41.196,
+      "mAP": 44.34
+    }
+  }
+}

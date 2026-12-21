@@ -1,0 +1,391 @@
+{
+  "hashes": {
+    "manifest": "24/24",
+    "lock1": "66/66",
+    "lock2": "5/5",
+    "lock1_order_ok": true,
+    "lock2_order_ok": true
+  },
+  "alphas": {
+    "mosei768_unaligned_carat": {
+      "D2_alpha": 0.17,
+      "D3_alpha": 0.15,
+      "D4_alpha": 0.06,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.15,
+      "D3_first_fail_alpha": 0.16
+    },
+    "mosei768_unaligned_lddu": {
+      "D2_alpha": 0.2,
+      "D3_alpha": 0.1,
+      "D4_alpha": 0.06,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.1,
+      "D3_first_fail_alpha": 0.11
+    },
+    "mosei768_unaligned_tailor": {
+      "D2_alpha": 0.19,
+      "D3_alpha": 0.07,
+      "D4_alpha": 0.02,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.07,
+      "D3_first_fail_alpha": 0.08
+    },
+    "mosei768_aligned_carat": {
+      "D2_alpha": 0.17,
+      "D3_alpha": 0.12,
+      "D4_alpha": 0.02,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.12,
+      "D3_first_fail_alpha": 0.13
+    },
+    "mosei768_aligned_lddu": {
+      "D2_alpha": 0.14,
+      "D3_alpha": 0.03,
+      "D4_alpha": 0.03,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.03,
+      "D3_first_fail_alpha": 0.04
+    },
+    "mosei768_aligned_tailor": {
+      "D2_alpha": 0.23,
+      "D3_alpha": 0.26,
+      "D4_alpha": 0.11,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.26,
+      "D3_first_fail_alpha": 0.27
+    },
+    "m3ed_carat": {
+      "D2_alpha": 0.23,
+      "D3_alpha": 0.09,
+      "D4_alpha": 0.17,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.09,
+      "D3_first_fail_alpha": 0.1
+    },
+    "m3ed_lddu": {
+      "D2_alpha": 0.26,
+      "D3_alpha": 0.22,
+      "D4_alpha": 0.14,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.22,
+      "D3_first_fail_alpha": 0.23
+    },
+    "m3ed_tailor": {
+      "D2_alpha": 0.25,
+      "D3_alpha": 0.24,
+      "D4_alpha": 0.14,
+      "D5_alpha": 0.03,
+      "D3_max_elig_alpha": 0.24,
+      "D3_first_fail_alpha": 0.23
+    }
+  },
+  "independent_recomp": {
+    "total_bits_checked": 4607010,
+    "d2_k_mismatches": 0,
+    "d2_pair_identity_err": 4.547473508864641e-13,
+    "d3_fold_vs_direct_mismatches": 0,
+    "d5_fold_vs_direct_mismatches": 0,
+    "max_abs_errors": {
+      "Micro": 0.0,
+      "Macro": 1.4210854715202004e-14,
+      "Multi": 1.8877193458191144,
+      "FP": 0.0,
+      "TruePairs": 0.0,
+      "FalsePairs": 9.094947017729282e-13
+    }
+  },
+  "val_test_shift": {
+    "mosei768_unaligned_carat": {
+      "alpha_D3": 0.15,
+      "val_dMi_D3_D1": -0.084,
+      "test_dMi_D3_D1": 0.144,
+      "test_dMi_D3_D2": 0.109
+    },
+    "mosei768_unaligned_lddu": {
+      "alpha_D3": 0.1,
+      "val_dMi_D3_D1": -0.09,
+      "test_dMi_D3_D1": -0.025,
+      "test_dMi_D3_D2": -0.016
+    },
+    "mosei768_unaligned_tailor": {
+      "alpha_D3": 0.07,
+      "val_dMi_D3_D1": -0.079,
+      "test_dMi_D3_D1": -0.009,
+      "test_dMi_D3_D2": -0.007
+    },
+    "mosei768_aligned_carat": {
+      "alpha_D3": 0.12,
+      "val_dMi_D3_D1": -0.083,
+      "test_dMi_D3_D1": 0.025,
+      "test_dMi_D3_D2": 0.023
+    },
+    "mosei768_aligned_lddu": {
+      "alpha_D3": 0.03,
+      "val_dMi_D3_D1": -0.064,
+      "test_dMi_D3_D1": -0.007,
+      "test_dMi_D3_D2": 0.007
+    },
+    "mosei768_aligned_tailor": {
+      "alpha_D3": 0.26,
+      "val_dMi_D3_D1": -0.076,
+      "test_dMi_D3_D1": 0.07,
+      "test_dMi_D3_D2": 0.057
+    },
+    "m3ed_carat": {
+      "alpha_D3": 0.09,
+      "val_dMi_D3_D1": -0.099,
+      "test_dMi_D3_D1": -0.169,
+      "test_dMi_D3_D2": -0.043
+    },
+    "m3ed_lddu": {
+      "alpha_D3": 0.22,
+      "val_dMi_D3_D1": -0.095,
+      "test_dMi_D3_D1": -0.501,
+      "test_dMi_D3_D2": -0.37
+    },
+    "m3ed_tailor": {
+      "alpha_D3": 0.24,
+      "val_dMi_D3_D1": -0.096,
+      "test_dMi_D3_D1": -0.491,
+      "test_dMi_D3_D2": -0.4
+    }
+  },
+  "rare_stats": {
+    "mosei768_unaligned_carat": {
+      "D0": {
+        "5": 3.375,
+        "3": 5.173
+      },
+      "D1": {
+        "5": 3.367,
+        "3": 5.33
+      },
+      "D2": {
+        "5": 5.047,
+        "3": 6.396
+      },
+      "D3": {
+        "5": 8.547,
+        "3": 8.504
+      },
+      "D4": {
+        "5": 7.434,
+        "3": 7.946
+      },
+      "D5": {
+        "5": 3.923,
+        "3": 5.77
+      }
+    },
+    "mosei768_unaligned_lddu": {
+      "D0": {
+        "5": 7.695,
+        "3": 5.851
+      },
+      "D1": {
+        "5": 7.804,
+        "3": 5.705
+      },
+      "D2": {
+        "5": 9.619,
+        "3": 7.182
+      },
+      "D3": {
+        "5": 10.52,
+        "3": 7.716
+      },
+      "D4": {
+        "5": 11.188,
+        "3": 8.665
+      },
+      "D5": {
+        "5": 8.545,
+        "3": 6.151
+      }
+    },
+    "mosei768_unaligned_tailor": {
+      "D0": {
+        "5": 7.481,
+        "3": 5.319
+      },
+      "D1": {
+        "5": 7.914,
+        "3": 5.846
+      },
+      "D2": {
+        "5": 8.918,
+        "3": 6.828
+      },
+      "D3": {
+        "5": 9.267,
+        "3": 6.711
+      },
+      "D4": {
+        "5": 8.18,
+        "3": 6.062
+      },
+      "D5": {
+        "5": 8.471,
+        "3": 6.269
+      }
+    },
+    "mosei768_aligned_carat": {
+      "D0": {
+        "5": 5.308,
+        "3": 5.305
+      },
+      "D1": {
+        "5": 4.388,
+        "3": 4.211
+      },
+      "D2": {
+        "5": 5.633,
+        "3": 5.202
+      },
+      "D3": {
+        "5": 8.006,
+        "3": 7.046
+      },
+      "D4": {
+        "5": 6.464,
+        "3": 6.355
+      },
+      "D5": {
+        "5": 5.193,
+        "3": 5.059
+      }
+    },
+    "mosei768_aligned_lddu": {
+      "D0": {
+        "5": 10.196,
+        "3": 11.908
+      },
+      "D1": {
+        "5": 10.417,
+        "3": 11.855
+      },
+      "D2": {
+        "5": 10.871,
+        "3": 11.998
+      },
+      "D3": {
+        "5": 11.19,
+        "3": 11.959
+      },
+      "D4": {
+        "5": 11.532,
+        "3": 12.171
+      },
+      "D5": {
+        "5": 11.19,
+        "3": 11.959
+      }
+    },
+    "mosei768_aligned_tailor": {
+      "D0": {
+        "5": 0.111,
+        "3": 1.538
+      },
+      "D1": {
+        "5": 0.111,
+        "3": 1.649
+      },
+      "D2": {
+        "5": 0.815,
+        "3": 3.926
+      },
+      "D3": {
+        "5": 3.321,
+        "3": 8.034
+      },
+      "D4": {
+        "5": 1.961,
+        "3": 6.417
+      },
+      "D5": {
+        "5": 0.19,
+        "3": 2.227
+      }
+    },
+    "m3ed_carat": {
+      "D0": {
+        "5": 0.0,
+        "6": 21.431
+      },
+      "D1": {
+        "5": 0.0,
+        "6": 21.022
+      },
+      "D2": {
+        "5": 0.25,
+        "6": 22.017
+      },
+      "D3": {
+        "5": 0.0,
+        "6": 22.105
+      },
+      "D4": {
+        "5": 0.247,
+        "6": 24.523
+      },
+      "D5": {
+        "5": 0.0,
+        "6": 21.464
+      }
+    },
+    "m3ed_lddu": {
+      "D0": {
+        "5": 0.0,
+        "6": 22.579
+      },
+      "D1": {
+        "5": 0.0,
+        "6": 22.502
+      },
+      "D2": {
+        "5": 0.0,
+        "6": 24.317
+      },
+      "D3": {
+        "5": 0.0,
+        "6": 26.134
+      },
+      "D4": {
+        "5": 0.0,
+        "6": 26.156
+      },
+      "D5": {
+        "5": 0.0,
+        "6": 23.238
+      }
+    },
+    "m3ed_tailor": {
+      "D0": {
+        "5": 0.0,
+        "6": 22.572
+      },
+      "D1": {
+        "5": 0.0,
+        "6": 22.378
+      },
+      "D2": {
+        "5": 0.0,
+        "6": 23.559
+      },
+      "D3": {
+        "5": 0.369,
+        "6": 24.86
+      },
+      "D4": {
+        "5": 0.244,
+        "6": 24.974
+      },
+      "D5": {
+        "5": 0.0,
+        "6": 22.624
+      }
+    }
+  },
+  "elapsed_sec": 2.56
+}

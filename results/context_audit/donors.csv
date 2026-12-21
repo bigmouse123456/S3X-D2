@@ -1,0 +1,10 @@
+task,split,edges,unique_sources,source_hits,id_change,weight_diff,p_diff,conf_diff
+mo_full,train,7314048,2249,0,,,,
+mo_full,valid,838208,300,0,0,0.0,0.0,0.0
+mo_full,test,2087232,676,0,0,0.0,0.0,0.0
+mo_group,train,5772032,1800,0,,,,
+mo_group,valid,838208,300,0,0,0.0,0.0,0.0
+mo_group,test,1542016,449,0,0,0.0,0.0,0.0
+utt_full,train,7807296,38,0,,,,
+utt_full,valid,1263808,7,0,0,0.0,0.0,0.0
+utt_full,test,1882048,11,0,0,0.0,0.0,0.0

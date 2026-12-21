@@ -1,0 +1,74 @@
+{
+  "manifest": {
+    "total": 201,
+    "ok": 201,
+    "failed": []
+  },
+  "locks": {
+    "U_donor_LOCK.json": {
+      "entries": 40,
+      "ok": 40,
+      "failed": [],
+      "post_lock_locked_file_mods": [],
+      "test_files_count": 6,
+      "min_test_after_lock_sec": 10.549,
+      "test_before_lock": []
+    },
+    "A_donor_LOCK.json": {
+      "entries": 40,
+      "ok": 40,
+      "failed": [],
+      "post_lock_locked_file_mods": [],
+      "test_files_count": 6,
+      "min_test_after_lock_sec": 10.703,
+      "test_before_lock": []
+    },
+    "M_donor_LOCK.json": {
+      "entries": 40,
+      "ok": 40,
+      "failed": [],
+      "post_lock_locked_file_mods": [],
+      "test_files_count": 6,
+      "min_test_after_lock_sec": 13.177,
+      "test_before_lock": []
+    },
+    "A_history_LOCK.json": {
+      "entries": 37,
+      "ok": 37,
+      "failed": [],
+      "post_lock_locked_file_mods": [],
+      "test_files_count": 6,
+      "min_test_after_lock_sec": 21.969,
+      "test_before_lock": []
+    },
+    "M_history_LOCK.json": {
+      "entries": 48,
+      "ok": 48,
+      "failed": [],
+      "post_lock_locked_file_mods": [],
+      "test_files_count": 6,
+      "min_test_after_lock_sec": 146.652,
+      "test_before_lock": []
+    },
+    "B_bridge_LOCK.json": {
+      "entries": 33,
+      "ok": 33,
+      "failed": [],
+      "post_lock_locked_file_mods": [],
+      "test_files_count": 3,
+      "min_test_after_lock_sec": 10.009,
+      "test_before_lock": []
+    }
+  },
+  "triplets": {
+    "pt": 33,
+    "valid_npz": 33,
+    "test_npz": 33,
+    "missing": []
+  },
+  "anomalies": [],
+  "locks_summary": {
+    "total_entries": 238,
+    "unique_entries": 164
+  }
+}

@@ -2,6 +2,14 @@
 
 本仓库包含三个底座 CARAT、LDDU、TAILOR 的实验代码。主实验使用 CMU-MOSEI 未对齐和对齐的 768 维文本特征，以及 M³ED 逐句七类数据。
 
+## 实验结果
+
+[九组主表与消融实验](results/) · [Gemini 四组可视化](results/paper_figures/visualizations/) · [D2 中文图册](results/visual_study_d2/D2_zh.pdf) · [全部文件清单](results/FILES.csv)
+
+主表采用统一前端和 D2 解码。历史配置、负结果和 300 维实验单独归档。各组指标和置信区间见[原始汇总表](results/s3x_all_matrix_audit/cross_review/unified_nine.csv)。
+
+![缺失模态下的九组对照](results/visual_study_d2/zh/01_masks.png)
+
 ## 快速运行
 
 建议使用 Python 3.10。以下命令可在 CPU 上运行，不需要真实数据或模型权重。
@@ -30,4 +38,4 @@ python evaluate.py --train data/train.npz --valid data/valid.npz --test data/tes
 
 [核心实现](s3x_all_matrix/core.py) 包含训练、检索、上下文和校准。[D2 解码器](decoder_slim_nine/decoder.py) 可单独调用。[研究目录说明](WORKSPACE.md) 列出缓存、外部底座和各实验入口。旧脚本中的 M1 和 M2 合并对应第一模块，M3 对应历史上下文，M4 对应解码。
 
-仓库只发布源代码和说明。完整训练需要另行准备数据集、外部底座实现、初始权重与缓存。可视化和历史复核脚本还需要对应实验产物。请在单独的工作副本中运行，避免覆盖已有实验。
+仓库包含代码、实验汇总、可视化与两例匿名示例。完整训练需要另行准备数据集、外部底座实现、初始权重与缓存。可视化和历史复核脚本还需要对应实验产物。请在单独的工作副本中运行，避免覆盖已有实验。

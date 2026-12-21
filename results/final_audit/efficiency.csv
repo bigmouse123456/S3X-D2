@@ -1,0 +1,4 @@
+arm,params,params_M,batch256_ms,per_sample_ms,peak_vram_MB
+Local,641670,0.642,0.663,0.00259,419.4
+Ctx_Feat,675656,0.676,1.852,0.00724,434.6
+Ctx_Label,668120,0.668,1.979,0.00773,434.6

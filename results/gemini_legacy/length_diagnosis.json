@@ -1,0 +1,38 @@
+{
+  "length_predictability_on_test": {
+    "Text": {
+      "std_pearson_r": 0.9882,
+      "std_r2": 0.9764,
+      "deconf_pearson_r": 0.4341,
+      "deconf_r2": 0.1732
+    },
+    "Audio": {
+      "std_pearson_r": 0.9924,
+      "std_r2": 0.9848,
+      "deconf_pearson_r": 0.3308,
+      "deconf_r2": 0.1032
+    },
+    "Visual": {
+      "std_pearson_r": 0.9871,
+      "std_r2": 0.9742,
+      "deconf_pearson_r": 0.4295,
+      "deconf_r2": 0.1752
+    }
+  },
+  "coarse_top16_donor_audit": {
+    "A": {
+      "std_mean_abs_audio_len_diff": 0.75,
+      "deconf_mean_abs_audio_len_diff": 6.34,
+      "random_pair_audio_len_diff": 14.55,
+      "std_top16_pos_label_hit_rate": 36.53,
+      "deconf_top16_pos_label_hit_rate": 36.95
+    },
+    "AV": {
+      "std_mean_abs_audio_len_diff": 1.57,
+      "deconf_mean_abs_audio_len_diff": 7.16,
+      "random_pair_audio_len_diff": 14.55,
+      "std_top16_pos_label_hit_rate": 40.7,
+      "deconf_top16_pos_label_hit_rate": 40.96
+    }
+  }
+}

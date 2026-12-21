@@ -1,0 +1,93 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "merp_total_params": 4947773,
+  "carat_c0_total_params": 7359736,
+  "minimal_params": {
+    "new_inference": 1307905,
+    "copied_head": 990214,
+    "train_only_micl": 230272
+  },
+  "deconf_route_params": {
+    "new_inference": 1307923,
+    "copied_head": 990214,
+    "train_only_micl": 230272
+  },
+  "memory_bank_mib": {
+    "merp": 0.0,
+    "carat_c0": 0.0,
+    "minimal_std_bank": 646.1,
+    "deconf_bank": 649.16
+  },
+  "latency_ms_median_p95": {
+    "MERP (end-to-end raw -> pred)": {
+      "batch_1": [
+        13.09,
+        15.46
+      ],
+      "batch_64": [
+        16.3,
+        17.4
+      ]
+    },
+    "CARAT C0 (end-to-end raw -> pred)": {
+      "batch_1": [
+        15.02,
+        17.45
+      ],
+      "batch_64": [
+        15.57,
+        18.09
+      ]
+    },
+    "CARAT C0 (cached LSR -> pred)": {
+      "batch_1": [
+        1.71,
+        2.7
+      ],
+      "batch_64": [
+        2.64,
+        2.91
+      ]
+    },
+    "CARAT + Minimal (end-to-end raw -> pred)": {
+      "batch_1": [
+        31.75,
+        38.46
+      ],
+      "batch_64": [
+        36.58,
+        41.28
+      ]
+    },
+    "CARAT + Minimal (cached LSR -> pred)": {
+      "batch_1": [
+        19.02,
+        25.47
+      ],
+      "batch_64": [
+        23.05,
+        28.27
+      ]
+    },
+    "CARAT + DeconfRoute (end-to-end raw -> pred)": {
+      "batch_1": [
+        32.44,
+        39.52
+      ],
+      "batch_64": [
+        36.55,
+        41.54
+      ]
+    },
+    "CARAT + DeconfRoute (cached LSR -> pred)": {
+      "batch_1": [
+        21.33,
+        25.75
+      ],
+      "batch_64": [
+        23.53,
+        28.42
+      ]
+    }
+  }
+}

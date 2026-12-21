@@ -1,0 +1,26 @@
+{
+  "train": {
+    "rows": 17427,
+    "edges": 32624,
+    "overlap_skipped": 2793,
+    "malformed_skipped": 7,
+    "reverse_order": 0,
+    "overlap_edges": 0
+  },
+  "valid": {
+    "rows": 2821,
+    "edges": 5208,
+    "overlap_skipped": 595,
+    "malformed_skipped": 6,
+    "reverse_order": 0,
+    "overlap_edges": 0
+  },
+  "test": {
+    "rows": 4201,
+    "edges": 7825,
+    "overlap_skipped": 533,
+    "malformed_skipped": 0,
+    "reverse_order": 0,
+    "overlap_edges": 0
+  }
+}

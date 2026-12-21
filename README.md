@@ -4,6 +4,14 @@ Dual-level recovery for multi-label emotion recognition with missing modalities.
 
 [中文说明](README.zh-CN.md) · [Training and calibration](s3x_all_matrix/core.py) · [D2 decoder](decoder_slim_nine/decoder.py) · [Tests](tests/test_method.py)
 
+## Results
+
+[Main table and 95% intervals](results/s3x_all_matrix_audit/cross_review/unified_nine.csv) · [Experiments and ablations](results/) · [Gemini visualizations](results/paper_figures/visualizations/) · [D2 figures in English](results/visual_study_d2/D2_en.pdf) · [Download index](results/FILES.csv)
+
+The unified nine-setting comparison uses three seeds and six missing-modality conditions. D2 improves Macro-F1 over D1 in all nine settings at fixed per-utterance label counts. Micro-F1 declines on the three M³ED settings. [Paired differences](results/decoder_slim_nine/paired.csv) are reported as the indicated arm minus the reference. Older variants and 300-dimensional experiments are archived separately from the main table.
+
+![Missing modalities across three MOSEI backbones](results/paper_figures/visualizations/viz1_missing_conditions.png)
+
 ## Start on CPU
 
 Use Python 3.10 and install a compatible PyTorch build. The reference environment used PyTorch 2.7.1, NumPy 1.26.4 and scikit-learn 1.5.2.
@@ -51,7 +59,7 @@ The six conditions are **TA, TV, AV, T, A, V**, in that order. Letters denote vi
 
 ## Research drivers
 
-The repository contains source code only. Full training requires the user to obtain the datasets and backbone implementations, prepare split-aligned feature caches and provide compatible checkpoints. No raw media, transcripts, per-example outputs, trained weights, historical manifests or third-party backbone source trees are distributed. The CPU demo and unit tests are self-contained after installing dependencies. Running the original nine experiments requires the additional research workspace described below.
+The repository includes code, aggregate results and diagnostic figures with two anonymized examples. Full training requires the user to obtain the datasets and backbone implementations, prepare split-aligned feature caches and provide compatible checkpoints. No raw media, transcripts, per-example prediction archives, trained weights, historical manifests or third-party backbone source trees are distributed. The CPU demo and unit tests are self-contained after installing dependencies. Running the original nine experiments requires the additional research workspace described below.
 
 | Path | Purpose |
 |---|---|

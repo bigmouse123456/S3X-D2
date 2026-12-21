@@ -1,0 +1,32 @@
+[
+  {
+    "seed": 1,
+    "params": 1580806,
+    "mha": 0,
+    "min_seed_diff": 0.125837,
+    "val_core_diff": 0.0,
+    "val_prior_diff": 0.0,
+    "test_core_diff": 0.0,
+    "test_prior_diff": 0.0
+  },
+  {
+    "seed": 2,
+    "params": 1580806,
+    "mha": 0,
+    "min_seed_diff": 0.125837,
+    "val_core_diff": 0.0,
+    "val_prior_diff": 0.0,
+    "test_core_diff": 0.0,
+    "test_prior_diff": 0.0
+  },
+  {
+    "seed": 3,
+    "params": 1580806,
+    "mha": 0,
+    "min_seed_diff": 0.125837,
+    "val_core_diff": 0.0,
+    "val_prior_diff": 0.0,
+    "test_core_diff": 0.0,
+    "test_prior_diff": 0.0
+  }
+]

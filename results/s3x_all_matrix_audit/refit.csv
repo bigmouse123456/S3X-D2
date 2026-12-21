@@ -1,0 +1,16 @@
+cell,lam,w,cuts,alpha,prior,valid_count_error,alpha_fit,K_checks,K_diff
+mosei768_unaligned_carat,0.0,0.0,0.0,0.0,n/a,0,0.25,83862,0
+mosei768_unaligned_lddu,0.0,0.0,0.0,0.0,0.0,0,0.2,83862,0
+mosei768_unaligned_tailor,0.0,0.0,0.0,0.0,0.0,0,0.19,83862,0
+mosei768_aligned_carat,0.0,0.0,0.0,0.0,0.0,0,0.17,83862,0
+mosei768_aligned_lddu,0.0,0.0,0.0,0.0,0.0,0,0.14,83862,0
+m3ed_carat,0.0,0.0,0.0,0.0,0.0,0,0.27,75618,0
+m3ed_lddu,0.0,0.0,0.0,0.0,0.0,0,0.32,75618,0
+m3ed_tailor,0.0,0.0,0.0,0.0,0.0,0,0.19,75618,0
+mosei300_unaligned_carat,0.0,0.0,0.0,0.0,0.0,0,0.24,83862,0
+mosei300_unaligned_lddu,0.0,0.0,0.0,0.0,0.0,0,0.22,83862,0
+mosei300_unaligned_tailor,0.0,0.0,0.0,0.0,0.0,0,0.21,83862,0
+mosei300_aligned_carat,0.0,0.0,0.0,0.0,0.0,0,0.26,83862,0
+mosei300_aligned_lddu,0.0,0.0,0.0,0.0,0.0,0,0.15,83862,0
+mosei300_aligned_tailor,0.0,0.0,0.0,0.0,0.0,0,0.16,83862,0
+donor,0.0,0.0,0.0,0.0,n/a,0,0.17,83862,0

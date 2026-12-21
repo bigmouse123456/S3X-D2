@@ -1,0 +1,30 @@
+{
+  "params": {
+    "c0_backbone": 7566772,
+    "s3x_total": 1580806,
+    "s3x_cross_base_new": 590592,
+    "s3x_cloned_head": 990214,
+    "m3_clean_ctx_total": 651090,
+    "m3_ctx_branch_delta": 9420,
+    "m1_m4_trainable": 0
+  },
+  "memory_bank_mb": 152.83,
+  "timings": {
+    "batch_1": {
+      "downstream_median_ms": 6.66,
+      "downstream_p95_ms": 9.935,
+      "full_e2e_median_ms": 20.749,
+      "full_e2e_p95_ms": 23.065,
+      "per_sample_e2e_ms": 20.749,
+      "peak_vram_mb": 826.8
+    },
+    "batch_64": {
+      "downstream_median_ms": 7.872,
+      "downstream_p95_ms": 10.09,
+      "full_e2e_median_ms": 26.04,
+      "full_e2e_p95_ms": 31.032,
+      "per_sample_e2e_ms": 0.407,
+      "peak_vram_mb": 1004.5
+    }
+  }
+}

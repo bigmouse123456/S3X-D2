@@ -1,0 +1,52 @@
+{
+  "edges": 1828512,
+  "bad": 0,
+  "lookup": 0,
+  "weight": 0.0,
+  "cca": [
+    [
+      1536,
+      48
+    ],
+    [
+      1536,
+      48
+    ],
+    [
+      1536,
+      48
+    ]
+  ],
+  "replay": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "prior": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "noise": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "tree": [
+    1610406,
+    1,
+    [
+      "da_attn.in_proj_weight",
+      "da_attn.in_proj_bias",
+      "da_attn.out_proj.weight",
+      "da_attn.out_proj.bias"
+    ]
+  ],
+  "max_reserved": 1200.0
+}

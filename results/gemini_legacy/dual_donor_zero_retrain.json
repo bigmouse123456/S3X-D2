@@ -1,0 +1,1086 @@
+{
+  "Deconf_Shared_ckpt": {
+    "all_shared": {
+      "val": {
+        "AV_SampleF1_multi": {
+          "mean": 52.43,
+          "std": 0.19
+        },
+        "AV_SampleF1_all": {
+          "mean": 48.72,
+          "std": 0.05
+        },
+        "AV_CoocPairHit": {
+          "mean": 17.23,
+          "std": 0.42
+        },
+        "AV_CoocWin": {
+          "mean": 61.99,
+          "std": 0.19
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.24,
+          "std": 0.42
+        },
+        "AV_Mi": {
+          "mean": 50.42,
+          "std": 0.04
+        },
+        "AV_Ma": {
+          "mean": 31.17,
+          "std": 0.12
+        },
+        "AV_mAP": {
+          "mean": 32.2,
+          "std": 0.12
+        },
+        "Fix6_Mi": {
+          "mean": 52.15,
+          "std": 0.07
+        },
+        "Fix6_Ma": {
+          "mean": 33.69,
+          "std": 0.18
+        },
+        "Fix6_mAP": {
+          "mean": 35.06,
+          "std": 0.04
+        },
+        "A_Mi": {
+          "mean": 49.69,
+          "std": 0.16
+        },
+        "A_mAP": {
+          "mean": 29.97,
+          "std": 0.04
+        },
+        "TAV_Mi": {
+          "mean": 54.91,
+          "std": 0.17
+        },
+        "PopMix_Mi": {
+          "mean": 52.63,
+          "std": 0.05
+        },
+        "EmpMix_Mi": {
+          "mean": 53.52,
+          "std": 0.14
+        }
+      },
+      "test": {
+        "AV_SampleF1_multi": {
+          "mean": 52.78,
+          "std": 0.32
+        },
+        "AV_SampleF1_all": {
+          "mean": 52.29,
+          "std": 0.07
+        },
+        "AV_CoocPairHit": {
+          "mean": 21.48,
+          "std": 0.43
+        },
+        "AV_CoocWin": {
+          "mean": 63.27,
+          "std": 0.13
+        },
+        "AV_AngerCoocFP": {
+          "mean": 26.13,
+          "std": 0.45
+        },
+        "AV_Mi": {
+          "mean": 53.27,
+          "std": 0.12
+        },
+        "AV_Ma": {
+          "mean": 34.36,
+          "std": 0.37
+        },
+        "AV_mAP": {
+          "mean": 36.39,
+          "std": 0.15
+        },
+        "Fix6_Mi": {
+          "mean": 54.44,
+          "std": 0.06
+        },
+        "Fix6_Ma": {
+          "mean": 36.89,
+          "std": 0.11
+        },
+        "Fix6_mAP": {
+          "mean": 38.04,
+          "std": 0.1
+        },
+        "A_Mi": {
+          "mean": 51.39,
+          "std": 0.13
+        },
+        "A_mAP": {
+          "mean": 32.98,
+          "std": 0.07
+        },
+        "TAV_Mi": {
+          "mean": 57.72,
+          "std": 0.18
+        },
+        "PopMix_Mi": {
+          "mean": 55.05,
+          "std": 0.07
+        },
+        "EmpMix_Mi": {
+          "mean": 54.78,
+          "std": 0.15
+        }
+      },
+      "av_top8_overlap": null
+    },
+    "all_per_emo": {
+      "val": {
+        "AV_SampleF1_multi": {
+          "mean": 51.96,
+          "std": 0.28
+        },
+        "AV_SampleF1_all": {
+          "mean": 48.22,
+          "std": 0.06
+        },
+        "AV_CoocPairHit": {
+          "mean": 17.48,
+          "std": 0.41
+        },
+        "AV_CoocWin": {
+          "mean": 61.74,
+          "std": 0.11
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.64,
+          "std": 0.55
+        },
+        "AV_Mi": {
+          "mean": 50.06,
+          "std": 0.08
+        },
+        "AV_Ma": {
+          "mean": 30.85,
+          "std": 0.18
+        },
+        "AV_mAP": {
+          "mean": 32.16,
+          "std": 0.1
+        },
+        "Fix6_Mi": {
+          "mean": 51.99,
+          "std": 0.04
+        },
+        "Fix6_Ma": {
+          "mean": 33.59,
+          "std": 0.12
+        },
+        "Fix6_mAP": {
+          "mean": 34.92,
+          "std": 0.06
+        },
+        "A_Mi": {
+          "mean": 49.54,
+          "std": 0.1
+        },
+        "A_mAP": {
+          "mean": 29.76,
+          "std": 0.1
+        },
+        "TAV_Mi": {
+          "mean": 54.9,
+          "std": 0.14
+        },
+        "PopMix_Mi": {
+          "mean": 52.45,
+          "std": 0.04
+        },
+        "EmpMix_Mi": {
+          "mean": 53.25,
+          "std": 0.19
+        }
+      },
+      "test": {
+        "AV_SampleF1_multi": {
+          "mean": 52.76,
+          "std": 0.43
+        },
+        "AV_SampleF1_all": {
+          "mean": 52.12,
+          "std": 0.09
+        },
+        "AV_CoocPairHit": {
+          "mean": 22.07,
+          "std": 0.56
+        },
+        "AV_CoocWin": {
+          "mean": 63.38,
+          "std": 0.14
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.77,
+          "std": 0.26
+        },
+        "AV_Mi": {
+          "mean": 53.21,
+          "std": 0.11
+        },
+        "AV_Ma": {
+          "mean": 34.49,
+          "std": 0.34
+        },
+        "AV_mAP": {
+          "mean": 36.27,
+          "std": 0.19
+        },
+        "Fix6_Mi": {
+          "mean": 54.25,
+          "std": 0.12
+        },
+        "Fix6_Ma": {
+          "mean": 36.73,
+          "std": 0.18
+        },
+        "Fix6_mAP": {
+          "mean": 37.83,
+          "std": 0.09
+        },
+        "A_Mi": {
+          "mean": 51.05,
+          "std": 0.12
+        },
+        "A_mAP": {
+          "mean": 32.62,
+          "std": 0.05
+        },
+        "TAV_Mi": {
+          "mean": 57.72,
+          "std": 0.17
+        },
+        "PopMix_Mi": {
+          "mean": 54.88,
+          "std": 0.1
+        },
+        "EmpMix_Mi": {
+          "mean": 54.64,
+          "std": 0.07
+        }
+      },
+      "av_top8_overlap": null
+    },
+    "dual_slot_w": {
+      "val": {
+        "AV_SampleF1_multi": {
+          "mean": 51.92,
+          "std": 0.13
+        },
+        "AV_SampleF1_all": {
+          "mean": 48.21,
+          "std": 0.12
+        },
+        "AV_CoocPairHit": {
+          "mean": 17.05,
+          "std": 0.26
+        },
+        "AV_CoocWin": {
+          "mean": 61.61,
+          "std": 0.13
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.18,
+          "std": 1.18
+        },
+        "AV_Mi": {
+          "mean": 50.06,
+          "std": 0.12
+        },
+        "AV_Ma": {
+          "mean": 30.74,
+          "std": 0.08
+        },
+        "AV_mAP": {
+          "mean": 32.14,
+          "std": 0.08
+        },
+        "Fix6_Mi": {
+          "mean": 52.07,
+          "std": 0.02
+        },
+        "Fix6_Ma": {
+          "mean": 33.59,
+          "std": 0.1
+        },
+        "Fix6_mAP": {
+          "mean": 35.0,
+          "std": 0.04
+        },
+        "A_Mi": {
+          "mean": 49.91,
+          "std": 0.24
+        },
+        "A_mAP": {
+          "mean": 29.97,
+          "std": 0.02
+        },
+        "TAV_Mi": {
+          "mean": 54.9,
+          "std": 0.16
+        },
+        "PopMix_Mi": {
+          "mean": 52.51,
+          "std": 0.01
+        },
+        "EmpMix_Mi": {
+          "mean": 53.16,
+          "std": 0.22
+        }
+      },
+      "test": {
+        "AV_SampleF1_multi": {
+          "mean": 52.73,
+          "std": 0.31
+        },
+        "AV_SampleF1_all": {
+          "mean": 52.23,
+          "std": 0.07
+        },
+        "AV_CoocPairHit": {
+          "mean": 21.68,
+          "std": 0.52
+        },
+        "AV_CoocWin": {
+          "mean": 63.49,
+          "std": 0.19
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.51,
+          "std": 0.53
+        },
+        "AV_Mi": {
+          "mean": 53.26,
+          "std": 0.1
+        },
+        "AV_Ma": {
+          "mean": 34.4,
+          "std": 0.37
+        },
+        "AV_mAP": {
+          "mean": 36.39,
+          "std": 0.2
+        },
+        "Fix6_Mi": {
+          "mean": 54.31,
+          "std": 0.12
+        },
+        "Fix6_Ma": {
+          "mean": 36.75,
+          "std": 0.15
+        },
+        "Fix6_mAP": {
+          "mean": 37.94,
+          "std": 0.11
+        },
+        "A_Mi": {
+          "mean": 51.23,
+          "std": 0.23
+        },
+        "A_mAP": {
+          "mean": 32.85,
+          "std": 0.12
+        },
+        "TAV_Mi": {
+          "mean": 57.7,
+          "std": 0.16
+        },
+        "PopMix_Mi": {
+          "mean": 54.93,
+          "std": 0.11
+        },
+        "EmpMix_Mi": {
+          "mean": 54.69,
+          "std": 0.09
+        }
+      },
+      "av_top8_overlap": 70.8
+    },
+    "dual_bal_w": {
+      "val": {
+        "AV_SampleF1_multi": {
+          "mean": 51.49,
+          "std": 0.35
+        },
+        "AV_SampleF1_all": {
+          "mean": 48.12,
+          "std": 0.07
+        },
+        "AV_CoocPairHit": {
+          "mean": 16.97,
+          "std": 0.6
+        },
+        "AV_CoocWin": {
+          "mean": 61.43,
+          "std": 0.1
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.31,
+          "std": 0.79
+        },
+        "AV_Mi": {
+          "mean": 49.99,
+          "std": 0.11
+        },
+        "AV_Ma": {
+          "mean": 30.69,
+          "std": 0.29
+        },
+        "AV_mAP": {
+          "mean": 32.04,
+          "std": 0.08
+        },
+        "Fix6_Mi": {
+          "mean": 51.97,
+          "std": 0.06
+        },
+        "Fix6_Ma": {
+          "mean": 33.39,
+          "std": 0.14
+        },
+        "Fix6_mAP": {
+          "mean": 34.9,
+          "std": 0.04
+        },
+        "A_Mi": {
+          "mean": 49.65,
+          "std": 0.18
+        },
+        "A_mAP": {
+          "mean": 29.78,
+          "std": 0.02
+        },
+        "TAV_Mi": {
+          "mean": 54.9,
+          "std": 0.16
+        },
+        "PopMix_Mi": {
+          "mean": 52.45,
+          "std": 0.08
+        },
+        "EmpMix_Mi": {
+          "mean": 53.25,
+          "std": 0.17
+        }
+      },
+      "test": {
+        "AV_SampleF1_multi": {
+          "mean": 52.56,
+          "std": 0.32
+        },
+        "AV_SampleF1_all": {
+          "mean": 52.23,
+          "std": 0.1
+        },
+        "AV_CoocPairHit": {
+          "mean": 21.43,
+          "std": 0.42
+        },
+        "AV_CoocWin": {
+          "mean": 63.34,
+          "std": 0.17
+        },
+        "AV_AngerCoocFP": {
+          "mean": 24.92,
+          "std": 0.53
+        },
+        "AV_Mi": {
+          "mean": 53.18,
+          "std": 0.16
+        },
+        "AV_Ma": {
+          "mean": 34.19,
+          "std": 0.31
+        },
+        "AV_mAP": {
+          "mean": 36.37,
+          "std": 0.19
+        },
+        "Fix6_Mi": {
+          "mean": 54.27,
+          "std": 0.09
+        },
+        "Fix6_Ma": {
+          "mean": 36.62,
+          "std": 0.11
+        },
+        "Fix6_mAP": {
+          "mean": 37.92,
+          "std": 0.1
+        },
+        "A_Mi": {
+          "mean": 51.0,
+          "std": 0.18
+        },
+        "A_mAP": {
+          "mean": 32.64,
+          "std": 0.09
+        },
+        "TAV_Mi": {
+          "mean": 57.7,
+          "std": 0.16
+        },
+        "PopMix_Mi": {
+          "mean": 54.9,
+          "std": 0.1
+        },
+        "EmpMix_Mi": {
+          "mean": 54.64,
+          "std": 0.05
+        }
+      },
+      "av_top8_overlap": 70.8
+    }
+  },
+  "Deconf_PerEmo_ckpt": {
+    "all_shared": {
+      "val": {
+        "AV_SampleF1_multi": {
+          "mean": 52.18,
+          "std": 0.37
+        },
+        "AV_SampleF1_all": {
+          "mean": 48.52,
+          "std": 0.12
+        },
+        "AV_CoocPairHit": {
+          "mean": 17.08,
+          "std": 0.4
+        },
+        "AV_CoocWin": {
+          "mean": 61.96,
+          "std": 0.18
+        },
+        "AV_AngerCoocFP": {
+          "mean": 24.92,
+          "std": 0.24
+        },
+        "AV_Mi": {
+          "mean": 50.22,
+          "std": 0.12
+        },
+        "AV_Ma": {
+          "mean": 30.98,
+          "std": 0.29
+        },
+        "AV_mAP": {
+          "mean": 32.22,
+          "std": 0.07
+        },
+        "Fix6_Mi": {
+          "mean": 52.18,
+          "std": 0.05
+        },
+        "Fix6_Ma": {
+          "mean": 33.78,
+          "std": 0.13
+        },
+        "Fix6_mAP": {
+          "mean": 35.13,
+          "std": 0.06
+        },
+        "A_Mi": {
+          "mean": 49.73,
+          "std": 0.19
+        },
+        "A_mAP": {
+          "mean": 30.14,
+          "std": 0.07
+        },
+        "TAV_Mi": {
+          "mean": 54.91,
+          "std": 0.13
+        },
+        "PopMix_Mi": {
+          "mean": 52.65,
+          "std": 0.06
+        },
+        "EmpMix_Mi": {
+          "mean": 53.35,
+          "std": 0.08
+        }
+      },
+      "test": {
+        "AV_SampleF1_multi": {
+          "mean": 52.83,
+          "std": 0.25
+        },
+        "AV_SampleF1_all": {
+          "mean": 52.34,
+          "std": 0.09
+        },
+        "AV_CoocPairHit": {
+          "mean": 21.85,
+          "std": 0.61
+        },
+        "AV_CoocWin": {
+          "mean": 63.27,
+          "std": 0.15
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.7,
+          "std": 1.16
+        },
+        "AV_Mi": {
+          "mean": 53.42,
+          "std": 0.12
+        },
+        "AV_Ma": {
+          "mean": 34.53,
+          "std": 0.32
+        },
+        "AV_mAP": {
+          "mean": 36.46,
+          "std": 0.18
+        },
+        "Fix6_Mi": {
+          "mean": 54.48,
+          "std": 0.08
+        },
+        "Fix6_Ma": {
+          "mean": 36.97,
+          "std": 0.25
+        },
+        "Fix6_mAP": {
+          "mean": 38.07,
+          "std": 0.12
+        },
+        "A_Mi": {
+          "mean": 51.54,
+          "std": 0.12
+        },
+        "A_mAP": {
+          "mean": 33.05,
+          "std": 0.11
+        },
+        "TAV_Mi": {
+          "mean": 57.72,
+          "std": 0.17
+        },
+        "PopMix_Mi": {
+          "mean": 55.08,
+          "std": 0.08
+        },
+        "EmpMix_Mi": {
+          "mean": 54.86,
+          "std": 0.18
+        }
+      },
+      "av_top8_overlap": null
+    },
+    "all_per_emo": {
+      "val": {
+        "AV_SampleF1_multi": {
+          "mean": 51.92,
+          "std": 0.14
+        },
+        "AV_SampleF1_all": {
+          "mean": 48.27,
+          "std": 0.3
+        },
+        "AV_CoocPairHit": {
+          "mean": 17.33,
+          "std": 0.23
+        },
+        "AV_CoocWin": {
+          "mean": 61.84,
+          "std": 0.09
+        },
+        "AV_AngerCoocFP": {
+          "mean": 24.79,
+          "std": 0.33
+        },
+        "AV_Mi": {
+          "mean": 50.1,
+          "std": 0.22
+        },
+        "AV_Ma": {
+          "mean": 30.81,
+          "std": 0.05
+        },
+        "AV_mAP": {
+          "mean": 32.3,
+          "std": 0.08
+        },
+        "Fix6_Mi": {
+          "mean": 52.01,
+          "std": 0.06
+        },
+        "Fix6_Ma": {
+          "mean": 33.62,
+          "std": 0.1
+        },
+        "Fix6_mAP": {
+          "mean": 35.0,
+          "std": 0.06
+        },
+        "A_Mi": {
+          "mean": 49.68,
+          "std": 0.08
+        },
+        "A_mAP": {
+          "mean": 29.9,
+          "std": 0.11
+        },
+        "TAV_Mi": {
+          "mean": 54.9,
+          "std": 0.11
+        },
+        "PopMix_Mi": {
+          "mean": 52.49,
+          "std": 0.06
+        },
+        "EmpMix_Mi": {
+          "mean": 53.46,
+          "std": 0.26
+        }
+      },
+      "test": {
+        "AV_SampleF1_multi": {
+          "mean": 52.63,
+          "std": 0.45
+        },
+        "AV_SampleF1_all": {
+          "mean": 52.02,
+          "std": 0.12
+        },
+        "AV_CoocPairHit": {
+          "mean": 21.99,
+          "std": 0.63
+        },
+        "AV_CoocWin": {
+          "mean": 63.4,
+          "std": 0.18
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.74,
+          "std": 1.11
+        },
+        "AV_Mi": {
+          "mean": 53.19,
+          "std": 0.18
+        },
+        "AV_Ma": {
+          "mean": 34.44,
+          "std": 0.36
+        },
+        "AV_mAP": {
+          "mean": 36.39,
+          "std": 0.19
+        },
+        "Fix6_Mi": {
+          "mean": 54.29,
+          "std": 0.1
+        },
+        "Fix6_Ma": {
+          "mean": 36.79,
+          "std": 0.26
+        },
+        "Fix6_mAP": {
+          "mean": 37.89,
+          "std": 0.12
+        },
+        "A_Mi": {
+          "mean": 51.34,
+          "std": 0.13
+        },
+        "A_mAP": {
+          "mean": 32.71,
+          "std": 0.12
+        },
+        "TAV_Mi": {
+          "mean": 57.71,
+          "std": 0.18
+        },
+        "PopMix_Mi": {
+          "mean": 54.91,
+          "std": 0.09
+        },
+        "EmpMix_Mi": {
+          "mean": 54.81,
+          "std": 0.07
+        }
+      },
+      "av_top8_overlap": null
+    },
+    "dual_slot_w": {
+      "val": {
+        "AV_SampleF1_multi": {
+          "mean": 52.12,
+          "std": 0.21
+        },
+        "AV_SampleF1_all": {
+          "mean": 48.36,
+          "std": 0.19
+        },
+        "AV_CoocPairHit": {
+          "mean": 17.18,
+          "std": 0.65
+        },
+        "AV_CoocWin": {
+          "mean": 61.85,
+          "std": 0.08
+        },
+        "AV_AngerCoocFP": {
+          "mean": 24.92,
+          "std": 0.33
+        },
+        "AV_Mi": {
+          "mean": 50.17,
+          "std": 0.17
+        },
+        "AV_Ma": {
+          "mean": 30.94,
+          "std": 0.11
+        },
+        "AV_mAP": {
+          "mean": 32.28,
+          "std": 0.04
+        },
+        "Fix6_Mi": {
+          "mean": 52.14,
+          "std": 0.03
+        },
+        "Fix6_Ma": {
+          "mean": 33.78,
+          "std": 0.11
+        },
+        "Fix6_mAP": {
+          "mean": 35.08,
+          "std": 0.05
+        },
+        "A_Mi": {
+          "mean": 50.03,
+          "std": 0.04
+        },
+        "A_mAP": {
+          "mean": 30.14,
+          "std": 0.03
+        },
+        "TAV_Mi": {
+          "mean": 54.9,
+          "std": 0.12
+        },
+        "PopMix_Mi": {
+          "mean": 52.58,
+          "std": 0.06
+        },
+        "EmpMix_Mi": {
+          "mean": 53.63,
+          "std": 0.17
+        }
+      },
+      "test": {
+        "AV_SampleF1_multi": {
+          "mean": 52.64,
+          "std": 0.43
+        },
+        "AV_SampleF1_all": {
+          "mean": 52.16,
+          "std": 0.14
+        },
+        "AV_CoocPairHit": {
+          "mean": 21.82,
+          "std": 0.61
+        },
+        "AV_CoocWin": {
+          "mean": 63.48,
+          "std": 0.16
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.44,
+          "std": 0.69
+        },
+        "AV_Mi": {
+          "mean": 53.23,
+          "std": 0.15
+        },
+        "AV_Ma": {
+          "mean": 34.4,
+          "std": 0.31
+        },
+        "AV_mAP": {
+          "mean": 36.51,
+          "std": 0.23
+        },
+        "Fix6_Mi": {
+          "mean": 54.35,
+          "std": 0.09
+        },
+        "Fix6_Ma": {
+          "mean": 36.84,
+          "std": 0.27
+        },
+        "Fix6_mAP": {
+          "mean": 38.0,
+          "std": 0.12
+        },
+        "A_Mi": {
+          "mean": 51.38,
+          "std": 0.17
+        },
+        "A_mAP": {
+          "mean": 32.97,
+          "std": 0.11
+        },
+        "TAV_Mi": {
+          "mean": 57.72,
+          "std": 0.18
+        },
+        "PopMix_Mi": {
+          "mean": 54.96,
+          "std": 0.1
+        },
+        "EmpMix_Mi": {
+          "mean": 54.7,
+          "std": 0.06
+        }
+      },
+      "av_top8_overlap": 72.5
+    },
+    "dual_bal_w": {
+      "val": {
+        "AV_SampleF1_multi": {
+          "mean": 51.63,
+          "std": 0.34
+        },
+        "AV_SampleF1_all": {
+          "mean": 48.26,
+          "std": 0.09
+        },
+        "AV_CoocPairHit": {
+          "mean": 16.67,
+          "std": 0.72
+        },
+        "AV_CoocWin": {
+          "mean": 61.57,
+          "std": 0.06
+        },
+        "AV_AngerCoocFP": {
+          "mean": 24.66,
+          "std": 0.64
+        },
+        "AV_Mi": {
+          "mean": 50.06,
+          "std": 0.1
+        },
+        "AV_Ma": {
+          "mean": 30.68,
+          "std": 0.31
+        },
+        "AV_mAP": {
+          "mean": 32.17,
+          "std": 0.04
+        },
+        "Fix6_Mi": {
+          "mean": 52.05,
+          "std": 0.03
+        },
+        "Fix6_Ma": {
+          "mean": 33.57,
+          "std": 0.03
+        },
+        "Fix6_mAP": {
+          "mean": 34.98,
+          "std": 0.05
+        },
+        "A_Mi": {
+          "mean": 49.86,
+          "std": 0.19
+        },
+        "A_mAP": {
+          "mean": 29.96,
+          "std": 0.02
+        },
+        "TAV_Mi": {
+          "mean": 54.9,
+          "std": 0.12
+        },
+        "PopMix_Mi": {
+          "mean": 52.51,
+          "std": 0.02
+        },
+        "EmpMix_Mi": {
+          "mean": 53.73,
+          "std": 0.19
+        }
+      },
+      "test": {
+        "AV_SampleF1_multi": {
+          "mean": 52.42,
+          "std": 0.47
+        },
+        "AV_SampleF1_all": {
+          "mean": 52.22,
+          "std": 0.13
+        },
+        "AV_CoocPairHit": {
+          "mean": 21.6,
+          "std": 0.8
+        },
+        "AV_CoocWin": {
+          "mean": 63.38,
+          "std": 0.17
+        },
+        "AV_AngerCoocFP": {
+          "mean": 25.31,
+          "std": 1.13
+        },
+        "AV_Mi": {
+          "mean": 53.18,
+          "std": 0.19
+        },
+        "AV_Ma": {
+          "mean": 34.24,
+          "std": 0.35
+        },
+        "AV_mAP": {
+          "mean": 36.51,
+          "std": 0.21
+        },
+        "Fix6_Mi": {
+          "mean": 54.3,
+          "std": 0.09
+        },
+        "Fix6_Ma": {
+          "mean": 36.71,
+          "std": 0.23
+        },
+        "Fix6_mAP": {
+          "mean": 37.97,
+          "std": 0.12
+        },
+        "A_Mi": {
+          "mean": 51.08,
+          "std": 0.16
+        },
+        "A_mAP": {
+          "mean": 32.71,
+          "std": 0.12
+        },
+        "TAV_Mi": {
+          "mean": 57.72,
+          "std": 0.18
+        },
+        "PopMix_Mi": {
+          "mean": 54.93,
+          "std": 0.1
+        },
+        "EmpMix_Mi": {
+          "mean": 54.61,
+          "std": 0.07
+        }
+      },
+      "av_top8_overlap": 72.5
+    }
+  }
+}
