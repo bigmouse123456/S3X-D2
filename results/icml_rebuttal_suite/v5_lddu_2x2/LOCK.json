@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-12-22 23:59:52",
+  "files": {
+    "run_lddu_2x2.py": "0247d2cf9bcc51f8bc7bf59f84b5144a82d29193a4d43696db91d0a24732bed3",
+    "config.json": "43718d70809661a3524a1e88c6e7675778dd108d05358ea66d63d42f2a20400a",
+    "lddu_mean/s1.pt": "d9418483a928b845cc6517ae477689b8c0d667fc509eccce52e79358056915bb",
+    "lddu_mean/s1_valid.npz": "01ff12a76cb965e892644231491c1ae07961ecde9d6cd079472431335f5ba493",
+    "lddu_mean/s2.pt": "7a0179bff36e81d205ae3a7e8218cba37bcff8f15b01f68dc306a42decb90394",
+    "lddu_mean/s2_valid.npz": "b65cb76933080beb49f1838bc9f37fdc01745360f0d824feaa1993a6423b8788",
+    "lddu_mean/s3.pt": "f371f1148067c2831a5572decacf78f3d851f8b4711df2f46b06109e035c0da1",
+    "lddu_mean/s3_valid.npz": "964ec526da02cdf9f5bcf24e1b7ff87a4e8112dc922fc6c4df90296cfa13d95a"
+  }
+}

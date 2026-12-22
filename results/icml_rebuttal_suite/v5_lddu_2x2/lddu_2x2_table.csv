@@ -1,0 +1,5 @@
+cell,arm,Micro,Macro,Multi,mAP,TruePairs,FalsePairs
+mosei768_unaligned_lddu,Mean_noKNN,53.739,35.238,52.931,38.048,773.94,4558.44
+mosei768_unaligned_lddu,Mean+kNN,54.152,36.312,54.197,38.845,826.17,4908.67
+mosei768_unaligned_lddu,CCA_noKNN,54.262,36.341,53.766,38.721,820.06,4755.89
+mosei768_unaligned_lddu,CCA+kNN(Full),54.497,36.787,54.422,39.147,853.56,4941.5

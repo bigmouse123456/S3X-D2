@@ -1,0 +1,5 @@
+cell,Real_Micro,Real_Macro,Real_mAP,ZeroHist_Micro,ZeroHist_Macro,ZeroHist_mAP,dMi,lo_Mi,hi_Mi,sig_Mi,dMa,lo_Ma,hi_Ma,sig_Ma,dmAP,lo_mAP,hi_mAP,sig_mAP
+mosei768_aligned_tailor,53.27,32.423,36.756,52.914,31.627,36.284,0.356,0.181,0.536,True,0.796,0.535,1.047,True,0.473,0.29,0.656,True
+m3ed_carat,51.162,30.493,32.501,50.925,30.117,31.479,0.237,-0.51,0.967,False,0.377,0.039,0.715,True,1.022,0.696,1.436,True
+m3ed_lddu,51.424,31.363,33.117,51.019,31.299,32.366,0.405,0.036,0.741,True,0.064,-0.18,0.311,False,0.751,0.479,1.072,True
+m3ed_tailor,51.526,31.362,32.861,51.157,31.177,32.229,0.369,-0.109,0.849,False,0.185,0.03,0.344,True,0.632,0.402,0.907,True

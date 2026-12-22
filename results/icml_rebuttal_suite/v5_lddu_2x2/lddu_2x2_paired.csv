@@ -1,0 +1,5 @@
+cell,contrast,dMi,lo_Mi,hi_Mi,sig_Mi,dMa,lo_Ma,hi_Ma,sig_Ma,dmAP,lo_mAP,hi_mAP,sig_mAP,dTP,sig_TP
+mosei768_unaligned_lddu,CCA+kNN - Mean+kNN (Recon w/ kNN),0.345,0.186,0.503,True,0.475,0.245,0.717,True,0.303,0.144,0.463,True,27.39,True
+mosei768_unaligned_lddu,CCA_noKNN - Mean_noKNN (Recon no kNN),0.523,0.308,0.749,True,1.103,0.802,1.441,True,0.673,0.455,0.878,True,46.11,True
+mosei768_unaligned_lddu,Mean+kNN - Mean_noKNN (kNN on Mean),0.412,0.209,0.625,True,1.074,0.775,1.375,True,0.797,0.528,1.072,True,52.22,True
+mosei768_unaligned_lddu,CCA+kNN - CCA_noKNN (kNN on CCA),0.235,0.131,0.345,True,0.446,0.25,0.655,True,0.427,0.259,0.592,True,33.5,True
