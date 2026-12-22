@@ -1,0 +1,36 @@
+{
+  "id_alignment": {
+    "mo": {
+      "dataset": "CMU-MOSEI 768-d",
+      "n_train": 16326,
+      "n_valid": 1871,
+      "n_test": 4659,
+      "groups_train": 2249,
+      "groups_valid": 300,
+      "groups_test": 676,
+      "group_overlap_tr_te": 0,
+      "group_overlap_va_te": 0,
+      "group_overlap_tr_va": 0
+    },
+    "utt": {
+      "dataset": "Utterance-level M3ED",
+      "n_train": 17427,
+      "n_valid": 2821,
+      "n_test": 4201,
+      "groups_train": 38,
+      "groups_valid": 7,
+      "groups_test": 11,
+      "group_overlap_tr_te": 0,
+      "group_overlap_va_te": 0,
+      "group_overlap_tr_va": 0
+    }
+  },
+  "text_leak_perturbation": {
+    "m3ed_CleanCtxHead_AV": 0.0,
+    "m3ed_CleanCtxHead_A": 0.0,
+    "m3ed_CleanCtxHead_V": 0.0,
+    "mosei_CleanCtxHead_AV": 0.0,
+    "mosei_CleanCtxHead_A": 0.0,
+    "mosei_CleanCtxHead_V": 0.0
+  }
+}

@@ -1,0 +1,13 @@
+cell,arm,Micro,Macro,Multi,mAP,TruePairs,FalsePairs
+mosei768_unaligned_tailor,Mean_noKNN,52.393,31.87,50.512,36.599,731.39,4553.33
+mosei768_unaligned_tailor,Mean+kNN,52.942,33.736,51.971,37.068,777.83,4953.11
+mosei768_unaligned_tailor,CCA_noKNN,53.057,33.555,51.813,37.085,769.22,4870.72
+mosei768_unaligned_tailor,CCA+kNN(Full),53.261,34.566,52.64,37.328,807.67,5163.33
+mosei768_aligned_tailor,Mean_noKNN,53.165,32.483,52.404,36.364,764.56,4995.22
+mosei768_aligned_tailor,Mean+kNN,53.199,32.554,52.017,36.632,751.72,4753.67
+mosei768_aligned_tailor,CCA_noKNN,53.22,32.123,51.749,36.614,731.61,4610.61
+mosei768_aligned_tailor,CCA+kNN(Full),53.27,32.423,51.943,36.756,745.44,4686.89
+m3ed_tailor,Mean_noKNN,51.525,31.251,45.457,32.774,60.56,2097.06
+m3ed_tailor,Mean+kNN,51.528,31.322,45.371,32.815,59.89,2119.22
+m3ed_tailor,CCA_noKNN,51.514,31.425,45.441,32.842,60.89,2094.39
+m3ed_tailor,CCA+kNN(Full),51.526,31.362,45.408,32.861,59.56,2116.94

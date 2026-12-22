@@ -1,0 +1,10 @@
+cell,C0_mAP,C0M2M3_mAP,Full_mAP,d_vs_C0,lo_vs_C0,hi_vs_C0,sig_vs_C0,d_vs_C0M2M3,lo_vs_C0M2M3,hi_vs_C0M2M3,sig_vs_C0M2M3
+mosei768_unaligned_carat,34.525,39.224,40.554,6.029,5.077,6.925,True,1.329,0.939,1.695,True
+mosei768_unaligned_lddu,33.938,38.033,39.147,5.21,4.283,6.093,True,1.114,0.75,1.478,True
+mosei768_unaligned_tailor,35.137,36.604,37.328,2.191,1.647,2.749,True,0.725,0.455,0.976,True
+mosei768_aligned_carat,34.434,37.001,37.181,2.747,2.196,3.288,True,0.18,-0.008,0.365,False
+mosei768_aligned_lddu,35.422,36.853,37.201,1.779,1.358,2.171,True,0.348,0.206,0.505,True
+mosei768_aligned_tailor,33.698,36.325,36.756,3.058,2.381,3.725,True,0.431,0.256,0.599,True
+m3ed_carat,27.499,31.926,32.501,5.003,4.319,5.938,True,0.576,0.308,0.929,True
+m3ed_lddu,28.417,32.007,33.117,4.7,4.135,5.274,True,1.11,0.814,1.347,True
+m3ed_tailor,31.662,32.679,32.861,1.198,0.84,1.504,True,0.182,0.037,0.33,True

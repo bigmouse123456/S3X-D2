@@ -1,0 +1,10 @@
+cell,dMi_vs_C0,sig_Mi_C0,dMa_vs_C0,sig_Ma_C0,dTP_vs_C0,sig_TP_C0,dMi_vs_C0M2M3,sig_Mi_C0M2M3,dTP_vs_C0M2M3,sig_TP_C0M2M3
+mosei768_unaligned_carat,1.73,True,4.664,True,47.11,True,0.466,True,6.0,False
+mosei768_unaligned_lddu,1.275,True,4.939,True,37.67,True,0.486,True,8.83,False
+mosei768_unaligned_tailor,0.114,False,0.308,True,-1.33,False,0.081,False,1.11,False
+mosei768_aligned_carat,0.588,True,3.501,True,40.78,True,0.11,True,10.39,True
+mosei768_aligned_lddu,0.203,True,1.627,True,10.83,True,0.098,True,7.0,True
+mosei768_aligned_tailor,0.59,True,2.114,True,20.17,True,-0.149,False,-9.5,True
+m3ed_carat,1.381,True,5.954,True,15.11,True,0.502,True,-2.06,True
+m3ed_lddu,0.935,True,6.19,True,9.94,True,0.49,True,0.56,False
+m3ed_tailor,0.152,False,0.588,True,5.33,True,0.192,True,0.22,False

@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-22 20:05:57",
+  "files": {
+    "run_p1_2_m2_same_arch.py": "b8b5dfe0da294b8d215ccd34c28460e92dd4efd4fe629ca8ba14c5ea8fc0d386",
+    "p1_2_config.json": "0910406f319ef52a99cfbaa16a44a7bab4329e7beaae47e58cb4b48069bc8f11",
+    "m3ed_zerohist/ZeroHist1.pt": "a8a33da37ab424667eb68265c9863beb823bd938226ecae40e64742026e3581c",
+    "m3ed_zerohist/ZeroHist1_valid.npz": "d94108cdf465947c617af7584263d63919c4ace89a71388ac8cd6cb34bd771cf",
+    "m3ed_zerohist/ZeroHist2.pt": "7fe3ccea9b4fca364dcad4325820e906f74d7e2ee05fb43978006c0e5ce60de4",
+    "m3ed_zerohist/ZeroHist2_valid.npz": "02a5699c18d5ba2946e53e7f10ca426ffebe21199330d7a8fe5dce36df130a6b",
+    "m3ed_zerohist/ZeroHist3.pt": "cc1a77b589bd3b187f9a6dc088de9b9736fdc7210891826e5b826ec7ec6268fb",
+    "m3ed_zerohist/ZeroHist3_valid.npz": "109e0dc49233080471709c48e50ef24151bc5a50e41c399aa6d2335625d77a50",
+    "mosei_aligned_zerohist/ZeroHist1.pt": "b02f3502ed391dc6d56a73fdac2dfe4e565c3d5efd5e7547a6bd97a283ae981a",
+    "mosei_aligned_zerohist/ZeroHist1_valid.npz": "41f60af954aa1f20d48bb83dc929140dc6e8a8880eb279cc5f421564880a7d64",
+    "mosei_aligned_zerohist/ZeroHist2.pt": "22bef52d3d59347643dc3704cabf8be76c3d9f965597f2f816b7d7162d8c4dc4",
+    "mosei_aligned_zerohist/ZeroHist2_valid.npz": "e508a64cbdf641acfe29e339d71c94ae23399df9a075e12a8cda873613c17e01",
+    "mosei_aligned_zerohist/ZeroHist3.pt": "37553ce5ada9f09fa773e76920f62ce2d2ce4c8b3859723e585c91ff8427460a",
+    "mosei_aligned_zerohist/ZeroHist3_valid.npz": "d45808bc0c7c166040933dee075bcacc8bf24c89c235218bb1eac5b9a6bdd79c"
+  }
+}

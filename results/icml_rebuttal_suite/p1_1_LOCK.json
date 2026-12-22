@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-12-22 19:49:52",
+  "files": {
+    "run_p0_and_p1_1.py": "04907453053127ace9215ecaa705975e9686dfdf76881e0b3ef287fac2689635",
+    "U_mean_s1_valid.npz": "3ad8284c1a50f096a3d6988a69b59717cf3856f3783ee9bf2c5d2b9e913cb921",
+    "U_mean_s2_valid.npz": "589839447a168e4cd9a63ed3c34da5097b6b8bae67d038ccb0a912fca085662d",
+    "U_mean_s3_valid.npz": "7cc9de0e55328974c8b4917c21b1b049507d9c990da7db5eecb8d50cde925931",
+    "A_mean_s1_valid.npz": "611f4ebec1cf1d689b43629a63a4d02bc48e8fd27bdaf80ca86f764e3da489bb",
+    "A_mean_s2_valid.npz": "286d0bee4f44d51c43a94c0db93ef71dfbfa6debacebc3e975c3e641a67eadeb",
+    "A_mean_s3_valid.npz": "5ae18ee392d366af6b558e02108900a2f70d72b7794a1a94ce2a7642e2201477",
+    "M_mean_s1_valid.npz": "88a9af9a86c1236e8c68e12b87b50309b485abbb60f205fd60549a53871ff403",
+    "M_mean_s2_valid.npz": "d7512f5e3ff6aeba96f17768a578139a5d8064509e6536a6b5a15a17b6f6b3a4",
+    "M_mean_s3_valid.npz": "643a0d6f0ccc54803dd1b08e6ca7e2b2db80b319548c79bd216edac1ed8b8d27",
+    "p1_1_config.json": "526bc4c07d252a4619d1d74f2e09fccdb02cdde912f849b51f881695b27fd006"
+  }
+}

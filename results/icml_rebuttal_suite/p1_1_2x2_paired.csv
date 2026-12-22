@@ -1,0 +1,10 @@
+cell,contrast,dMi,lo_Mi,hi_Mi,sig_Mi,dMa,lo_Ma,hi_Ma,sig_Ma,dmAP,lo_mAP,hi_mAP,sig_mAP,dTP,sig_TP
+mosei768_unaligned_tailor,CCA+kNN - Mean+kNN (Recon w/ kNN),0.319,0.138,0.518,True,0.83,0.522,1.131,True,0.26,0.122,0.404,True,29.83,True
+mosei768_unaligned_tailor,Mean+kNN - Mean_noKNN (kNN on Mean),0.549,0.313,0.783,True,1.866,1.603,2.131,True,0.469,0.278,0.638,True,46.44,True
+mosei768_unaligned_tailor,CCA+kNN - CCA_noKNN (kNN on CCA),0.205,0.04,0.361,True,1.011,0.816,1.184,True,0.243,0.122,0.363,True,38.44,True
+mosei768_aligned_tailor,CCA+kNN - Mean+kNN (Recon w/ kNN),0.071,-0.019,0.16,False,-0.13,-0.274,0.004,False,0.124,0.038,0.206,True,-6.28,False
+mosei768_aligned_tailor,Mean+kNN - Mean_noKNN (kNN on Mean),0.034,-0.082,0.144,False,0.071,-0.09,0.228,False,0.269,0.163,0.367,True,-12.83,True
+mosei768_aligned_tailor,CCA+kNN - CCA_noKNN (kNN on CCA),0.049,-0.018,0.113,False,0.3,0.197,0.404,True,0.142,0.075,0.21,True,13.83,True
+m3ed_tailor,CCA+kNN - Mean+kNN (Recon w/ kNN),-0.001,-0.044,0.044,False,0.04,-0.023,0.118,False,0.046,0.008,0.108,True,-0.33,False
+m3ed_tailor,Mean+kNN - Mean_noKNN (kNN on Mean),0.002,-0.043,0.045,False,0.071,-0.007,0.14,False,0.041,-0.022,0.083,False,-0.67,False
+m3ed_tailor,CCA+kNN - CCA_noKNN (kNN on CCA),0.012,-0.045,0.077,False,-0.063,-0.169,0.045,False,0.019,-0.036,0.065,False,-1.33,False
