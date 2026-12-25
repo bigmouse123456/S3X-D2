@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="320" viewBox="0 0 1140 320">
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#1f2937;} .title{font-size:14px;font-weight:bold;} .lbl{font-size:11px;} .val{font-size:10.5px;font-weight:bold;}</style>
+<rect width="1140" height="320" fill="#ffffff"/>
+<text class="title" x="216" y="28" text-anchor="middle">ΔmAP (M1 Gain)</text>
+<text class="lbl" x="101.0" y="48" text-anchor="middle">TA (-V)</text>
+<text class="lbl" x="147.0" y="48" text-anchor="middle">TV (-A)</text>
+<text class="lbl" x="193.0" y="48" text-anchor="middle">AV (-T)</text>
+<text class="lbl" x="239.0" y="48" text-anchor="middle">T (-AV)</text>
+<text class="lbl" x="285.0" y="48" text-anchor="middle">A (-TV)</text>
+<text class="lbl" x="331.0" y="48" text-anchor="middle">V (-TA)</text>
+<text class="lbl" x="70" y="81.0" text-anchor="end" font-weight="normal">MOSEI-U</text>
+<rect x="78" y="56" width="46" height="42" fill="rgb(255,220,211)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="101.0" y="81.0" text-anchor="middle">+0.37*</text>
+<rect x="124" y="56" width="46" height="42" fill="rgb(255,221,213)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="147.0" y="81.0" text-anchor="middle">+0.35*</text>
+<rect x="170" y="56" width="46" height="42" fill="rgb(255,100,60)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="193.0" y="81.0" text-anchor="middle">+1.65*</text>
+<rect x="216" y="56" width="46" height="42" fill="rgb(255,239,235)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="239.0" y="81.0" text-anchor="middle">+0.16*</text>
+<rect x="262" y="56" width="46" height="42" fill="rgb(255,105,66)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="285.0" y="81.0" text-anchor="middle">+1.59*</text>
+<rect x="308" y="56" width="46" height="42" fill="rgb(255,106,67)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="331.0" y="81.0" text-anchor="middle">+1.58*</text>
+<text class="lbl" x="70" y="123.0" text-anchor="end" font-weight="normal">MOSEI-A</text>
+<rect x="78" y="98" width="46" height="42" fill="rgb(255,247,245)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="101.0" y="123.0" text-anchor="middle">+0.08</text>
+<rect x="124" y="98" width="46" height="42" fill="rgb(255,237,233)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="147.0" y="123.0" text-anchor="middle">+0.18*</text>
+<rect x="170" y="98" width="46" height="42" fill="rgb(255,238,234)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="193.0" y="123.0" text-anchor="middle">+0.17</text>
+<rect x="216" y="98" width="46" height="42" fill="rgb(255,238,234)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="239.0" y="123.0" text-anchor="middle">+0.17*</text>
+<rect x="262" y="98" width="46" height="42" fill="rgb(255,207,195)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="285.0" y="123.0" text-anchor="middle">+0.50*</text>
+<rect x="308" y="98" width="46" height="42" fill="rgb(255,205,192)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="331.0" y="123.0" text-anchor="middle">+0.53*</text>
+<text class="lbl" x="70" y="165.0" text-anchor="end" font-weight="normal">M3ED</text>
+<rect x="78" y="140" width="46" height="42" fill="rgb(255,209,197)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="101.0" y="165.0" text-anchor="middle">+0.49*</text>
+<rect x="124" y="140" width="46" height="42" fill="rgb(255,197,183)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="147.0" y="165.0" text-anchor="middle">+0.61*</text>
+<rect x="170" y="140" width="46" height="42" fill="rgb(255,220,212)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="193.0" y="165.0" text-anchor="middle">+0.36*</text>
+<rect x="216" y="140" width="46" height="42" fill="rgb(255,214,203)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="239.0" y="165.0" text-anchor="middle">+0.44*</text>
+<rect x="262" y="140" width="46" height="42" fill="rgb(255,227,219)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="285.0" y="165.0" text-anchor="middle">+0.30*</text>
+<rect x="308" y="140" width="46" height="42" fill="rgb(255,216,206)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="331.0" y="165.0" text-anchor="middle">+0.41*</text>
+<text class="lbl" x="70" y="207.0" text-anchor="end" font-weight="bold">ALL-9</text>
+<rect x="78" y="182" width="46" height="42" fill="rgb(255,225,218)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="101.0" y="207.0" text-anchor="middle">+0.31*</text>
+<rect x="124" y="182" width="46" height="42" fill="rgb(255,219,209)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="147.0" y="207.0" text-anchor="middle">+0.38*</text>
+<rect x="170" y="182" width="46" height="42" fill="rgb(255,186,168)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="193.0" y="207.0" text-anchor="middle">+0.73*</text>
+<rect x="216" y="182" width="46" height="42" fill="rgb(255,230,224)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="239.0" y="207.0" text-anchor="middle">+0.26*</text>
+<rect x="262" y="182" width="46" height="42" fill="rgb(255,180,160)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="285.0" y="207.0" text-anchor="middle">+0.80*</text>
+<rect x="308" y="182" width="46" height="42" fill="rgb(255,176,155)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="331.0" y="207.0" text-anchor="middle">+0.84*</text>
+<text class="lbl" x="216" y="246" text-anchor="middle" fill="#6b7280">(* 20k grouped bootstrap 95% CI excludes 0)</text>
+<text class="title" x="576" y="28" text-anchor="middle">ΔMicro-F1 (M1 Gain)</text>
+<text class="lbl" x="461.0" y="48" text-anchor="middle">TA (-V)</text>
+<text class="lbl" x="507.0" y="48" text-anchor="middle">TV (-A)</text>
+<text class="lbl" x="553.0" y="48" text-anchor="middle">AV (-T)</text>
+<text class="lbl" x="599.0" y="48" text-anchor="middle">T (-AV)</text>
+<text class="lbl" x="645.0" y="48" text-anchor="middle">A (-TV)</text>
+<text class="lbl" x="691.0" y="48" text-anchor="middle">V (-TA)</text>
+<rect x="438" y="56" width="46" height="42" fill="rgb(255,195,180)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="461.0" y="81.0" text-anchor="middle">+0.30*</text>
+<rect x="484" y="56" width="46" height="42" fill="rgb(255,209,198)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="507.0" y="81.0" text-anchor="middle">+0.23*</text>
+<rect x="530" y="56" width="46" height="42" fill="rgb(255,125,91)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="553.0" y="81.0" text-anchor="middle">+0.66*</text>
+<rect x="576" y="56" width="46" height="42" fill="rgb(255,244,241)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="599.0" y="81.0" text-anchor="middle">+0.05</text>
+<rect x="622" y="56" width="46" height="42" fill="rgb(255,100,60)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="645.0" y="81.0" text-anchor="middle">+0.78*</text>
+<rect x="668" y="56" width="46" height="42" fill="rgb(255,105,67)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="691.0" y="81.0" text-anchor="middle">+0.75*</text>
+<rect x="438" y="98" width="46" height="42" fill="rgb(224,235,255)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="461.0" y="123.0" text-anchor="middle">-0.14</text>
+<rect x="484" y="98" width="46" height="42" fill="rgb(237,244,255)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="507.0" y="123.0" text-anchor="middle">-0.08</text>
+<rect x="530" y="98" width="46" height="42" fill="rgb(255,253,253)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="553.0" y="123.0" text-anchor="middle">+0.01</text>
+<rect x="576" y="98" width="46" height="42" fill="rgb(238,244,255)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="599.0" y="123.0" text-anchor="middle">-0.07</text>
+<rect x="622" y="98" width="46" height="42" fill="rgb(211,227,255)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="645.0" y="123.0" text-anchor="middle">-0.19</text>
+<rect x="668" y="98" width="46" height="42" fill="rgb(255,239,235)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="691.0" y="123.0" text-anchor="middle">+0.08</text>
+<rect x="438" y="140" width="46" height="42" fill="rgb(255,161,137)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="461.0" y="165.0" text-anchor="middle">+0.47*</text>
+<rect x="484" y="140" width="46" height="42" fill="rgb(255,152,125)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="507.0" y="165.0" text-anchor="middle">+0.52*</text>
+<rect x="530" y="140" width="46" height="42" fill="rgb(255,140,110)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="553.0" y="165.0" text-anchor="middle">+0.58*</text>
+<rect x="576" y="140" width="46" height="42" fill="rgb(255,216,206)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="599.0" y="165.0" text-anchor="middle">+0.20</text>
+<rect x="622" y="140" width="46" height="42" fill="rgb(255,140,110)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="645.0" y="165.0" text-anchor="middle">+0.58*</text>
+<rect x="668" y="140" width="46" height="42" fill="rgb(255,120,85)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="691.0" y="165.0" text-anchor="middle">+0.68*</text>
+<rect x="438" y="182" width="46" height="42" fill="rgb(255,213,202)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="461.0" y="207.0" text-anchor="middle">+0.21*</text>
+<rect x="484" y="182" width="46" height="42" fill="rgb(255,210,199)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="507.0" y="207.0" text-anchor="middle">+0.22*</text>
+<rect x="530" y="182" width="46" height="42" fill="rgb(255,172,151)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="553.0" y="207.0" text-anchor="middle">+0.41*</text>
+<rect x="576" y="182" width="46" height="42" fill="rgb(255,243,240)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="599.0" y="207.0" text-anchor="middle">+0.06</text>
+<rect x="622" y="182" width="46" height="42" fill="rgb(255,177,158)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="645.0" y="207.0" text-anchor="middle">+0.39*</text>
+<rect x="668" y="182" width="46" height="42" fill="rgb(255,155,129)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="691.0" y="207.0" text-anchor="middle">+0.50*</text>
+<text class="lbl" x="576" y="246" text-anchor="middle" fill="#6b7280">(* 20k grouped bootstrap 95% CI excludes 0)</text>
+<text class="title" x="936" y="28" text-anchor="middle">ΔMacro-F1 (M1 Gain)</text>
+<text class="lbl" x="821.0" y="48" text-anchor="middle">TA (-V)</text>
+<text class="lbl" x="867.0" y="48" text-anchor="middle">TV (-A)</text>
+<text class="lbl" x="913.0" y="48" text-anchor="middle">AV (-T)</text>
+<text class="lbl" x="959.0" y="48" text-anchor="middle">T (-AV)</text>
+<text class="lbl" x="1005.0" y="48" text-anchor="middle">A (-TV)</text>
+<text class="lbl" x="1051.0" y="48" text-anchor="middle">V (-TA)</text>
+<rect x="798" y="56" width="46" height="42" fill="rgb(255,228,221)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="821.0" y="81.0" text-anchor="middle">+0.28</text>
+<rect x="844" y="56" width="46" height="42" fill="rgb(255,216,205)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="867.0" y="81.0" text-anchor="middle">+0.40*</text>
+<rect x="890" y="56" width="46" height="42" fill="rgb(255,100,60)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="913.0" y="81.0" text-anchor="middle">+1.60*</text>
+<rect x="936" y="56" width="46" height="42" fill="rgb(255,233,228)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="959.0" y="81.0" text-anchor="middle">+0.22</text>
+<rect x="982" y="56" width="46" height="42" fill="rgb(255,130,97)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="1005.0" y="81.0" text-anchor="middle">+1.29*</text>
+<rect x="1028" y="56" width="46" height="42" fill="rgb(255,100,60)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="1051.0" y="81.0" text-anchor="middle">+1.60*</text>
+<rect x="798" y="98" width="46" height="42" fill="rgb(255,201,187)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="821.0" y="123.0" text-anchor="middle">+0.55*</text>
+<rect x="844" y="98" width="46" height="42" fill="rgb(255,214,204)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="867.0" y="123.0" text-anchor="middle">+0.42*</text>
+<rect x="890" y="98" width="46" height="42" fill="rgb(239,245,255)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="913.0" y="123.0" text-anchor="middle">-0.14</text>
+<rect x="936" y="98" width="46" height="42" fill="rgb(255,196,181)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="959.0" y="123.0" text-anchor="middle">+0.61*</text>
+<rect x="982" y="98" width="46" height="42" fill="rgb(132,177,255)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="1005.0" y="123.0" text-anchor="middle">-1.12*</text>
+<rect x="1028" y="98" width="46" height="42" fill="rgb(229,239,255)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="1051.0" y="123.0" text-anchor="middle">-0.23</text>
+<rect x="798" y="140" width="46" height="42" fill="rgb(255,192,176)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="821.0" y="165.0" text-anchor="middle">+0.65*</text>
+<rect x="844" y="140" width="46" height="42" fill="rgb(255,187,170)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="867.0" y="165.0" text-anchor="middle">+0.69*</text>
+<rect x="890" y="140" width="46" height="42" fill="rgb(255,213,203)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="913.0" y="165.0" text-anchor="middle">+0.43*</text>
+<rect x="936" y="140" width="46" height="42" fill="rgb(255,247,245)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="959.0" y="165.0" text-anchor="middle">+0.08</text>
+<rect x="982" y="140" width="46" height="42" fill="rgb(255,251,250)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="1005.0" y="165.0" text-anchor="middle">+0.04</text>
+<rect x="1028" y="140" width="46" height="42" fill="rgb(255,193,177)" stroke="#e5e7eb" stroke-width="1"/>
+<text class="val" x="1051.0" y="165.0" text-anchor="middle">+0.63*</text>
+<rect x="798" y="182" width="46" height="42" fill="rgb(255,207,195)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="821.0" y="207.0" text-anchor="middle">+0.49*</text>
+<rect x="844" y="182" width="46" height="42" fill="rgb(255,206,193)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="867.0" y="207.0" text-anchor="middle">+0.51*</text>
+<rect x="890" y="182" width="46" height="42" fill="rgb(255,194,178)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="913.0" y="207.0" text-anchor="middle">+0.63*</text>
+<rect x="936" y="182" width="46" height="42" fill="rgb(255,225,218)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="959.0" y="207.0" text-anchor="middle">+0.30*</text>
+<rect x="982" y="182" width="46" height="42" fill="rgb(255,248,246)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="1005.0" y="207.0" text-anchor="middle">+0.07</text>
+<rect x="1028" y="182" width="46" height="42" fill="rgb(255,190,173)" stroke="#111827" stroke-width="1.4"/>
+<text class="val" x="1051.0" y="207.0" text-anchor="middle">+0.67*</text>
+<text class="lbl" x="936" y="246" text-anchor="middle" fill="#6b7280">(* 20k grouped bootstrap 95% CI excludes 0)</text>
+</svg>
