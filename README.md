@@ -4,6 +4,23 @@ Dual-level recovery for multi-label emotion recognition with missing modalities.
 
 [中文说明](README.zh-CN.md) · [Training and calibration](s3x_all_matrix/core.py) · [D2 decoder](decoder_slim_nine/decoder.py) · [Tests](tests/test_method.py)
 
+## Latest Frozen Version: OrigM1 + SharedRaw B10 M2 + Native-K N2
+
+The frozen primary method upgrades the parallel context branch and simplifies the decoder while keeping the M1 retrieval-reconstruction branch (`OrigM1`) unchanged:
+
+- **M1 (`OrigM1`)**: 48-d regularized MCCA cross-group Top-16 retrieval, Ridge-initialized linear reconstruction, cloned downstream head, and kNN label vote.
+- **M2 (`SharedRaw B10`)**: Parallel raw-feature history context branch (`UnifiedCtxHeadMultiDim`) trained with `BCE + 0.1 * MultiRank + 0.1 * PairCount` ([`m2_sharedraw_phase2/m2_models.py`](m2_sharedraw_phase2/m2_models.py), [`m2_sharedraw_phase3/phase3_losses.py`](m2_sharedraw_phase3/phase3_losses.py)).
+- **M3 (`Native-K N2`)**: Removes D1 count matching; preserves native per-utterance count `K_i = count(p_i > 0.25)` and applies a single validation-selected scalar `alpha` for prior reranking `TopK(logit(p_i) - alpha * logit(pi), K_i)` ([`b10_native_calibration/`](b10_native_calibration/)).
+
+Across all 9 official settings (3 backbones × 3 protocols, 3 seeds, 6 missing conditions), **`OrigM1 + B10 + N2`** achieves **Micro 53.599 / Macro 35.314 / mAP 37.406 / Multi-F1 51.578 / TruePairs 584.2 / FalsePairs 3784.3**, significantly outperforming historical `P0+D2` on all 6 metrics (`Micro +0.602*`, `Macro +1.637*`, `mAP +1.112*`, `Multi +0.901*`, `TruePairs +20.0*`, `FalsePairs -159.4*`).
+
+Key code and locked audit artifacts:
+- Official 2×2×2 module ablation, loss 2×2, history H0–H4, and Holm correction: [`b10_n2_final_ablation/`](b10_n2_final_ablation/) · [`results/b10_n2_final_ablation/`](results/b10_n2_final_ablation/)
+- External 6-setting transfer (`MERP-U2`, `RAMer-inspired`) & B1/B4/B10 comparisons: [`b10_n2_transfer_audit/`](b10_n2_transfer_audit/) · [`results/b10_n2_transfer_audit/`](results/b10_n2_transfer_audit/)
+- Equal-FalsePairs operating-point & RTX 5090 E2E efficiency audit: [`b10_operating_point_audit/`](b10_operating_point_audit/) · [`results/b10_operating_point_audit/`](results/b10_operating_point_audit/)
+- 20,000-resample exact-tie Holm audit, M1 matched-training controls, M3 threshold baselines, and text-missing interaction: [`final_pre_submission_closure/`](final_pre_submission_closure/) · [`results/final_pre_submission_closure/`](results/final_pre_submission_closure/)
+- Full-retrain 5-fold grouped outer CV (M³ED × TAILOR & MOSEI-U × CARAT): [`outer_m3ed_tailor_20261225/`](outer_m3ed_tailor_20261225/) · [`outer_moseiu_carat_20261225/`](outer_moseiu_carat_20261225/) · [`results/outer_m3ed_tailor_20261225/`](results/outer_m3ed_tailor_20261225/) · [`results/outer_moseiu_carat_20261225/`](results/outer_moseiu_carat_20261225/)
+
 ## Results
 
 [Main table and 95% intervals](results/s3x_all_matrix_audit/cross_review/unified_nine.csv) · [Experiments and ablations](results/) · [Gemini visualizations](results/paper_figures/visualizations/) · [D2 figures in English](results/visual_study_d2/D2_en.pdf) · [Download index](results/FILES.csv)

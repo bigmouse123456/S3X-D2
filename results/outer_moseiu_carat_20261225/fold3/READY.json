@@ -1,0 +1,11 @@
+{
+  "../PROTOCOL.json": "57deb543ce15dffb675d659c3e79ed563eb868fa1320de23988f1b6bbdf2a112",
+  "../adapters.py": "a698d802d27a50eb1d68efb7d7f6ae3dd795dd268060d564f21fac16623f23eb",
+  "BASE.json": "66fdbeeeab5e9824a14a5c3c4d452aa30984516186615c5058cc2a3a118d4c0a",
+  "M1.json": "24e35ccfdd12bb488d80fe0a03ee9b7278eb61559dfd443715b00d22a6df0781",
+  "b10/READY.json": "cce49972dadc88ef673a19e360c394fb2dbc69fb3605669a8008138736ddaf05",
+  "c0_parity.json": "77eae4172a09d0e69b2a6f2f08a2ed88fae985c8bcb0b7cfc7aaf6cae126730a",
+  "c0_valid.npz": "4176d3d0e26a4987f704a17bcab4a486ce3e3e1c055a18c37effee22db3a4e87",
+  "cfg.json": "89fb5116a942241e74d7069d08d75f6f60c8e0dac52b6796ab112388b3f58e69",
+  "runtime.json": "592188b1bf55b85a828f0e1b2b7edcfb4d08f9cd7db1843eb1f0354a25395a1c"
+}

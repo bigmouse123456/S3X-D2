@@ -1,0 +1,11 @@
+{
+  "../../context_cv.py": "5b6411f1d41c04a0c19a2149e6d6128c3b6d9d31e7eef97ff621a39bc0950f13",
+  "B10_s1.pt": "936a841ebf2a4f6cc63b270481d455cf006e5e21763cfd84af555ff8a072b246",
+  "B10_s1_valid.npz": "89ec962c45ba60d9ccfbcc0e55b811b3bb0b19f96ecb807de42629cd06e69246",
+  "B10_s2.pt": "ec8599636dc41bfb6dad1e98bdad7dcdbf0c6084ccb54a73c0ecbfaffea1fc4b",
+  "B10_s2_valid.npz": "4526868a915392d47bd1dcaff2781f4f09130c667dee41bf7ab6cfecf06f964d",
+  "B10_s3.pt": "dd191503ae3c2a65930f653dde78dac9fbea4c653e801b6a6ffcd3067342d57b",
+  "B10_s3_valid.npz": "05e57cd41dc832e64afbf56dade364b4ed2bebc43d5e9defd10ab8beea1d16d4",
+  "meta.json": "ba4a6dc3ba8da7e2c19cdd13e43ae56b30deb78dd77270d5a9919066a90de14f",
+  "norm.npz": "d050beeb0b632ef599870675c2657a3867550218cd6a1cc098da17237c7eda4d"
+}

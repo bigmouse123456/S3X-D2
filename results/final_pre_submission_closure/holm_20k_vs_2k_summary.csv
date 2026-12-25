@@ -1,0 +1,8 @@
+family,n_tests,sig_2k,sig_20k,min_p_holm_20k
+Family_A_Standalone_B10,42,33,33,0.0042
+Family_B_B10_Budget,48,15,15,0.0048
+Family_C_M1_Mechanism,114,0,26,0.011399
+Family_C_Ext5_with_UCARAT,144,N/A,43,0.014399
+Family_D_MERP3_Transfer,24,20,20,0.0024
+Family_E_RAMer3_Transfer,24,16,17,0.0024
+Family_F_M1_Factorial_5Cell,60,N/A,24,0.006

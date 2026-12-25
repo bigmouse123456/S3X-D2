@@ -1,0 +1,34 @@
+{
+  "arm": "B10",
+  "elapsed_sec": 52.95,
+  "leak_max_diff": {
+    "seed_1": 0.0,
+    "seed_2": 0.0,
+    "seed_3": 0.0
+  },
+  "params": 343317,
+  "proto": "M3ED",
+  "seeds": [
+    {
+      "best_ep": 6,
+      "params": 343317,
+      "seed": 1,
+      "val_obj": 0.3966425061225891
+    },
+    {
+      "best_ep": 5,
+      "params": 343317,
+      "seed": 2,
+      "val_obj": 0.3961004614830017
+    },
+    {
+      "best_ep": 6,
+      "params": 343317,
+      "seed": 3,
+      "val_obj": 0.39487162232398987
+    }
+  ],
+  "valid_raw_corr_Chat_Chard025": 0.503,
+  "valid_raw_corr_Chat_Ctrue": 0.2123,
+  "valid_raw_mean_Chat": 0.36329586470099934
+}

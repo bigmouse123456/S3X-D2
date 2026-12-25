@@ -1,0 +1,15 @@
+{
+  "all_6_numpy_crosscheck_max_err": 0.0,
+  "per_item_errors": {
+    "1_Full_ALL9_Micro_maxerr": 0.0,
+    "2_StandaloneB10_ALL9_Macro_err": 0.0,
+    "3_B10_vs_B1_Native_Micro_err": 0.0,
+    "4_B10_vs_B1_EqFPair_Macro_err": 0.0,
+    "5_M1_R3_vs_R1_UTailor_Macro_err": 0.0,
+    "6_MERP3_E4_vs_E3_Macro_err": 0.0
+  },
+  "degenerate_nonzero_ci_count": 0,
+  "zero_pvalue_count": 0,
+  "boolean_sig_strictly_used": true,
+  "passed_all_quality_checks": true
+}

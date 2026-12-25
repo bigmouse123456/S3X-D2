@@ -1,0 +1,7 @@
+proto,split,total_samples,has_hist_samples,k1_samples,k2_samples,insufficient_pool_samples,insufficient_pool_rate_has_hist,effectively_randomizable_samples,effectively_randomizable_rate_all,effectively_randomizable_rate_has_hist,set_changed_rate_has_hist,set_changed_rate_randomizable,mean_overlap_rate_has_hist,mean_overlap_rate_randomizable,mean_pool_size_has_hist,causal_violations,cross_group_violations
+MOSEI,train,16326,12965,1904,11061,3496,0.2696,9469,0.58,0.7304,0.6589,0.9021,0.5092,0.328,7.443,0,0
+MOSEI,valid,1871,1436,241,1195,450,0.3134,986,0.527,0.6866,0.6205,0.9037,0.5498,0.3443,6.012,0,0
+M3ED,train,17427,16653,682,15971,1374,0.0825,15279,0.8767,0.9175,0.8794,0.9585,0.2644,0.1982,14.716,0,0
+M3ED,valid,2821,2665,122,2543,248,0.0931,2417,0.8568,0.9069,0.8679,0.957,0.2876,0.2145,12.69,0,0
+MOSEI,test,4659,3659,543,3116,1025,0.2801,2634,0.5654,0.7199,0.6483,0.9005,0.5149,0.3261,6.827,0,0
+M3ED,test,4201,4003,181,3822,359,0.0897,3644,0.8674,0.9103,0.8763,0.9627,0.272,0.2003,13.792,0,0

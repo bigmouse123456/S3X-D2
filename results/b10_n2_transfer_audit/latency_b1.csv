@@ -1,0 +1,25 @@
+proto,batch_size,component,median_ms,p95_ms,throughput_sps,notes
+MOSEI_U,1,Backbone_LDDU,NA,NA,NA,Not replayed directly
+MOSEI_U,1,M1_kNN_Retrieval,0.0714,1.2226,14000.9,Full train bank (16326) 48-d CCA cosine + Top-16
+MOSEI_U,1,M1_Neural_Forward,0.0037,0.1362,267094.0,Linear cross_base neural forward
+MOSEI_U,1,M2_History_Gather,0.0099,0.0754,101461.0,2-neighbor index gather from feature buffer
+MOSEI_U,1,M2_Neural_Forward,1.2896,3.3526,775.4,"FlexibleParallelM2 (182,098 params)"
+MOSEI_U,1,M3_N2_Decode,0.0427,1.1696,23408.2,Native-K @0.25 + prior-adjusted Top-K
+MOSEI_U,1,Full_Added_Modules,1.783,3.9605,560.9,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+MOSEI_U,1,Full_Online_System,NA,NA,NA,Backbone not replayed directly
+MOSEI_A,1,Backbone_LDDU,NA,NA,NA,Not replayed directly
+MOSEI_A,1,M1_kNN_Retrieval,0.0776,1.216,12881.3,Full train bank (16326) 48-d CCA cosine + Top-16
+MOSEI_A,1,M1_Neural_Forward,0.0037,0.0791,267094.0,Linear cross_base neural forward
+MOSEI_A,1,M2_History_Gather,0.0099,0.0768,101132.7,2-neighbor index gather from feature buffer
+MOSEI_A,1,M2_Neural_Forward,1.2963,3.3192,771.5,"FlexibleParallelM2 (182,098 params)"
+MOSEI_A,1,M3_N2_Decode,0.0435,1.1718,22969.5,Native-K @0.25 + prior-adjusted Top-K
+MOSEI_A,1,Full_Added_Modules,1.7313,3.9859,577.6,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+MOSEI_A,1,Full_Online_System,NA,NA,NA,Backbone not replayed directly
+M3ED,1,Backbone_LDDU,NA,NA,NA,Not replayed directly
+M3ED,1,M1_kNN_Retrieval,0.0809,1.3401,12364.0,Full train bank (17427) 48-d CCA cosine + Top-16
+M3ED,1,M1_Neural_Forward,0.0042,0.1394,237642.6,Linear cross_base neural forward
+M3ED,1,M2_History_Gather,0.014,0.0832,71674.3,2-neighbor index gather from feature buffer
+M3ED,1,M2_Neural_Forward,1.4865,3.333,672.7,"FlexibleParallelM2 (343,317 params)"
+M3ED,1,M3_N2_Decode,0.044,1.1723,22719.0,Native-K @0.25 + prior-adjusted Top-K
+M3ED,1,Full_Added_Modules,1.9349,4.0786,516.8,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+M3ED,1,Full_Online_System,NA,NA,NA,Backbone not replayed directly

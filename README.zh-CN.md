@@ -2,6 +2,23 @@
 
 本仓库包含三个底座 CARAT、LDDU、TAILOR 的实验代码。主实验使用 CMU-MOSEI 未对齐和对齐的 768 维文本特征，以及 M³ED 逐句七类数据。
 
+## 最新冻结版本：OrigM1 + SharedRaw B10 M2 + Native-K N2
+
+当前冻结主方法保持 M1（`OrigM1`）不变，升级并行上下文模块并简化 M3 解码器：
+
+- **M1（`OrigM1`）**：48 维正则化 MCCA 跨组 Top-16 检索、Ridge 初始化线性重建、复用下游分类头及 kNN 标签投票。
+- **M2（`SharedRaw B10`）**：基于原始模态特征与严格过去非重叠历史的并行上下文分支（`UnifiedCtxHeadMultiDim`），训练损失为 `BCE + 0.1 * MultiRank + 0.1 * PairCount`（[`m2_sharedraw_phase2/m2_models.py`](m2_sharedraw_phase2/m2_models.py)、[`m2_sharedraw_phase3/phase3_losses.py`](m2_sharedraw_phase3/phase3_losses.py)）。
+- **M3（`Native-K N2`）**：移除 D1 数量匹配，保留原生每句标签数 `K_i = count(p_i > 0.25)`，仅用 1 个验证集标量 `alpha` 做保基数先验重排 `TopK(logit(p_i) - alpha * logit(pi), K_i)`（[`b10_native_calibration/`](b10_native_calibration/)）。
+
+在官方九组设置（3 底座 × 3 协议、3 种子、6 种缺失模式）上，**`OrigM1 + B10 + N2`** 取得 **Micro 53.599 / Macro 35.314 / mAP 37.406 / Multi-F1 51.578 / TruePairs 584.2 / FalsePairs 3784.3**，相对历史正式版本 `P0+D2` 六项指标全部显著改善（`Micro +0.602*`、`Macro +1.637*`、`mAP +1.112*`、`Multi +0.901*`、`TruePairs +20.0*`、`FalsePairs -159.4*`）。
+
+主要代码与锁档结果目录：
+- 官方 2×2×2 模块消融、损失 2×2、历史 H0–H4 消融与 Holm 校正：[`b10_n2_final_ablation/`](b10_n2_final_ablation/) · [`results/b10_n2_final_ablation/`](results/b10_n2_final_ablation/)
+- 外部六组迁移（`MERP-U2`、`RAMer-inspired`）与 B1/B4/B10 统一对照：[`b10_n2_transfer_audit/`](b10_n2_transfer_audit/) · [`results/b10_n2_transfer_audit/`](results/b10_n2_transfer_audit/)
+- 等误报预算与 RTX 5090 端到端真实推理效率审计：[`b10_operating_point_audit/`](b10_operating_point_audit/) · [`results/b10_operating_point_audit/`](results/b10_operating_point_audit/)
+- 20,000 次精确并列 Bootstrap + Holm 校正、M1 匹配训练对照、M3 阈值基线与缺文本交互检验：[`final_pre_submission_closure/`](final_pre_submission_closure/) · [`results/final_pre_submission_closure/`](results/final_pre_submission_closure/)
+- 两套完整重训五折分组外层交叉验证（M³ED × TAILOR、MOSEI-U × CARAT）：[`outer_m3ed_tailor_20261225/`](outer_m3ed_tailor_20261225/) · [`outer_moseiu_carat_20261225/`](outer_moseiu_carat_20261225/) · [`results/outer_m3ed_tailor_20261225/`](results/outer_m3ed_tailor_20261225/) · [`results/outer_moseiu_carat_20261225/`](results/outer_moseiu_carat_20261225/)
+
 ## 实验结果
 
 [九组主表与消融实验](results/) · [Gemini 四组可视化](results/paper_figures/visualizations/) · [D2 中文图册](results/visual_study_d2/D2_zh.pdf) · [全部文件清单](results/FILES.csv)

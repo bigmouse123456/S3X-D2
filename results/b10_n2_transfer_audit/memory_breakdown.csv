@@ -1,0 +1,49 @@
+proto,batch_size,component,peak_vram_mb,inc_vram_mb,notes
+MOSEI_U,1,Backbone_LDDU,NA,NA,Not replayed directly
+MOSEI_U,1,M1_kNN_Retrieval,67.64,8.31,Full train bank (16326) 48-d CCA cosine + Top-16
+MOSEI_U,1,M1_Neural_Forward,68.45,1.0,Linear cross_base neural forward
+MOSEI_U,1,M2_History_Gather,67.46,0.01,2-neighbor index gather from feature buffer
+MOSEI_U,1,M2_Neural_Forward,68.46,1.01,"FlexibleParallelM2 (182,098 params)"
+MOSEI_U,1,M3_N2_Decode,67.45,0.0,Native-K @0.25 + prior-adjusted Top-K
+MOSEI_U,1,Full_Added_Modules,68.47,1.02,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+MOSEI_U,1,Full_Online_System,NA,NA,Backbone not replayed directly
+MOSEI_U,64,Backbone_LDDU,NA,NA,Not replayed directly
+MOSEI_U,64,M1_kNN_Retrieval,80.6,12.02,Full train bank (16326) 48-d CCA cosine + Top-16
+MOSEI_U,64,M1_Neural_Forward,69.71,1.12,Linear cross_base neural forward
+MOSEI_U,64,M2_History_Gather,69.44,0.86,2-neighbor index gather from feature buffer
+MOSEI_U,64,M2_Neural_Forward,69.87,1.29,"FlexibleParallelM2 (182,098 params)"
+MOSEI_U,64,M3_N2_Decode,68.59,0.01,Native-K @0.25 + prior-adjusted Top-K
+MOSEI_U,64,Full_Added_Modules,80.54,11.96,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+MOSEI_U,64,Full_Online_System,NA,NA,Backbone not replayed directly
+MOSEI_A,1,Backbone_LDDU,NA,NA,Not replayed directly
+MOSEI_A,1,M1_kNN_Retrieval,110.6,0.19,Full train bank (16326) 48-d CCA cosine + Top-16
+MOSEI_A,1,M1_Neural_Forward,111.42,1.0,Linear cross_base neural forward
+MOSEI_A,1,M2_History_Gather,110.43,0.01,2-neighbor index gather from feature buffer
+MOSEI_A,1,M2_Neural_Forward,111.42,1.01,"FlexibleParallelM2 (182,098 params)"
+MOSEI_A,1,M3_N2_Decode,110.42,0.0,Native-K @0.25 + prior-adjusted Top-K
+MOSEI_A,1,Full_Added_Modules,111.43,1.02,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+MOSEI_A,1,Full_Online_System,NA,NA,Backbone not replayed directly
+MOSEI_A,64,Backbone_LDDU,NA,NA,Not replayed directly
+MOSEI_A,64,M1_kNN_Retrieval,112.86,12.02,Full train bank (16326) 48-d CCA cosine + Top-16
+MOSEI_A,64,M1_Neural_Forward,101.96,1.12,Linear cross_base neural forward
+MOSEI_A,64,M2_History_Gather,101.7,0.86,2-neighbor index gather from feature buffer
+MOSEI_A,64,M2_Neural_Forward,102.13,1.29,"FlexibleParallelM2 (182,098 params)"
+MOSEI_A,64,M3_N2_Decode,100.85,0.01,Native-K @0.25 + prior-adjusted Top-K
+MOSEI_A,64,Full_Added_Modules,112.8,11.96,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+MOSEI_A,64,Full_Online_System,NA,NA,Backbone not replayed directly
+M3ED,1,Backbone_LDDU,NA,NA,Not replayed directly
+M3ED,1,M1_kNN_Retrieval,83.57,0.2,Full train bank (17427) 48-d CCA cosine + Top-16
+M3ED,1,M1_Neural_Forward,84.37,1.0,Linear cross_base neural forward
+M3ED,1,M2_History_Gather,83.4,0.03,2-neighbor index gather from feature buffer
+M3ED,1,M2_Neural_Forward,84.38,1.01,"FlexibleParallelM2 (343,317 params)"
+M3ED,1,M3_N2_Decode,83.37,0.0,Native-K @0.25 + prior-adjusted Top-K
+M3ED,1,Full_Added_Modules,84.4,1.03,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+M3ED,1,Full_Online_System,NA,NA,Backbone not replayed directly
+M3ED,64,Backbone_LDDU,NA,NA,Not replayed directly
+M3ED,64,M1_kNN_Retrieval,98.07,12.83,Full train bank (17427) 48-d CCA cosine + Top-16
+M3ED,64,M1_Neural_Forward,86.36,1.12,Linear cross_base neural forward
+M3ED,64,M2_History_Gather,87.32,2.08,2-neighbor index gather from feature buffer
+M3ED,64,M2_Neural_Forward,86.53,1.29,"FlexibleParallelM2 (343,317 params)"
+M3ED,64,M3_N2_Decode,85.25,0.01,Native-K @0.25 + prior-adjusted Top-K
+M3ED,64,Full_Added_Modules,98.0,12.77,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+M3ED,64,Full_Online_System,NA,NA,Backbone not replayed directly

@@ -1,0 +1,34 @@
+{
+  "arm": "B10",
+  "elapsed_sec": 71.97,
+  "leak_max_diff": {
+    "seed_1": 0.0,
+    "seed_2": 0.0,
+    "seed_3": 0.0
+  },
+  "params": 182098,
+  "proto": "MOSEI_U",
+  "seeds": [
+    {
+      "best_ep": 10,
+      "params": 182098,
+      "seed": 1,
+      "val_obj": 0.6312294006347656
+    },
+    {
+      "best_ep": 6,
+      "params": 182098,
+      "seed": 2,
+      "val_obj": 0.629438579082489
+    },
+    {
+      "best_ep": 7,
+      "params": 182098,
+      "seed": 3,
+      "val_obj": 0.6307313442230225
+    }
+  ],
+  "valid_raw_corr_Chat_Chard025": 0.7413,
+  "valid_raw_corr_Chat_Ctrue": 0.201,
+  "valid_raw_mean_Chat": 0.6454257880710249
+}

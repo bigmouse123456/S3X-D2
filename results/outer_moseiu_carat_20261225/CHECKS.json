@@ -1,0 +1,21 @@
+{
+  "all_folds_verified": true,
+  "coverage": 18197,
+  "files": {
+    "LOCK.json": "9e8910a3062ced2b12c9de0e04e5a4e8a8ecf7e933d1b4b3bf8c3333d783932b",
+    "OUTPUTS.json": "16f1fd91bb4e5db14840198fc88ff9103e2d1961d9305178e8570e0b84efce10",
+    "coverage.csv": "ba4e82b29bf26607289911c47fe60df27561d60b62b4ad0768005da05dbb22ce",
+    "deltas.csv": "1d45c2b9e9b1e63fb0ce3f16006dfad3a88900371ffb9df67adea3b76df9832d",
+    "paired_primary.csv": "66db4115e32e417ce2c34685dd6f26144e0a819ad0b1d52e676875542aac2e06",
+    "per_condition.csv": "e5c69490615c3e3b2210ccebb65fc5817228a0a46729a8f3563323f182348201",
+    "per_seed.csv": "5778600f79665b0123c6441597bdacbeb6b631ec679628f5b1b16fb3ea51f6bd",
+    "scores.csv": "e0ce623719265abca91ee2f3c9d19907c049cf0c68481cd34903fbb4a9567013"
+  },
+  "metrics_match_core": true,
+  "n_boot": 20000,
+  "outer_once": true,
+  "primary_tests": 6,
+  "seed": 126,
+  "unique_ids": 18197,
+  "unique_videos": 2549
+}

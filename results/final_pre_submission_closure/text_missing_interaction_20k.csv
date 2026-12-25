@@ -1,0 +1,16 @@
+subset,metric,delta,lo,hi,p_raw,sig_raw,n_boot
+Text_Present_srr15_vs_N0,Micro,-0.0288,-0.1189,0.0537,0.500175,False,20000
+Text_Absent_srr15_vs_N0,Micro,0.2109,0.0616,0.3577,0.0068,True,20000
+Interaction_Absent_minus_Present,Micro,0.2397,0.0893,0.3912,0.0016,True,20000
+Text_Present_srr15_vs_N0,Macro,-0.0554,-0.1805,0.0681,0.388081,False,20000
+Text_Absent_srr15_vs_N0,Macro,0.8079,0.6663,0.9542,0.0001,True,20000
+Interaction_Absent_minus_Present,Macro,0.8632,0.6924,1.0387,0.0001,True,20000
+Text_Present_srr15_vs_N0,Multi,0.4847,0.343,0.6046,0.0001,True,20000
+Text_Absent_srr15_vs_N0,Multi,0.5277,0.3291,0.735,0.0001,True,20000
+Interaction_Absent_minus_Present,Multi,0.043,-0.1532,0.2759,0.649468,False,20000
+Text_Present_srr15_vs_N0,TruePairs,-10.358,-16.5679,-4.358,0.0006,True,20000
+Text_Absent_srr15_vs_N0,TruePairs,43.7037,33.7037,54.7778,0.0001,True,20000
+Interaction_Absent_minus_Present,TruePairs,54.0617,42.8025,66.1855,0.0001,True,20000
+Text_Present_srr15_vs_N0,FalsePairs,-61.3086,-86.7417,-37.0488,0.0001,True,20000
+Text_Absent_srr15_vs_N0,FalsePairs,347.4074,308.8877,388.0377,0.0001,True,20000
+Interaction_Absent_minus_Present,FalsePairs,408.716,361.937,457.3213,0.0001,True,20000

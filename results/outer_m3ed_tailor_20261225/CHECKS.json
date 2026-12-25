@@ -1,0 +1,21 @@
+{
+  "all_folds_verified": true,
+  "coverage": 20248,
+  "files": {
+    "LOCK.json": "74cfce6a2fc09a24884cc6343d4ea36d7dcce52dbaa5559a5264b47cc7975529",
+    "OUTPUTS.json": "a1f392d796b648d1ee16bb8546adfd278d266e0c480b5646f3291233f540f5ad",
+    "coverage.csv": "8e011d4a27007b3eee228eada3267a51ae7d7cbe48d599038b1fe24ce217f9c2",
+    "deltas.csv": "bda2a2297746c74962a9ab3ff6ae0846f8769da835cad719499fde75aa1cc5db",
+    "paired_primary.csv": "e58967754c54624c597f11b4b7042d742b6eaf0cf3678489f4398cbdd1a86cf8",
+    "per_condition.csv": "00e83a0f33e85f28645ce90f7a5b859a7e2e92fd091df02974a68a44d5ccf83e",
+    "per_seed.csv": "aeda94606e42b3fe5e9fd28c2588303a03b555537bdfa51c02b7d164240f9ecd",
+    "scores.csv": "1379454ffab32b5bd4a6f3beec57001d9adf8f1cba123beb328a295cc09208da"
+  },
+  "metrics_match_core": true,
+  "n_boot": 20000,
+  "outer_once": true,
+  "primary_tests": 6,
+  "seed": 126,
+  "unique_dramas": 45,
+  "unique_ids": 20248
+}

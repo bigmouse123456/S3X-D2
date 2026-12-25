@@ -1,0 +1,5 @@
+task,status,details
+P0-1_Standalone_B10,completed,"All 9 cells S0..S8, per-class P/R/F1/AP, Fix6, Text-Present/Absent, efficiency, Family A Holm"
+P0-2_B1_B4_B10_Budget,completed,"All 9 cells T0..T8 strict post-rerank valid budgets, test drift audit, Family B Holm"
+P0-3_M1_Mechanism,completed_with_documented_missing_weights,4 matched-training cells (3 full R0..R5 + 1 full 2x2) + 5 partial cells; missing weights logged in m1_missing_controls.csv
+P1-1_External_Transfer,completed,"All 6 external cells E0..E5, MERP-3 & RAMer-3 paired Bootstrap, Families D & E Holm, 3-seed stability"

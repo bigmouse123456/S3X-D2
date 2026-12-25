@@ -1,0 +1,146 @@
+{
+  "invisible_modality_perturbation": {
+    "MOSEI_U::H1": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "MOSEI_U::H2": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "MOSEI_U::H3": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "MOSEI_U::H4": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "MOSEI_A::H1": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "MOSEI_A::H2": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "MOSEI_A::H3": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "MOSEI_A::H4": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "M3ED::H1": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "M3ED::H2": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "M3ED::H3": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "M3ED::H4": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    }
+  },
+  "causal_history_randomization": [
+    {
+      "proto": "MOSEI",
+      "split": "train",
+      "total_samples": 16326,
+      "has_hist_samples": 12965,
+      "k1_samples": 1904,
+      "k2_samples": 11061,
+      "insufficient_pool_samples": 3496,
+      "insufficient_pool_rate_has_hist": 0.2696,
+      "effectively_randomizable_samples": 9469,
+      "effectively_randomizable_rate_all": 0.58,
+      "effectively_randomizable_rate_has_hist": 0.7304,
+      "set_changed_rate_has_hist": 0.6589,
+      "set_changed_rate_randomizable": 0.9021,
+      "mean_overlap_rate_has_hist": 0.5092,
+      "mean_overlap_rate_randomizable": 0.328,
+      "mean_pool_size_has_hist": 7.443,
+      "causal_violations": 0,
+      "cross_group_violations": 0
+    },
+    {
+      "proto": "MOSEI",
+      "split": "valid",
+      "total_samples": 1871,
+      "has_hist_samples": 1436,
+      "k1_samples": 241,
+      "k2_samples": 1195,
+      "insufficient_pool_samples": 450,
+      "insufficient_pool_rate_has_hist": 0.3134,
+      "effectively_randomizable_samples": 986,
+      "effectively_randomizable_rate_all": 0.527,
+      "effectively_randomizable_rate_has_hist": 0.6866,
+      "set_changed_rate_has_hist": 0.6205,
+      "set_changed_rate_randomizable": 0.9037,
+      "mean_overlap_rate_has_hist": 0.5498,
+      "mean_overlap_rate_randomizable": 0.3443,
+      "mean_pool_size_has_hist": 6.012,
+      "causal_violations": 0,
+      "cross_group_violations": 0
+    },
+    {
+      "proto": "M3ED",
+      "split": "train",
+      "total_samples": 17427,
+      "has_hist_samples": 16653,
+      "k1_samples": 682,
+      "k2_samples": 15971,
+      "insufficient_pool_samples": 1374,
+      "insufficient_pool_rate_has_hist": 0.0825,
+      "effectively_randomizable_samples": 15279,
+      "effectively_randomizable_rate_all": 0.8767,
+      "effectively_randomizable_rate_has_hist": 0.9175,
+      "set_changed_rate_has_hist": 0.8794,
+      "set_changed_rate_randomizable": 0.9585,
+      "mean_overlap_rate_has_hist": 0.2644,
+      "mean_overlap_rate_randomizable": 0.1982,
+      "mean_pool_size_has_hist": 14.716,
+      "causal_violations": 0,
+      "cross_group_violations": 0
+    },
+    {
+      "proto": "M3ED",
+      "split": "valid",
+      "total_samples": 2821,
+      "has_hist_samples": 2665,
+      "k1_samples": 122,
+      "k2_samples": 2543,
+      "insufficient_pool_samples": 248,
+      "insufficient_pool_rate_has_hist": 0.0931,
+      "effectively_randomizable_samples": 2417,
+      "effectively_randomizable_rate_all": 0.8568,
+      "effectively_randomizable_rate_has_hist": 0.9069,
+      "set_changed_rate_has_hist": 0.8679,
+      "set_changed_rate_randomizable": 0.957,
+      "mean_overlap_rate_has_hist": 0.2876,
+      "mean_overlap_rate_randomizable": 0.2145,
+      "mean_pool_size_has_hist": 12.69,
+      "causal_violations": 0,
+      "cross_group_violations": 0
+    }
+  ]
+}

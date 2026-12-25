@@ -1,0 +1,4 @@
+proto,cell,seed,p_core_max_err,p_core_mae,p_knn_max_err,p_knn_mae,p_m2_max_err,p_m2_mae,p_fused_max_err,p_fused_mae,k_native_exact_match_rate,final_label_set_match_rate,micro_repro_diff,macro_repro_diff
+MOSEI_U,mosei768_unaligned_lddu,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0
+MOSEI_A,mosei768_aligned_lddu,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0
+M3ED,m3ed_lddu,1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0

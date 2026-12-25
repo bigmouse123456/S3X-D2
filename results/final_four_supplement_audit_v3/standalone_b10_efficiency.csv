@@ -1,0 +1,6 @@
+system,proto,trainable_params,total_params,retrieval_bank_MiB,gpu_fwd_B1_ms,gpu_fwd_B64_ms,cpu_decode_srr15_online_us,cpu_decode_srr15_batch_us,path_note
+Standalone_B10_M2_Only,MOSEI_U_A_LDDU,182098,182098,0.0,1.43,1.52,58.95,0.2468,"GPU M2_Hist_Fwd (RTX5090, b10_operating_point_audit) + separate CPU C4_srr15 decode"
+Standalone_B10_M2_Only,M3ED_LDDU,343317,343317,0.0,1.37,1.52,58.95,0.2468,GPU M2_Hist_Fwd (RTX5090) + separate CPU C4_srr15 decode
+Full_OrigM1_B10_C4srr15,MOSEI_U_LDDU,1834911,8007910,153.711,15.23,16.87,58.95,0.2468,GPU EndToEnd_Online (Backbone+M1+M2+N2 on RTX5090) + separate CPU C4_srr15 decode (+16.5us vs N2)
+Full_OrigM1_B10_C4srr15,MOSEI_A_LDDU,1834911,7921618,153.711,15.18,15.77,58.95,0.2468,GPU EndToEnd_Online (RTX5090) + separate CPU C4_srr15 decode
+Full_OrigM1_B10_C4srr15,M3ED_LDDU,2094948,8605035,189.758,13.71,15.42,58.95,0.2468,GPU EndToEnd_Online (RTX5090) + separate CPU C4_srr15 decode

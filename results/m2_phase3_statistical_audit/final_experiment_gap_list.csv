@@ -1,0 +1,17 @@
+item,status,reason,est_cost
+主实验 (9组 CARAT/LDDU/TAILOR x 3协议),可以直接复用,m2_sharedraw_phase3 已完成全部 9 组锁定评估，且本轮修正了同步 Bootstrap 置信区间,0 分钟 (已完成)
+强基线 (C0+M2_B10+D2 上下文匹配对照),仅需要重新计算,已有 C0 逐样本验证/测试预测与 B10 M2 逐样本验证/测试预测，仅需在验证集重拟合 C0+B10 的 w/cuts/alpha 并做锁定测试配对 Bootstrap,~2 分钟 CPU
+"模块消融 (w/o M1, w/o M2, w/o M3, w/o all)",仅需要重新计算,w/o M2 与 w/o all 与 M2 无关可直接复用；w/o M1 (=C0+B10+D2) 与 w/o M3 (=B10+D0) 可直接从已有预测复算,~2 分钟 CPU
+M1 内部消融 (2x2 CCA/Mean x kNN On/Off),仅需要重新计算,M1 权重与预测未变，仅需将已有 4 组 M1 消融预测与 B10 M2 预测在验证集重拟合融合并复算测试配对区间,~3 分钟 CPU
+M2 内部消融 (E1-E6 单因素结构消融),需要重训M2,Phase 2 的 E1-E6 是在 B1 (纯 BCE) 上做的；若正式采用 B10，需在 B10 损失下补跑关键单因素消融 (至少 Zero-History 与去 PairCount/去 MultiRank),~6-10 分钟 GPU
+M3 内部消融 (D0 / D1 / D2),可以直接复用,m2_sharedraw_phase3/nine_cell_summary.csv 已包含 B10 全九组 D0/D1/D2；仅需补充 B10 内部 D2 vs D0/D1 配对 Bootstrap,~1 分钟 CPU
+固定 K 对照 (Fixed-K 排序分析),仅需要重新计算,已有 P0 与 B10 逐样本预测，可在固定 D1 K 下直接复算全九组纯排序差值与置信区间,~1 分钟 CPU
+等 FP 预算对照 (Equal-FP / Equal-FalsePairs Budget),仅需要重新计算,复用已有 B10 与 C0 验证/测试概率，按 equal_fp_budget_audit 协议在验证集重锁等误报阈值并评估测试集,~2 分钟 CPU
+历史信息消融 (B10 Zero-History / Random-Past 等结构对照),需要重训M2,Phase 2 的 E5_zero_hist 是 B1 损失；正式采用 B10 必须在相同 B10 损失与完全一致的预处理下重训 B10-ZeroHist (3协议 x 3种子),~3 分钟 GPU
+缺失模态泄漏检查 (不可见模态扰动),可以直接复用,Phase 3 Stage 1 已对全部 45 份权重 (含 B10 3协议 x 3种子 x 6条件) 验证 max_diff = 0.0,0 分钟 (已完成)
+外部对照 (MERP / RAMer-inspired 扩展),仅需要重新计算,MERP 与 RAMer-inspired 已在 external_check_6 保留各自 M1 预测；因为 B10 使用共享原始 T/A/V 特征，可直接将 B10 M2 融合至 MERP/RAMer 的 M1 预测并在验证集重校准,~3 分钟 CPU
+参数量统计,可以直接复用,"B10 与 B1 参数量完全一致 (MOSEI 182,098 / M3ED 343,317)，已记录于 efficiency.csv",0 分钟 (已完成)
+训练及推理效率 (耗时/延迟/显存),可以直接复用,m2_sharedraw_phase3/efficiency.csv 已完成 B10 全部 3 协议训练耗时、B1/B64 延迟与峰值显存测试,0 分钟 (已完成)
+统计显著性 (逐组 + 跨底座同步 Bootstrap),可以直接复用,"本轮 m2_phase3_statistical_audit 已修正 [1:] 错误并完成全部 9 组与 5 个分组的 2,000 次同步 Bootstrap",0 分钟 (已完成)
+M³ED 逐剧留一 (11 剧 LODO),可以直接复用,m2_sharedraw_phase3/m3ed_lodo.csv 已完整包含 B10 vs P0 与 B10 vs B4 的 11 剧 LODO,0 分钟 (已完成)
+"情绪对与二阶矩分析 (True/FalsePairs, VarK, Per-Pair)",可以直接复用,per_pair.csv、cardinality_moments.csv、pair_count_decomposition.csv 已完整覆盖 B10 全九组,0 分钟 (已完成)

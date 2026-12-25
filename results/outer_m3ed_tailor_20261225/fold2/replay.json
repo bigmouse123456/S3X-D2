@@ -1,0 +1,8 @@
+{
+  "cal_max_abs": 0.0,
+  "donor_edges": 350400,
+  "dramas": 9,
+  "n_held": 3650,
+  "outer_target_input": "all zeros",
+  "overlap": 0
+}

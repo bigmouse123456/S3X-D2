@@ -1,0 +1,8 @@
+id,scope,limitation
+L1,All_9,Retrospective exploratory verification on reused benchmarks; multiple rounds of method selection cannot be removed by Bootstrap/Holm.
+L2,P0-1,"SharedRaw B10 is shared across the 3 backbones within each protocol (3 independent protocol models, not 9)."
+L3,P0-1,"Standalone B10+C4_srr15 achieves higher Macro-F1 (35.908 vs 35.131) than Full system on rare classes, while Full system wins on Micro (+0.749), mAP (+1.010), and TruePairs."
+L4,P0-2,Validation-fitted equal-budget thresholds exhibit non-zero test-set drift and require 18 extra thresholds per cell.
+L5,P0-3,Matched-training M1 ablation (R1/R2) is available for 4/9 cells (all 3 TAILOR protocols + MOSEI-U LDDU); remaining 5 cells only have R0/R3/R5 without retraining.
+L6,P1-1,MERP-U2 is an adapted preprint implementation and RAMer-inspired is self-implemented (official repo 404); neither is claimed as official reproduction.
+L7,All_9,3 adapter seeds share a single frozen backbone checkpoint per setting; M3ED test split has only 11 dramas.

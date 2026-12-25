@@ -1,0 +1,367 @@
+{
+  "eval": "Pooled out-of-fold over all 45 dramas. Six masks TA TV AV T A V and three seeds averaged after metric computation. Primary paired Micro/Macro for Full vs C0, N0, N2. Holm over six comparisons, seed 126 paired drama bootstrap (20000 conditional on fits). Secondary mAP on fused probabilities, Multi, TruePairs and FalsePairs. Report all 5 folds. Additional A0..A7 matched ablations.",
+  "folds": [
+    {
+      "cal": {
+        "groups": [
+          "banshimitangbanshishang",
+          "fendou",
+          "fumuaiqing",
+          "yipuerzhu",
+          "yiqitongguochuang",
+          "zuimeideshiguang"
+        ],
+        "idx_hash": "4b42d0fcd905663627c5a99ea29e54aa0151cbcab73bc039e72f84c6cbf8ee3c",
+        "n": 2423
+      },
+      "fit": {
+        "groups": [
+          "anjia",
+          "bianchengnidenayitian",
+          "dajiangdahe",
+          "ershibuhuo",
+          "haoxiansheng",
+          "heyishengxiaomo",
+          "huijiadeyouhuo",
+          "jiayounishizuibangde",
+          "jimaofeishangtian",
+          "lamazhengzhuan",
+          "lizhipaishenghuo",
+          "nihaojiushiguang",
+          "nishiwodechengchibaolei",
+          "nishiwodeyan",
+          "qihun",
+          "renmindemingyi",
+          "shanhaiqing",
+          "shaonianpai",
+          "waixiangren",
+          "womendexinshidai",
+          "woshiyuhuanshui",
+          "xiaobieli",
+          "xiaoshede",
+          "xiaozhangfu",
+          "xinlianaishidai",
+          "xueselangman",
+          "yijiarenzhiming",
+          "zhengfu",
+          "zhiwomendanchundexiaomeihao",
+          "zhiwomennuannuandexiaoshiguang"
+        ],
+        "idx_hash": "906fce353eb500e4f6397924a5b0d3d83ef7fcb726723b8fdfb4d503ec0f5e81",
+        "n": 13603
+      },
+      "outer": {
+        "groups": [
+          "dahaoshiguang",
+          "doutinghao",
+          "humamaoba",
+          "jinhun",
+          "qinaidereaide",
+          "sanshieryi",
+          "yueguangbianzouqu",
+          "yujianwanglichuan",
+          "zhengyangmenxia"
+        ],
+        "idx_hash": "2c96233ef57dea149f76ec2185f29eb1da6787277691d987dd386de95ddcd888",
+        "n": 4222
+      }
+    },
+    {
+      "cal": {
+        "groups": [
+          "banshimitangbanshishang",
+          "bianchengnidenayitian",
+          "sanshieryi",
+          "xiaozhangfu",
+          "zhengfu",
+          "zhiwomendanchundexiaomeihao"
+        ],
+        "idx_hash": "9a0010e9b4d609f36ec481c60acdce716850036c5f00a091b24c57b566f09a30",
+        "n": 2643
+      },
+      "fit": {
+        "groups": [
+          "anjia",
+          "dahaoshiguang",
+          "dajiangdahe",
+          "doutinghao",
+          "ershibuhuo",
+          "fendou",
+          "haoxiansheng",
+          "heyishengxiaomo",
+          "humamaoba",
+          "jimaofeishangtian",
+          "jinhun",
+          "lamazhengzhuan",
+          "lizhipaishenghuo",
+          "nihaojiushiguang",
+          "nishiwodeyan",
+          "qihun",
+          "qinaidereaide",
+          "shaonianpai",
+          "womendexinshidai",
+          "woshiyuhuanshui",
+          "xiaobieli",
+          "xiaoshede",
+          "xinlianaishidai",
+          "yijiarenzhiming",
+          "yipuerzhu",
+          "yiqitongguochuang",
+          "yueguangbianzouqu",
+          "yujianwanglichuan",
+          "zhengyangmenxia",
+          "zhiwomennuannuandexiaoshiguang"
+        ],
+        "idx_hash": "256abe52a5f58641fccdbaa861c4ad3d624fad4e607ed0dd46a78b5038d18c0b",
+        "n": 13955
+      },
+      "outer": {
+        "groups": [
+          "fumuaiqing",
+          "huijiadeyouhuo",
+          "jiayounishizuibangde",
+          "nishiwodechengchibaolei",
+          "renmindemingyi",
+          "shanhaiqing",
+          "waixiangren",
+          "xueselangman",
+          "zuimeideshiguang"
+        ],
+        "idx_hash": "216b682d48259d8dd0c01c3c2a78013e6bae537c6fa60be8df570113ec14c28c",
+        "n": 3650
+      }
+    },
+    {
+      "cal": {
+        "groups": [
+          "anjia",
+          "jinhun",
+          "renmindemingyi",
+          "womendexinshidai",
+          "xueselangman",
+          "zhengyangmenxia"
+        ],
+        "idx_hash": "89223c97abf4e92060c528a5f3a5f2206d9fb1e68126163f71ff370993f2a3c5",
+        "n": 2529
+      },
+      "fit": {
+        "groups": [
+          "banshimitangbanshishang",
+          "dahaoshiguang",
+          "dajiangdahe",
+          "doutinghao",
+          "fendou",
+          "fumuaiqing",
+          "haoxiansheng",
+          "huijiadeyouhuo",
+          "humamaoba",
+          "jiayounishizuibangde",
+          "lamazhengzhuan",
+          "lizhipaishenghuo",
+          "nishiwodechengchibaolei",
+          "nishiwodeyan",
+          "qihun",
+          "qinaidereaide",
+          "sanshieryi",
+          "shanhaiqing",
+          "waixiangren",
+          "xiaobieli",
+          "xiaozhangfu",
+          "yijiarenzhiming",
+          "yipuerzhu",
+          "yiqitongguochuang",
+          "yueguangbianzouqu",
+          "yujianwanglichuan",
+          "zhengfu",
+          "zhiwomendanchundexiaomeihao",
+          "zhiwomennuannuandexiaoshiguang",
+          "zuimeideshiguang"
+        ],
+        "idx_hash": "cc758253976e9894b41b988d8b64afb6b3522c2ef456496714ac91b9276d379e",
+        "n": 13069
+      },
+      "outer": {
+        "groups": [
+          "bianchengnidenayitian",
+          "ershibuhuo",
+          "heyishengxiaomo",
+          "jimaofeishangtian",
+          "nihaojiushiguang",
+          "shaonianpai",
+          "woshiyuhuanshui",
+          "xiaoshede",
+          "xinlianaishidai"
+        ],
+        "idx_hash": "b4adb8f38ec33add1fc26563e1ae06b377868dcad5ede87b96e83663c5ce1c96",
+        "n": 4650
+      }
+    },
+    {
+      "cal": {
+        "groups": [
+          "dahaoshiguang",
+          "shanhaiqing",
+          "yijiarenzhiming",
+          "yiqitongguochuang",
+          "yueguangbianzouqu",
+          "yujianwanglichuan"
+        ],
+        "idx_hash": "c44b5ec9aa53cc9d5c3825d6c49e80013427dc61d6691a85579cc82ddd4cee7b",
+        "n": 2395
+      },
+      "fit": {
+        "groups": [
+          "banshimitangbanshishang",
+          "bianchengnidenayitian",
+          "dajiangdahe",
+          "doutinghao",
+          "ershibuhuo",
+          "fumuaiqing",
+          "heyishengxiaomo",
+          "huijiadeyouhuo",
+          "humamaoba",
+          "jiayounishizuibangde",
+          "jimaofeishangtian",
+          "jinhun",
+          "lamazhengzhuan",
+          "nihaojiushiguang",
+          "nishiwodechengchibaolei",
+          "nishiwodeyan",
+          "qinaidereaide",
+          "renmindemingyi",
+          "sanshieryi",
+          "shaonianpai",
+          "waixiangren",
+          "womendexinshidai",
+          "woshiyuhuanshui",
+          "xiaoshede",
+          "xinlianaishidai",
+          "xueselangman",
+          "zhengfu",
+          "zhengyangmenxia",
+          "zhiwomendanchundexiaomeihao",
+          "zuimeideshiguang"
+        ],
+        "idx_hash": "df19ab7afccd589a7a063b1da3eba9bb724c4eab31fb3002aef24bb89565a2b4",
+        "n": 14090
+      },
+      "outer": {
+        "groups": [
+          "anjia",
+          "fendou",
+          "haoxiansheng",
+          "lizhipaishenghuo",
+          "qihun",
+          "xiaobieli",
+          "xiaozhangfu",
+          "yipuerzhu",
+          "zhiwomennuannuandexiaoshiguang"
+        ],
+        "idx_hash": "d3d308a0f2285fa65c4733ea95ebc07d068a3133ca707d4fb1556f93806325d0",
+        "n": 3763
+      }
+    },
+    {
+      "cal": {
+        "groups": [
+          "fendou",
+          "haoxiansheng",
+          "humamaoba",
+          "jiayounishizuibangde",
+          "nishiwodechengchibaolei",
+          "woshiyuhuanshui"
+        ],
+        "idx_hash": "b82f915a0a9e67df045d8e0891e4d5ac89a4d299487c9517289cabcfc73edf60",
+        "n": 2603
+      },
+      "fit": {
+        "groups": [
+          "anjia",
+          "bianchengnidenayitian",
+          "dahaoshiguang",
+          "doutinghao",
+          "ershibuhuo",
+          "fumuaiqing",
+          "heyishengxiaomo",
+          "huijiadeyouhuo",
+          "jimaofeishangtian",
+          "jinhun",
+          "lizhipaishenghuo",
+          "nihaojiushiguang",
+          "qihun",
+          "qinaidereaide",
+          "renmindemingyi",
+          "sanshieryi",
+          "shanhaiqing",
+          "shaonianpai",
+          "waixiangren",
+          "xiaobieli",
+          "xiaoshede",
+          "xiaozhangfu",
+          "xinlianaishidai",
+          "xueselangman",
+          "yipuerzhu",
+          "yueguangbianzouqu",
+          "yujianwanglichuan",
+          "zhengyangmenxia",
+          "zhiwomennuannuandexiaoshiguang",
+          "zuimeideshiguang"
+        ],
+        "idx_hash": "3662450c93655bff9ffb24f3800ef606a1bd99467bc97092b15cfdb8a5a14e8a",
+        "n": 13682
+      },
+      "outer": {
+        "groups": [
+          "banshimitangbanshishang",
+          "dajiangdahe",
+          "lamazhengzhuan",
+          "nishiwodeyan",
+          "womendexinshidai",
+          "yijiarenzhiming",
+          "yiqitongguochuang",
+          "zhengfu",
+          "zhiwomendanchundexiaomeihao"
+        ],
+        "idx_hash": "5c863d97cf980cbafa3a0908a0fb57cfd2201fa57e7dedddbe540d029199d84f",
+        "n": 3963
+      }
+    }
+  ],
+  "method": "Fresh native U2 TAILOR per fold, seed 1 20 epochs. OrigM1 18 epochs and B10 20 epochs seeds 1/2/3. Train-only statistics, prior, CCA and donors. Inner validation for epoch, lambda, w, N2 alpha and mu. No outer selection. C4_srr15 gamma .5 beta .1 rr .15 threshold .25.",
+  "sha256": {
+    "/home/lyz/CARAT_research_20261213/b10_n2_final_ablation/stageA_train_valid_lock.py": "689114af0556b5a3d0584e76d5f5f6ccdad5bd475d6184b412371881ccbea91f",
+    "/home/lyz/CARAT_research_20261213/b10_native_calibration/stageA_valid_and_lock.py": "2e7722b21c1c576e3f3c2396bdf72c7d12e422838cbf098c46858908d21d77eb",
+    "/home/lyz/CARAT_research_20261213/final_unified_c4srr15_ablation/stageA_valid_cv_and_lock.py": "4450c6052aebe20a59598f4242f0c4d19811a65fa0b6ef40315a25a4890a102a",
+    "/home/lyz/CARAT_research_20261213/m2_sharedraw_phase2/cache_tv/M3ED_train.npz": "0c597b9226200ea8caa32376c978ee402f200f770f5711a5388e51e8b385cb48",
+    "/home/lyz/CARAT_research_20261213/m2_sharedraw_phase2/cache_tv/M3ED_valid.npz": "ed7bc77f40e672cfed1fd88354a1e9233a177e99e86dda759edd74353d739f23",
+    "/home/lyz/CARAT_research_20261213/m2_sharedraw_phase2/m2_models.py": "44c383f916cd1c23b8427c5029fd030aa73bbca4f0e6f0342f2e0cb8c08fb081",
+    "/home/lyz/CARAT_research_20261213/m2_sharedraw_phase3/phase3_losses.py": "ee7fb55dc2876d63f861a5c7b465864548a3837f4da44827b01b204845dc8925",
+    "/home/lyz/CARAT_research_20261213/m2_sharedraw_phase3/stage1_train_valid_lock.py": "451f76d2aa78e2a9330fd6075f6ae05c0a34a460ccec81c2c6e9eaca2b78fc73",
+    "/home/lyz/CARAT_research_20261213/outer_m3ed_tailor_20261225/backbone.py": "0954cf7ef80a77ebfd760bbb19cb694e80b9419b14496735402fefb86c989c43",
+    "/home/lyz/CARAT_research_20261213/outer_m3ed_tailor_20261225/folds.py": "4ebe8faf9393eee0b97f29b0f25ff9842b66f0240fe28f6cf145049eea19e6da",
+    "/home/lyz/CARAT_research_20261213/s3x_all_matrix/core.py": "0b4894fe17b790c9940510cf38f2a5be0be802047114a480c9c4a3179fb8a295",
+    "/home/lyz/CARAT_research_20261213/s3x_all_matrix_audit/stats.py": "f45338aec6d96ab95b197b68bd7a2c023b352dea393d64ad6e656c53b39e5adb",
+    "/home/lyz/CARAT_research_20261213/tailor_dual/base.py": "8f0f2df320b98bb2fe665d9e582bfe1cc4ba7f002fd89ca6d3a1000dd81c25e6",
+    "/home/lyz/CARAT_research_20261213/tailor_dual/native.py": "93943d556c3ea839acbe1e84cb8903843e7a6bddabcfc537cd0ce0adc1167793",
+    "/home/lyz/CARAT_research_20261213/utt_train.npz": "c1e4df1bd19a994ad9b890829c1ba239745eba49b08b6902f38a6ddd9a1990eb",
+    "/home/lyz/CARAT_research_20261213/utt_valid.npz": "747b9e080e0f29618c33d285eb12173183cbda6b676ff88d47bf5390567ac87b",
+    "/home/lyz/TAILOR/src/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/lyz/TAILOR/src/models/audio-base/audio_config.json": "f9a7e820bd370a1a0b6bfea148b52dad3f1701bcacc63e6b001804b90570e363",
+    "/home/lyz/TAILOR/src/models/bert-base/bert_config.json": "34407c1096965be5a71fcb85b8e57fbb3904296c222acc6692a4b51df9794973",
+    "/home/lyz/TAILOR/src/models/cross-base/cross_config.json": "48f98a19517305008eaec560104f59afff10530ddae4204b8e4ca7e43fa5da72",
+    "/home/lyz/TAILOR/src/models/decoder-base/decoder_config.json": "5b9b1c1c37879e2638b890badd5c3af9362893d0791f8d03321d2d971a81c675",
+    "/home/lyz/TAILOR/src/models/file_utils.py": "9bbc073d4ac83c28e8c17d745daac1c6b70c5c3b2581c7541cd66c888bdb5679",
+    "/home/lyz/TAILOR/src/models/models.py": "a5b17870c82a8b4225e9d4adda29504d370108deaf2081ee582039f7aa0f3be0",
+    "/home/lyz/TAILOR/src/models/module_audio.py": "8f7dcbadcab9a086c48058b6adb40bf247f28d9062544b2a6cb034c08de897e5",
+    "/home/lyz/TAILOR/src/models/module_bert.py": "986de99e02b0dd46b6f928fc92ec829c24c57dd4ab6ecc65e35416cfec02acee",
+    "/home/lyz/TAILOR/src/models/module_cross.py": "ba39f04f2638c462141bd46d41b9eae5ec31bd4648c0ee910cba5a4a53de2db9",
+    "/home/lyz/TAILOR/src/models/module_decoder.py": "7dd6c2494e03e879a7ebd0a815373886737a788e2aabe25700fbbba38315ff6b",
+    "/home/lyz/TAILOR/src/models/module_visual.py": "8a2153ed011b354b3b90e6945f6142f3040b64931c2c9ae65ce2783c83556624",
+    "/home/lyz/TAILOR/src/models/optimization.py": "56f51a5f6d0021fa9e7032cad09cd524ef78d5a4e2fcbee7c5036f795fd3c93a",
+    "/home/lyz/TAILOR/src/models/until_config.py": "122b563d345b2de866a665c231605fd768299a1e560e673c87f0ff77ccecf48b",
+    "/home/lyz/TAILOR/src/models/until_module.py": "4b5e0e7aa05a490ebeaa1c363b743b283f90fa87561ff0d871850a61143a2445",
+    "/home/lyz/TAILOR/src/models/visual-base/visual_config.json": "23aff5cae5d6620717c9d4ace90e8e741a40005a61e896d5a44d91be9484708b"
+  },
+  "split": "5 outer folds (9 dramas each, RNG 126), 6 inner validation dramas per fold (9126+zero-based index); 30 fit dramas. One inner split per fold.",
+  "study": "Retrospective M3ED TAILOR grouped generalization pilot, train and valid only. No original test."
+}

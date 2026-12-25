@@ -1,0 +1,58 @@
+{
+  "experiment_name": "B10+N2 Final Candidate Ablation and Mechanism Verification",
+  "study_type": "retrospective exploratory analysis",
+  "frozen_candidate": "B10+N2",
+  "formal_method_unchanged": "P0+D2",
+  "seeds": [1, 2, 3],
+  "missing_conditions": ["TA", "TV", "AV", "T", "A", "V"],
+  "protocols": ["MOSEI_U", "MOSEI_A", "M3ED"],
+  "cells": [
+    "mosei768_unaligned_carat", "mosei768_unaligned_lddu", "mosei768_unaligned_tailor",
+    "mosei768_aligned_carat", "mosei768_aligned_lddu", "mosei768_aligned_tailor",
+    "m3ed_carat", "m3ed_lddu", "m3ed_tailor"
+  ],
+  "n2_calibration_rule": {
+    "cardinality": "K_i = sum(p_i > 0.25)",
+    "score": "logit(p_i) - alpha * prior",
+    "alpha_grid": "0.00..0.50 step 0.01",
+    "constraint": "Micro_valid(alpha) >= Micro_valid(N0) - 0.10",
+    "objective": "maximize Macro_valid, tie-break smaller alpha"
+  },
+  "stage2_b9_policy": "B9 remains validation-only per Phase 3 pre-locked protocol; NO test evaluation of B9.",
+  "stage3_history_arms": {
+    "H0": {"desc": "Full B10 (Reused)", "zero_hist": false, "use_diff": true, "keep_diff_when_zero": false, "random_past": false},
+    "H1": {"desc": "Legacy ZeroHistory", "zero_hist": true, "use_diff": false, "keep_diff_when_zero": false, "random_past": false},
+    "H2": {"desc": "ZeroContent + Diff", "zero_hist": true, "use_diff": true, "keep_diff_when_zero": true, "random_past": false},
+    "H3": {"desc": "RealHistory + NoDiff", "zero_hist": false, "use_diff": false, "keep_diff_when_zero": false, "random_past": false},
+    "H4": {"desc": "RandomPast + Diff", "zero_hist": false, "use_diff": true, "keep_diff_when_zero": false, "random_past": true}
+  },
+  "bootstrap": {
+    "n_resamples": 2000,
+    "seed": 126,
+    "slice": "[1:]",
+    "mosei_group": "video_id",
+    "m3ed_group": "drama_id"
+  },
+  "hypothesis_families": {
+    "F1_module_contributions": {
+      "group": "ALL_9",
+      "contrasts": ["A7_vs_A6", "A7_vs_A5", "A7_vs_A3", "A7_vs_A0"],
+      "metrics": ["Micro", "Macro", "Multi", "TruePairs", "FalsePairs"]
+    },
+    "F2_history_and_diff": {
+      "group": "ALL_9",
+      "contrasts": ["H0_vs_H1", "H0_vs_H2", "H0_vs_H3", "H0_vs_H4"],
+      "metrics": ["Micro", "Macro", "Multi", "TruePairs", "FalsePairs"]
+    },
+    "F3_loss_valid_mechanism": {
+      "group": "ALL_9_VALID",
+      "contrasts": ["MultiRank_main", "PairCount_main", "Loss_interaction"],
+      "metrics": ["Micro", "Macro", "Multi", "TruePairs", "FalsePairs"]
+    },
+    "F4_equal_budgets": {
+      "group": "ALL_9",
+      "contrasts": ["EqFP_B10N2_vs_C0", "EqFP_B10N2_vs_P0", "EqFP_B10N2_vs_C0B10N2", "EqFP_B10N2_vs_B10N0", "EqFPair_B10N2_vs_C0", "EqFPair_B10N2_vs_P0", "EqFPair_B10N2_vs_C0B10N2", "EqFPair_B10N2_vs_B10N0"],
+      "metrics": ["Micro", "Macro", "TruePairs"]
+    }
+  }
+}

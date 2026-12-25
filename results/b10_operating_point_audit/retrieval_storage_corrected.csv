@@ -1,0 +1,31 @@
+proto,cell,tensor_name,shape,dtype,size_mib,category
+MOSEI_U,mosei768_unaligned_lddu,own_features_fp16,"(16326, 3, 6, 256)",torch.float16,143.4902,online_bank_required
+MOSEI_U,mosei768_unaligned_lddu,cca_train_keys_3x48,"3x(16326, 48)",torch.float32,8.9681,online_bank_required
+MOSEI_U,mosei768_unaligned_lddu,train_labels,"(16326, 6)",torch.float32,0.3737,online_bank_required
+MOSEI_U,mosei768_unaligned_lddu,train_feature_mean_mu,"(1, 3, 6, 256)",torch.float32,0.0176,online_bank_required
+MOSEI_U,mosei768_unaligned_lddu,cca_view_means,"3x(1, 1536)",torch.float32,0.0176,online_bank_required
+MOSEI_U,mosei768_unaligned_lddu,cca_proj_mats,"3x(1536, 48)",torch.float32,0.8438,online_bank_required
+MOSEI_U,mosei768_unaligned_lddu,TOTAL_MIN_ONLINE_BANK,sum,mixed_fp16_fp32,153.711,summary_online
+MOSEI_U,mosei768_unaligned_lddu,precomp_test_lookup_idx,"(8, 4659, 16)",torch.int64,4.5498,precomputed_extra
+MOSEI_U,mosei768_unaligned_lddu,precomp_test_lookup_w,"(8, 4659, 16)",torch.float32,2.2749,precomputed_extra
+MOSEI_U,mosei768_unaligned_lddu,TOTAL_PRECOMPUTED_EXTRA,sum,int64_fp32,6.8247,summary_precomputed
+MOSEI_A,mosei768_aligned_lddu,own_features_fp16,"(16326, 3, 6, 256)",torch.float16,143.4902,online_bank_required
+MOSEI_A,mosei768_aligned_lddu,cca_train_keys_3x48,"3x(16326, 48)",torch.float32,8.9681,online_bank_required
+MOSEI_A,mosei768_aligned_lddu,train_labels,"(16326, 6)",torch.float32,0.3737,online_bank_required
+MOSEI_A,mosei768_aligned_lddu,train_feature_mean_mu,"(1, 3, 6, 256)",torch.float32,0.0176,online_bank_required
+MOSEI_A,mosei768_aligned_lddu,cca_view_means,"3x(1, 1536)",torch.float32,0.0176,online_bank_required
+MOSEI_A,mosei768_aligned_lddu,cca_proj_mats,"3x(1536, 48)",torch.float32,0.8438,online_bank_required
+MOSEI_A,mosei768_aligned_lddu,TOTAL_MIN_ONLINE_BANK,sum,mixed_fp16_fp32,153.711,summary_online
+MOSEI_A,mosei768_aligned_lddu,precomp_test_lookup_idx,"(8, 4659, 16)",torch.int64,4.5498,precomputed_extra
+MOSEI_A,mosei768_aligned_lddu,precomp_test_lookup_w,"(8, 4659, 16)",torch.float32,2.2749,precomputed_extra
+MOSEI_A,mosei768_aligned_lddu,TOTAL_PRECOMPUTED_EXTRA,sum,int64_fp32,6.8247,summary_precomputed
+M3ED,m3ed_lddu,own_features_fp16,"(17427, 3, 7, 256)",torch.float16,178.6948,online_bank_required
+M3ED,m3ed_lddu,cca_train_keys_3x48,"3x(17427, 48)",torch.float32,9.5729,online_bank_required
+M3ED,m3ed_lddu,train_labels,"(17427, 7)",torch.float32,0.4654,online_bank_required
+M3ED,m3ed_lddu,train_feature_mean_mu,"(1, 3, 7, 256)",torch.float32,0.0205,online_bank_required
+M3ED,m3ed_lddu,cca_view_means,"3x(1, 1792)",torch.float32,0.0205,online_bank_required
+M3ED,m3ed_lddu,cca_proj_mats,"3x(1792, 48)",torch.float32,0.9844,online_bank_required
+M3ED,m3ed_lddu,TOTAL_MIN_ONLINE_BANK,sum,mixed_fp16_fp32,189.7585,summary_online
+M3ED,m3ed_lddu,precomp_test_lookup_idx,"(8, 4201, 16)",torch.int64,4.1025,precomputed_extra
+M3ED,m3ed_lddu,precomp_test_lookup_w,"(8, 4201, 16)",torch.float32,2.0513,precomputed_extra
+M3ED,m3ed_lddu,TOTAL_PRECOMPUTED_EXTRA,sum,int64_fp32,6.1538,summary_precomputed

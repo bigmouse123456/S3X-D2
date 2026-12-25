@@ -1,0 +1,65 @@
+{
+  "mmsa": "/home/lyz/datasets/CMU-MOSEI/mmsa_bert/Processed/unaligned_50.pkl",
+  "files": {
+    "train_T.npy": {
+      "shape": [
+        16326,
+        50,
+        768
+      ],
+      "sha256": "d23dc1365919c2c3477271812aa9af74943a55d80876c78f0303c16ec5ded3e8",
+      "size": 2507673728
+    },
+    "train_A.npy": {
+      "shape": [
+        16326,
+        500,
+        74
+      ],
+      "sha256": "a167601e8e058280dce494aea1636db0d9134a78a880096ccb361253ddf4751d",
+      "size": 2416248128
+    },
+    "train_V.npy": {
+      "shape": [
+        16326,
+        500,
+        35
+      ],
+      "sha256": "065855b836dd4a102d2922c1e5729ce3e37642f0d6966284b6ae6ece0fea27b6",
+      "size": 1142820128
+    },
+    "valid_T.npy": {
+      "shape": [
+        1871,
+        50,
+        768
+      ],
+      "sha256": "c59558e18f03bdf4ad4f35654079d08ed0fa601c699abe7f071ff97ac9e28389",
+      "size": 287385728
+    },
+    "valid_A.npy": {
+      "shape": [
+        1871,
+        500,
+        74
+      ],
+      "sha256": "3d7756bc496af76b39dc13e2fadb91c91e80f5a3ed777e55bdadedaa30797c91",
+      "size": 276908128
+    },
+    "valid_V.npy": {
+      "shape": [
+        1871,
+        500,
+        35
+      ],
+      "sha256": "b3cfe111be15016e2aaea6c520b1a2d3b3623e2194fdf0e3af0d4c882bfbb6f6",
+      "size": 130970128
+    }
+  },
+  "rows": 18197,
+  "splits": [
+    "train",
+    "valid"
+  ],
+  "note": "Combined source pickle deserialized. Only train and valid retained. No official test scoring, feature selection or label fitting."
+}

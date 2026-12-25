@@ -1,0 +1,9 @@
+{
+  "cca.pt": "c1ae4f9cf99b9c26e6acddb365d460a91a23a8d1544f6eacf954b10f8c43ddb2",
+  "s1.pt": "3d4025f8d3c45aca01d1caab339d3524438fa35da3cce8efd878c51dde0bcbfe",
+  "s1_valid.npz": "adaceec6e6004795dde8bb156cb6b8e40e57ee815fc756b335afb97a9ce9eac2",
+  "s2.pt": "540a0cd3b982cbdac93ce810112c6d39efd9e9d63bef7004d432e2b72c58a249",
+  "s2_valid.npz": "5ae0ade9c223dac1464942f1c11b76d5aab8819143fe495941d7587632c093da",
+  "s3.pt": "b0f53e7089ac15298febe40585d9eaffd0e390f78df86bf2c322d7a93844484c",
+  "s3_valid.npz": "ed4ccd7671698b4a1b7b00395e944d60eefdd70755e59d23e5c4b169961c64fe"
+}

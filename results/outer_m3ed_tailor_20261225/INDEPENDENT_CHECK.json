@@ -1,0 +1,17 @@
+{
+  "checked_predictions": [
+    "A0",
+    "A3",
+    "A7",
+    "N2"
+  ],
+  "decoder_disagreements": 0,
+  "donors_outside_fit": 0,
+  "dramas": 45,
+  "folds": 5,
+  "max_abs_f1_error": 3.481659405224491e-13,
+  "mean_std_prior_checked": true,
+  "mu_replayed": true,
+  "n": 20248,
+  "n_donor_refs": 1943808
+}

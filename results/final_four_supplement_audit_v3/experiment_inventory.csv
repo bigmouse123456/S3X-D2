@@ -1,0 +1,25 @@
+task,protocol,backbone,model_version,seeds,has_valid_cfg,reusable,needs_retrain,missing_controls,note
+P0-1_P0-2_Main,MOSEI_U,carat,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,MOSEI_U,carat,R0..R5,"1,2,3",True,False,False,"R1_mean,R2_random,R4_mean_vote","Partial R0,R3,R5 inference/vote only"
+P0-1_P0-2_Main,MOSEI_U,lddu,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,MOSEI_U,lddu,R0..R5,"1,2,3",True,True,False,R2_random,"Matched 2x2 (R0,R1,R3,R4,R5)"
+P0-1_P0-2_Main,MOSEI_U,tailor,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,MOSEI_U,tailor,R0..R5,"1,2,3",True,True,False,none,Full matched R0..R5
+P0-1_P0-2_Main,MOSEI_A,carat,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,MOSEI_A,carat,R0..R5,"1,2,3",True,False,False,"R1_mean,R2_random,R4_mean_vote","Partial R0,R3,R5 inference/vote only"
+P0-1_P0-2_Main,MOSEI_A,lddu,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,MOSEI_A,lddu,R0..R5,"1,2,3",True,False,False,"R1_mean,R2_random,R4_mean_vote","Partial R0,R3,R5 inference/vote only"
+P0-1_P0-2_Main,MOSEI_A,tailor,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,MOSEI_A,tailor,R0..R5,"1,2,3",True,True,False,none,Full matched R0..R5
+P0-1_P0-2_Main,M3ED,carat,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,M3ED,carat,R0..R5,"1,2,3",True,False,False,"R1_mean,R2_random,R4_mean_vote","Partial R0,R3,R5 inference/vote only"
+P0-1_P0-2_Main,M3ED,lddu,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,M3ED,lddu,R0..R5,"1,2,3",True,False,False,"R1_mean,R2_random,R4_mean_vote","Partial R0,R3,R5 inference/vote only"
+P0-1_P0-2_Main,M3ED,tailor,OrigM1+B10+C4_srr15,"1,2,3",True,True,False,none,Shared B10 across 3 backbones per protocol
+P0-3_M1_Mechanism,M3ED,tailor,R0..R5,"1,2,3",True,True,False,none,Full matched R0..R5
+P1-1_External,MOSEI_U,MERP-U2,adapted_preprint,"1,2,3",True,True,False,none,External merp_U (adapted_preprint)
+P1-1_External,MOSEI_A,MERP-U2,adapted_preprint,"1,2,3",True,True,False,none,External merp_A (adapted_preprint)
+P1-1_External,M3ED,MERP-U2,adapted_preprint,"1,2,3",True,True,False,none,External merp_M (adapted_preprint)
+P1-1_External,MOSEI_U,RAMer-inspired,self_implemented,"1,2,3",True,True,False,none,External ram_U (self_implemented)
+P1-1_External,MOSEI_A,RAMer-inspired,self_implemented,"1,2,3",True,True,False,none,External ram_A (self_implemented)
+P1-1_External,M3ED,RAMer-inspired,self_implemented,"1,2,3",True,True,False,none,External ram_M (self_implemented)

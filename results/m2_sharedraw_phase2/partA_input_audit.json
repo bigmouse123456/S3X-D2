@@ -1,0 +1,235 @@
+{
+  "MOSEI_U": {
+    "source": "/home/lyz/datasets/CMU-MOSEI/mmsa_bert/Processed/unaligned_50.pkl",
+    "shared_across_backbones": [
+      "carat",
+      "lddu",
+      "tailor"
+    ],
+    "p0_note": "In archived P0, unaligned CARAT/LDDU/TAILOR and aligned CARAT/LDDU trained 128-d CleanCtxHead on backbone-specific 1536-d LSR/LWR caches; aligned TAILOR trained 64-d core.CleanCtxHead on aligned_50.pkl mean-pooled raw T/A/V.",
+    "splits": {
+      "train": {
+        "n_samples": 16326,
+        "dims": {
+          "T": 768,
+          "A": 74,
+          "V": 35
+        },
+        "raw_sha256": {
+          "T": "e5f95aa2bcfb4f62507994f34f5839cb9a0088f00acba6cd2821e679beb548f7",
+          "A": "0fd3813a0ea6a8c2ab72ecf93476f9dd174852e9f1f13a605e06254a5d0f3ab0",
+          "V": "ed987469f15ce9baebbb3d7de47d57b3ca6b05b8bfe18dfe77f1c031b2b081ba"
+        },
+        "ids_sha256": "df1fe84aca9cef00a62a2a6960b113c90027f109e2233800b76f5a348c5e7656",
+        "history_sha256": {
+          "nb_idx": "a1d8a78343081e5b8408dfd3649f1a202b7464aff666efd7ce63e5a4c2ac4fdb",
+          "nb_val": "8105cef426508eefff64538353b1db32f7c84566e9eb93949d919f9f68e5d968"
+        },
+        "history_audit": {
+          "rows": 16326,
+          "edges": 24026,
+          "overlap_skipped": 9706,
+          "reverse_edges": 0,
+          "overlap_edges": 0,
+          "cross_group_edges": 0
+        },
+        "std_sha256": {
+          "T": "b8d4a0ca4ecf4f4384966a98bcf9d025754943e945f6651efa7a91f88104203d",
+          "A": "0a84ca0351c9d653b55fee2867cd0c7ad38d515ce64cfd39493fd745188bc5be",
+          "V": "05e7eac4d890f1c494b41089b10899a4e69938e193bb63d5ccf95a12b5195250"
+        }
+      },
+      "valid": {
+        "n_samples": 1871,
+        "dims": {
+          "T": 768,
+          "A": 74,
+          "V": 35
+        },
+        "raw_sha256": {
+          "T": "1a2a13e1878440977716f61323e231772b217f3c062bd932ab9a65635b87a607",
+          "A": "febda5764253ab00f9cfb7ded5b19a9d6fae36ec73faf4d992c6514cf214af9e",
+          "V": "015d134c8c77d39c3fef3860a0af13539367a0c0defe97248f49b2bdd97425c8"
+        },
+        "ids_sha256": "a365324eb6adfc0490529314a8e5af0bd0f039b544dea0a758ece96e8269d715",
+        "history_sha256": {
+          "nb_idx": "0702a96adcd8aa835862861a9af9a1f8f3b536f73e01b54b3a99162edf5d05f1",
+          "nb_val": "8acbae8f283d08118bb451881835a72b7d2989941c9afba320d9ece526247067"
+        },
+        "history_audit": {
+          "rows": 1871,
+          "edges": 2631,
+          "overlap_skipped": 1006,
+          "reverse_edges": 0,
+          "overlap_edges": 0,
+          "cross_group_edges": 0
+        },
+        "std_sha256": {
+          "T": "6eb816fd1014eca1907f013f812208c91ca3b1a813ed428d754534fe5e404f17",
+          "A": "ab75502b4fc73ab32c4806f15f849cff5b764df20f56868a8e19cfac5029cbe0",
+          "V": "4199cf7ae8f9c6ae9056f21334f6008c41cf0afd5248aff590b5efe6b973e21f"
+        }
+      }
+    }
+  },
+  "MOSEI_A": {
+    "source": "/home/lyz/datasets/CMU-MOSEI/mmsa_bert/Processed/aligned_50.pkl",
+    "shared_across_backbones": [
+      "carat",
+      "lddu",
+      "tailor"
+    ],
+    "p0_note": "In archived P0, unaligned CARAT/LDDU/TAILOR and aligned CARAT/LDDU trained 128-d CleanCtxHead on backbone-specific 1536-d LSR/LWR caches; aligned TAILOR trained 64-d core.CleanCtxHead on aligned_50.pkl mean-pooled raw T/A/V.",
+    "splits": {
+      "train": {
+        "n_samples": 16326,
+        "dims": {
+          "T": 768,
+          "A": 74,
+          "V": 35
+        },
+        "raw_sha256": {
+          "T": "e5f95aa2bcfb4f62507994f34f5839cb9a0088f00acba6cd2821e679beb548f7",
+          "A": "2a4378fee07313575fde83cf1cc353d36853f51218e252853d419852e2b9aa75",
+          "V": "ccb0f4df8c057c2c3f82fe47ac88ba10e0a154bdcbaad755efa77ae4adde3094"
+        },
+        "ids_sha256": "df1fe84aca9cef00a62a2a6960b113c90027f109e2233800b76f5a348c5e7656",
+        "history_sha256": {
+          "nb_idx": "a1d8a78343081e5b8408dfd3649f1a202b7464aff666efd7ce63e5a4c2ac4fdb",
+          "nb_val": "8105cef426508eefff64538353b1db32f7c84566e9eb93949d919f9f68e5d968"
+        },
+        "history_audit": {
+          "rows": 16326,
+          "edges": 24026,
+          "overlap_skipped": 9706,
+          "reverse_edges": 0,
+          "overlap_edges": 0,
+          "cross_group_edges": 0
+        },
+        "std_sha256": {
+          "T": "b8d4a0ca4ecf4f4384966a98bcf9d025754943e945f6651efa7a91f88104203d",
+          "A": "67434951c2c1195cfcf4a2cf5081f53d62bcbaff60df6c1acef9513d96a002f3",
+          "V": "6448bcda418c5418266c442ac018b1c927fa7163c4032f5599f8090faef7e0b3"
+        }
+      },
+      "valid": {
+        "n_samples": 1871,
+        "dims": {
+          "T": 768,
+          "A": 74,
+          "V": 35
+        },
+        "raw_sha256": {
+          "T": "1a2a13e1878440977716f61323e231772b217f3c062bd932ab9a65635b87a607",
+          "A": "56f3345bcf257a9f52509e4b10956a1f2fbb9e59d6127c9eae8c02b42dbfc13a",
+          "V": "17b9c4c99a83f8c9a496f1381a5c5e63dc1f548d31d89033815dd4e052d883ce"
+        },
+        "ids_sha256": "a365324eb6adfc0490529314a8e5af0bd0f039b544dea0a758ece96e8269d715",
+        "history_sha256": {
+          "nb_idx": "0702a96adcd8aa835862861a9af9a1f8f3b536f73e01b54b3a99162edf5d05f1",
+          "nb_val": "8acbae8f283d08118bb451881835a72b7d2989941c9afba320d9ece526247067"
+        },
+        "history_audit": {
+          "rows": 1871,
+          "edges": 2631,
+          "overlap_skipped": 1006,
+          "reverse_edges": 0,
+          "overlap_edges": 0,
+          "cross_group_edges": 0
+        },
+        "std_sha256": {
+          "T": "6eb816fd1014eca1907f013f812208c91ca3b1a813ed428d754534fe5e404f17",
+          "A": "7e09b0ff44afd9a0e6800aee02ebe50a1131030423cc693653ea1e1a9491f31b",
+          "V": "c55096ce689ff0017aed33082110805e83e8a4f17bef11496ad156f7bc83e943"
+        }
+      }
+    }
+  },
+  "MOSEI_U_vs_MOSEI_A": {
+    "T": {
+      "same_sha256": true,
+      "valid_mean_abs_diff": 0.0
+    },
+    "A": {
+      "same_sha256": false,
+      "valid_mean_abs_diff": 0.422553688287735
+    },
+    "V": {
+      "same_sha256": false,
+      "valid_mean_abs_diff": 0.5151256918907166
+    }
+  },
+  "M3ED": {
+    "source": "/home/lyz/CARAT_research_20261213/utt_{train,valid}.npz",
+    "shared_across_backbones": [
+      "carat",
+      "lddu",
+      "tailor"
+    ],
+    "p0_note": "In archived P0, all 3 M3ED backbones shared 64-d core.CleanCtxHead trained on utt_{train,valid}.npz raw T/A/V.",
+    "splits": {
+      "train": {
+        "n_samples": 17427,
+        "dims": {
+          "T": 768,
+          "A": 342,
+          "V": 1024
+        },
+        "raw_sha256": {
+          "T": "e2974b11646992fa8861edfdba6ef77073b356dc8af9923cadf950d3817d0788",
+          "A": "17655106390373e89d0636d988576948b71956086b8c31b492c77bda136b386f",
+          "V": "d37ada228d9508ac1ee69f76634a21e63edbfed19529431eb1cc9b2b54ce5202"
+        },
+        "history_sha256": {
+          "nb_idx": "e4a95e65d9e895d58bcb065c393e1ccb50e2bc47024bb348b98404e50c81a298",
+          "nb_val": "4a376508a509873ca0a1dc98955fd5f981efb5c910035e680658e0a20ff82104"
+        },
+        "history_audit": {
+          "rows": 17427,
+          "edges": 32624,
+          "overlap_skipped": 2793,
+          "malformed_skipped": 7,
+          "reverse_edges": 0,
+          "overlap_edges": 0,
+          "cross_group_edges": 0
+        },
+        "std_sha256": {
+          "T": "9a078a256c58079beb4ddd00805e83012828bacfad1da687e83b1030fd9dd64b",
+          "A": "5b3e309115868921bf67cdce3df74c055ed1c02328b3688161be80e82e46aa52",
+          "V": "7da5ecd1b7be74d11228bc1c013cc7a4e10fd5d5272dffa35ee0db49bdda1b47"
+        }
+      },
+      "valid": {
+        "n_samples": 2821,
+        "dims": {
+          "T": 768,
+          "A": 342,
+          "V": 1024
+        },
+        "raw_sha256": {
+          "T": "e7c8fa4889e8bc27b419a7cddf1e23fd9605faa3e49216993ddc4f69d6345b70",
+          "A": "f73b5836467bf3c8e7e0f9428950b0a4a71653531db7a3a875f27341d866bcb6",
+          "V": "5ee64f41f0e70a922e7b7bcd3aee0a0539c93cc0586cb043e6a2ee5ad8f58b21"
+        },
+        "history_sha256": {
+          "nb_idx": "2c537e6d17e16fb27f71934a97596f1bdf9667c6dd97a99e2b49c46e4d26190d",
+          "nb_val": "615d50dadf3d87fe064cf36184bb57aee8b03fa03b50e05473738b4de606b169"
+        },
+        "history_audit": {
+          "rows": 2821,
+          "edges": 5208,
+          "overlap_skipped": 595,
+          "malformed_skipped": 6,
+          "reverse_edges": 0,
+          "overlap_edges": 0,
+          "cross_group_edges": 0
+        },
+        "std_sha256": {
+          "T": "504f62e17b55dc595fbda71d19404ea6583befa4185ff7c8b2515939a854e498",
+          "A": "6a3191fbfe529accdc21fe6b8106ef1e032641c27826668ca9b70b77e591b333",
+          "V": "e7ba4f221997a97e8cbd52d67a163e4c49f25f8245e8eb8a7593c1c48823ae2b"
+        }
+      }
+    }
+  }
+}

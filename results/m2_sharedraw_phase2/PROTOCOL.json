@@ -1,0 +1,69 @@
+{
+  "study": "m2_sharedraw_phase2",
+  "nature": "retrospective_benchmark_verification",
+  "disclosure": "Historical test splits have been evaluated in prior CARAT studies. All test results are retrospective verifications on existing benchmarks. Multiple backbones sharing the same raw-feature M2 and test utterances are NOT independent statistical replicates.",
+  "formal_method": "P0+D2",
+  "frozen_candidate": "S3+D2",
+  "trainable_module": "M2_only",
+  "all_nine_cells": [
+    "mosei768_unaligned_carat",
+    "mosei768_unaligned_lddu",
+    "mosei768_unaligned_tailor",
+    "mosei768_aligned_carat",
+    "mosei768_aligned_lddu",
+    "mosei768_aligned_tailor",
+    "m3ed_carat",
+    "m3ed_lddu",
+    "m3ed_tailor"
+  ],
+  "partCD_screen_cells": [
+    "mosei768_unaligned_lddu",
+    "mosei768_aligned_tailor",
+    "m3ed_carat",
+    "m3ed_tailor"
+  ],
+  "partE_ablation_cells": [
+    "mosei768_unaligned_lddu",
+    "m3ed_tailor"
+  ],
+  "partC_candidates": {
+    "B0": "Archived P0",
+    "B1": "P1_SharedRaw (BCE + val_bce_pair_obj)",
+    "B2": "Multi-Sample Weighted BCE: w_i = 1 + 0.5 * I(K_true >= 2)",
+    "B3": "Pair Auxiliary BCE: BCE + 0.1 * PairBCE",
+    "B4": "Multi-Positive Ranking: BCE + 0.1 * MultiRank (K_true >= 2 & neg > 0)",
+    "B5": "Weighted BCE + 0.1 * MultiRank",
+    "B6": "Checkpoint Selection Control (B1 loss, val selection = BCE - 0.005 * MultiF1_at_025)"
+  },
+  "partE_ablations": {
+    "E1_h64": "Hidden dim 64 (vs 128 in P1_SharedRaw)",
+    "E2_no_prior": "Remove train prior_logit bias",
+    "E3_no_diff": "Remove explicit (s_past - s_curr) term",
+    "E4_val_bce_only": "Select checkpoint by single-label BCE only",
+    "E5_zero_hist": "Equal-structure zero-history retrain",
+    "E6_orig_batch_u2": "Batch size 128 + U2 sampling + grad_clip 1.0 (matching P0)"
+  },
+  "validation_selection_criteria_vs_P0": {
+    "primary": {
+      "dMicro_min": 0.0,
+      "dMacro_min": 0.0,
+      "dmAP_min": -0.10,
+      "dMulti_min": -0.10,
+      "dFalsePairs_rel_max": 0.0,
+      "dTruePairs_rel_min": -1.0
+    },
+    "ideal": {
+      "dMicro_min": 0.20,
+      "dMacro_min": 0.50,
+      "dmAP_min": 0.0,
+      "dMulti_min": 0.0,
+      "dFalsePairs_rel_max": -5.0,
+      "dTruePairs_rel_min": 0.0
+    },
+    "max_selected_candidates": 2
+  },
+  "seeds": [1, 2, 3],
+  "conditions": ["TA", "TV", "AV", "T", "A", "V"],
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 126
+}

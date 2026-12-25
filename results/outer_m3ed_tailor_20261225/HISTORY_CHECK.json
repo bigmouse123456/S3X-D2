@@ -1,0 +1,94 @@
+{
+  "annotation_sha256": "2e969d3e90cdb19c08096d9427d3efbc1abca927fe55ffa58733659966b1b30c",
+  "folds": [
+    {
+      "outer": {
+        "count": 4222,
+        "dramas": 9,
+        "past_edges": 7892
+      },
+      "train": {
+        "count": 13603,
+        "dramas": 30,
+        "past_edges": 25437
+      },
+      "valid": {
+        "count": 2423,
+        "dramas": 6,
+        "past_edges": 4503
+      }
+    },
+    {
+      "outer": {
+        "count": 3650,
+        "dramas": 9,
+        "past_edges": 6780
+      },
+      "train": {
+        "count": 13955,
+        "dramas": 30,
+        "past_edges": 26104
+      },
+      "valid": {
+        "count": 2643,
+        "dramas": 6,
+        "past_edges": 4948
+      }
+    },
+    {
+      "outer": {
+        "count": 4650,
+        "dramas": 9,
+        "past_edges": 8764
+      },
+      "train": {
+        "count": 13069,
+        "dramas": 30,
+        "past_edges": 24366
+      },
+      "valid": {
+        "count": 2529,
+        "dramas": 6,
+        "past_edges": 4702
+      }
+    },
+    {
+      "outer": {
+        "count": 3763,
+        "dramas": 9,
+        "past_edges": 6993
+      },
+      "train": {
+        "count": 14090,
+        "dramas": 30,
+        "past_edges": 26412
+      },
+      "valid": {
+        "count": 2395,
+        "dramas": 6,
+        "past_edges": 4427
+      }
+    },
+    {
+      "outer": {
+        "count": 3963,
+        "dramas": 9,
+        "past_edges": 7403
+      },
+      "train": {
+        "count": 13682,
+        "dramas": 30,
+        "past_edges": 25567
+      },
+      "valid": {
+        "count": 2603,
+        "dramas": 6,
+        "past_edges": 4862
+      }
+    }
+  ],
+  "history_matches_archive": true,
+  "nb_max": 2,
+  "overlap": 0,
+  "protocol": "a37985d971a9d724b9fd168edd1c71fd24c42110841332bca24aae8a8965ff20"
+}

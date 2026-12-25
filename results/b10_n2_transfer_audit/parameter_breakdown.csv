@@ -1,0 +1,19 @@
+proto,representative_cell,module,total_params,trainable_params,frozen_params,added_params,retrieval_bank_mb,non_param_cal_scalars,notes
+MOSEI_U,mosei768_unaligned_lddu,Backbone_LDDU,6172999,0,6172999,0,0.0,0,Frozen LDDU-768 backbone
+MOSEI_U,mosei768_unaligned_lddu,M1_S3X_Adapter_and_Bank,1652813,1652813,0,1652813,57.17,2,"cross_base=590,592 + downstream head; CCA 48-d x3 + donor feats + train labels (16326 samples)"
+MOSEI_U,mosei768_unaligned_lddu,M2_SharedRaw_B10,182098,182098,0,182098,0.0,1,FlexibleParallelM2 hidden=128 (verified exact param count); 1 fusion scalar w
+MOSEI_U,mosei768_unaligned_lddu,M3_NativeK_N2,0,0,0,0,0.0,1,Zero-param Native-K (@0.25) + logit(p)-alpha*prior Top-K; 1 scalar alpha
+MOSEI_U,mosei768_unaligned_lddu,Full_Added_Modules_M1_M2_M3,1834911,1834911,0,1834911,57.17,4,All added trainable modules + retrieval bank
+MOSEI_U,mosei768_unaligned_lddu,Full_System_EndToEnd,8007910,1834911,6172999,1834911,57.17,4,Backbone + M1 + M2 + M3
+MOSEI_A,mosei768_aligned_lddu,Backbone_LDDU,6086707,0,6086707,0,0.0,0,Frozen LDDU-768 backbone
+MOSEI_A,mosei768_aligned_lddu,M1_S3X_Adapter_and_Bank,1652813,1652813,0,1652813,57.17,2,"cross_base=590,592 + downstream head; CCA 48-d x3 + donor feats + train labels (16326 samples)"
+MOSEI_A,mosei768_aligned_lddu,M2_SharedRaw_B10,182098,182098,0,182098,0.0,1,FlexibleParallelM2 hidden=128 (verified exact param count); 1 fusion scalar w
+MOSEI_A,mosei768_aligned_lddu,M3_NativeK_N2,0,0,0,0,0.0,1,Zero-param Native-K (@0.25) + logit(p)-alpha*prior Top-K; 1 scalar alpha
+MOSEI_A,mosei768_aligned_lddu,Full_Added_Modules_M1_M2_M3,1834911,1834911,0,1834911,57.17,4,All added trainable modules + retrieval bank
+MOSEI_A,mosei768_aligned_lddu,Full_System_EndToEnd,7921618,1834911,6086707,1834911,57.17,4,Backbone + M1 + M2 + M3
+M3ED,m3ed_lddu,Backbone_LDDU,NA,0,NA,0,0.0,0,M3ED backbone checkpoint loader not standalone; M1/M2/M3 measured independently
+M3ED,m3ed_lddu,M1_S3X_Adapter_and_Bank,1751631,1751631,0,1751631,61.09,2,"cross_base=590,592 + downstream head; CCA 48-d x3 + donor feats + train labels (17427 samples)"
+M3ED,m3ed_lddu,M2_SharedRaw_B10,343317,343317,0,343317,0.0,1,FlexibleParallelM2 hidden=128 (verified exact param count); 1 fusion scalar w
+M3ED,m3ed_lddu,M3_NativeK_N2,0,0,0,0,0.0,1,Zero-param Native-K (@0.25) + logit(p)-alpha*prior Top-K; 1 scalar alpha
+M3ED,m3ed_lddu,Full_Added_Modules_M1_M2_M3,2094948,2094948,0,2094948,61.09,4,All added trainable modules + retrieval bank
+M3ED,m3ed_lddu,Full_System_EndToEnd,NA,2094948,NA,2094948,61.09,4,Backbone total NA on M3ED

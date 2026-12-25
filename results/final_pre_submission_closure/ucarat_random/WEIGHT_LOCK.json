@@ -1,0 +1,12 @@
+{
+  "arm": "random",
+  "files": {
+    "s1.pt": "1dad99ab5e93142e0847a7f75022cfb14774460b1e6ae560ca809cfe1d2cec4f",
+    "s1_valid.npz": "24992991f5bd2b4de89d5ac0d74d27f0583723c16979375558c246d0b4db786d",
+    "s2.pt": "8bd4d63337f0cf0fa5200a9eec7c1b3c4fcacee9ff6ee3d3df00ce78599f60a8",
+    "s2_valid.npz": "1a7286eafd1b5083d861ab506c9e73dbce0956ed01e9b389232b956803a91dc4",
+    "s3.pt": "bbb595344a5f2fc3c1e75ed17cfc243a89fff9de2e2578a6ec8c143825256803",
+    "s3_valid.npz": "b0e846d47b39136dd832fe48f5dfd433a7f7ff489a49760b0e103fb709e832f6"
+  },
+  "timestamp": "2026-12-24 23:05:32"
+}

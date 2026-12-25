@@ -1,0 +1,40 @@
+{
+  "standalone_B10_C4srr15_ALL9": {
+    "computed": {
+      "Micro": 52.9838,
+      "Macro": 35.9079,
+      "mAP": 36.3963,
+      "Multi": 51.9314,
+      "TruePairs": 586.3704,
+      "FalsePairs": 3790.5185
+    },
+    "reference": {
+      "Micro": 52.984,
+      "Macro": 35.908,
+      "mAP": 36.396,
+      "Multi": 51.931,
+      "TruePairs": 586.4,
+      "FalsePairs": 3790.5
+    },
+    "max_abs_diff_f1_map": 0.0004
+  },
+  "full_OrigM1_B10_C4srr15_ALL9": {
+    "computed": {
+      "Micro": 53.7332,
+      "Macro": 35.1314,
+      "mAP": 37.406,
+      "Multi": 51.8636,
+      "TruePairs": 593.2593,
+      "FalsePairs": 3935.0
+    },
+    "reference": {
+      "Micro": 53.733,
+      "Macro": 35.131,
+      "mAP": 37.406,
+      "Multi": 51.864,
+      "TruePairs": 593.3,
+      "FalsePairs": 3935.0
+    },
+    "max_abs_diff_f1_map": 0.0004
+  }
+}

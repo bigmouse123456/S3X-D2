@@ -1,0 +1,212 @@
+{
+  "best_epoch": 18,
+  "best_val": 0.49164512745546934,
+  "seed": 1,
+  "epochs": 20,
+  "best_sha256": "5b7af5b80655f73cfb4e5cedac17f2335a8f16410eb94ce3aab78f36502fbda2",
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.7646507343240813,
+      "val_score": 0.28546777202308404,
+      "val_tav": 0.317576200036503,
+      "val_fix6": 0.317576200036503,
+      "val_mixed_missing": 0.30224843346848507,
+      "mask_sha256": "b8863bf722050055098044b9018f96d61c522e5f37bc86492ac694af783b80c1",
+      "elapsed_seconds": 27.202225235989317
+    },
+    {
+      "epoch": 2,
+      "loss": 0.6490360863652884,
+      "val_score": 0.2896660807191773,
+      "val_tav": 0.35692850838481904,
+      "val_fix6": 0.32109250288507185,
+      "val_mixed_missing": 0.3070721876145108,
+      "mask_sha256": "f020df84932368a791cd347a5f7cc6552224cb03b19fef9f8d627eb50042afc1",
+      "elapsed_seconds": 27.376804314990295
+    },
+    {
+      "epoch": 3,
+      "loss": 0.6359482693905923,
+      "val_score": 0.4306023761224974,
+      "val_tav": 0.4998730642294999,
+      "val_fix6": 0.45460293758922543,
+      "val_mixed_missing": 0.4501590668080594,
+      "mask_sha256": "4eb4f2e27252caff32014a32f78eb0e59c6ae5f1a5732053ed2191eb812619d1",
+      "elapsed_seconds": 26.019023627013667
+    },
+    {
+      "epoch": 4,
+      "loss": 0.6085596996195176,
+      "val_score": 0.45963919736167974,
+      "val_tav": 0.5311611068011378,
+      "val_fix6": 0.4798113705598604,
+      "val_mixed_missing": 0.48220689655172416,
+      "mask_sha256": "f04d94f481c85a7acf4e07afc2e7293c64496e5d6bde1ef9b70f74f6a7e0c09a",
+      "elapsed_seconds": 28.31700085598277
+    },
+    {
+      "epoch": 5,
+      "loss": 0.5897406187711978,
+      "val_score": 0.46456948820680943,
+      "val_tav": 0.5302476654486399,
+      "val_fix6": 0.48128871456359434,
+      "val_mixed_missing": 0.4908938077892967,
+      "mask_sha256": "001a4c1d9fe0a8dbf3cc17df15c1f038c1a5d7984c3f3501303a1faed479a378",
+      "elapsed_seconds": 29.366710455011344
+    },
+    {
+      "epoch": 6,
+      "loss": 0.5882414748855666,
+      "val_score": 0.4801925056755326,
+      "val_tav": 0.53629193958027,
+      "val_fix6": 0.5007426635148168,
+      "val_mixed_missing": 0.5005500550055005,
+      "mask_sha256": "745fef63ad70862bbc694a769bd70f2bd60693529f3a50d1e02f41563da4e011",
+      "elapsed_seconds": 26.600081168988254
+    },
+    {
+      "epoch": 7,
+      "loss": 0.5720473203588935,
+      "val_score": 0.47813393929086523,
+      "val_tav": 0.5350785340314136,
+      "val_fix6": 0.49629355550504684,
+      "val_mixed_missing": 0.4969210174029451,
+      "mask_sha256": "fce9491a673351f74153255e2b1eb9f53b59b1e0936d3603efd3cce98c7d09f0",
+      "elapsed_seconds": 27.31867069102009
+    },
+    {
+      "epoch": 8,
+      "loss": 0.5713350883885926,
+      "val_score": 0.4790104879375869,
+      "val_tav": 0.5376115031287445,
+      "val_fix6": 0.49563410812799513,
+      "val_mixed_missing": 0.49891891891891893,
+      "mask_sha256": "b6cc278e435d6cb4c627364aca442f47c9e64d7736f1776697ea9345db45f813",
+      "elapsed_seconds": 26.40597198798787
+    },
+    {
+      "epoch": 9,
+      "loss": 0.5583013957914185,
+      "val_score": 0.4871451110706839,
+      "val_tav": 0.5445111960677226,
+      "val_fix6": 0.5029492472287878,
+      "val_mixed_missing": 0.5083612040133779,
+      "mask_sha256": "bb5c3874eb4e57f9686cb4b7787767978ace73088422303e8e15b6b37c5c4bb4",
+      "elapsed_seconds": 27.677763840008993
+    },
+    {
+      "epoch": 10,
+      "loss": 0.5546771182733423,
+      "val_score": 0.4781487421028453,
+      "val_tav": 0.5387096774193548,
+      "val_fix6": 0.49661057989041224,
+      "val_mixed_missing": 0.49687415058439793,
+      "mask_sha256": "cbd6e7e9f107ba01a29c84db7b5c8bb9f4cd38839447e01b368ae66eb511a75e",
+      "elapsed_seconds": 27.175215436000144
+    },
+    {
+      "epoch": 11,
+      "loss": 0.5533816041607483,
+      "val_score": 0.4799400550212106,
+      "val_tav": 0.5375017139723022,
+      "val_fix6": 0.49363470928219527,
+      "val_mixed_missing": 0.501530754244364,
+      "mask_sha256": "9d405d96360712b5610b6a89b4c744ee917f52ba9cba40032f2f29b57462889a",
+      "elapsed_seconds": 27.282470479985932
+    },
+    {
+      "epoch": 12,
+      "loss": 0.5517658261107463,
+      "val_score": 0.48615303636784213,
+      "val_tav": 0.5474196163199135,
+      "val_fix6": 0.49793652496855056,
+      "val_mixed_missing": 0.5084193373166758,
+      "mask_sha256": "a04da6cfbc705a38bfa2af56e182ae75ab6f4680f953d4e99136d39f699c3073",
+      "elapsed_seconds": 26.700521635008045
+    },
+    {
+      "epoch": 13,
+      "loss": 0.5504480308177424,
+      "val_score": 0.48876458821343705,
+      "val_tav": 0.546306209850107,
+      "val_fix6": 0.500621342892414,
+      "val_mixed_missing": 0.5111871545143459,
+      "mask_sha256": "43ba87b34a694c7afeb006e77f70ba7c1945a76351c1cd720ae7a9eded5075ef",
+      "elapsed_seconds": 27.45428409500164
+    },
+    {
+      "epoch": 14,
+      "loss": 0.5518186587621184,
+      "val_score": 0.48599564753297175,
+      "val_tav": 0.5486797562626946,
+      "val_fix6": 0.5031118814196129,
+      "val_mixed_missing": 0.5046728971962616,
+      "mask_sha256": "ec3d9baffe3a974c651885942584f6257a149181630d34739b064c23f29da115",
+      "elapsed_seconds": 26.151831914001377
+    },
+    {
+      "epoch": 15,
+      "loss": 0.5526753815950132,
+      "val_score": 0.48957848560692935,
+      "val_tav": 0.5492651061513337,
+      "val_fix6": 0.5042291040226209,
+      "val_mixed_missing": 0.5119735755573905,
+      "mask_sha256": "6fbfa7dfc9bd0da9ec9dd06fa3119ec1c1c429d0e6a7e0c1cf4101b70df92917",
+      "elapsed_seconds": 26.72197676001815
+    },
+    {
+      "epoch": 16,
+      "loss": 0.5464650472881747,
+      "val_score": 0.4906008458541883,
+      "val_tav": 0.547052460789616,
+      "val_fix6": 0.5051058560301507,
+      "val_mixed_missing": 0.5121220375919368,
+      "mask_sha256": "10df63163288a14369ad3df2224b6b0e9f93dfabb7c20b28274e3eee812643c1",
+      "elapsed_seconds": 25.920030276000034
+    },
+    {
+      "epoch": 17,
+      "loss": 0.540483706283803,
+      "val_score": 0.4905342112393424,
+      "val_tav": 0.547550432276657,
+      "val_fix6": 0.5048482620536755,
+      "val_mixed_missing": 0.5127635960044395,
+      "mask_sha256": "72cbd2280e7428e037d50d14d71b1029f36646da98434d5b4f506adea1877e5f",
+      "elapsed_seconds": 26.680844799004262
+    },
+    {
+      "epoch": 18,
+      "loss": 0.5379824693880829,
+      "val_score": 0.49164512745546934,
+      "val_tav": 0.5452819956616052,
+      "val_fix6": 0.5034901857396926,
+      "val_mixed_missing": 0.5151102640893003,
+      "mask_sha256": "24d3c1d42efea9b725421e12b16cde66fcd84489c3b187c4554eda1f134db367",
+      "elapsed_seconds": 26.56585441797506
+    },
+    {
+      "epoch": 19,
+      "loss": 0.5392175451213238,
+      "val_score": 0.49033520282709664,
+      "val_tav": 0.5463903562237573,
+      "val_fix6": 0.502728766500068,
+      "val_mixed_missing": 0.5127925966249319,
+      "mask_sha256": "60c7da7549c7afa39068b0c1cf71e3b6ad4ccde8500863478433dc1e9c41d6df",
+      "elapsed_seconds": 25.830372390017146
+    },
+    {
+      "epoch": 20,
+      "loss": 0.537889246262756,
+      "val_score": 0.49093439285205365,
+      "val_tav": 0.5485463521667581,
+      "val_fix6": 0.5036499157060309,
+      "val_mixed_missing": 0.5137665198237885,
+      "mask_sha256": "a36109f883027b01fd992fd8f8275fa9492d8e515f1a33c1982cc082d27f4613",
+      "elapsed_seconds": 27.636930287990253
+    }
+  ],
+  "native_forward_probe_passed": true,
+  "ctc": null,
+  "unified_val": "0.5*MixMiss Mi + 0.4*Fix6 Mi + 0.1*Fix6 Ma"
+}

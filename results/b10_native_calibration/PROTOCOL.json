@@ -1,0 +1,31 @@
+{
+  "study": "b10_native_calibration",
+  "nature": "retrospective_exploratory_analysis",
+  "disclosure": "Historical test splits have been observed in prior rounds. All analyses in this directory are retrospective exploratory analyses. Formal method remains P0+D2; current leading candidate remains B10+R3.",
+  "candidates": {
+    "N0": "B10+D0 (alpha=0, native K=@0.25, no prior reranking)",
+    "N1": "Original B10+R3 (native K=@0.25, archived D2 alpha — indirect valid D1 dependency)",
+    "N2": "Native-K Calibration (zero D1: Micro_valid >= Micro_valid(N0) - 0.10, max Macro, tie->smaller alpha)",
+    "N3": "Micro-Protected Native-K (zero D1: Micro_valid >= Micro_valid(N0), allows alpha=0)",
+    "N4": "Mild Micro-Protected Native-K (zero D1: Micro_valid >= Micro_valid(N0) - 0.05)",
+    "N5": "Global Shared Alpha (zero D1: ALL-9 mean Micro >= N0 - 0.05 & every cell >= N0 - 0.10, max ALL-9 mean Macro)"
+  },
+  "alpha_grid": "0.00 to 0.50 step 0.01",
+  "sensitivity_alphas": [0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.3],
+  "selection_rules_validation_only": {
+    "layer1_vs_P0D2": "Micro > P0+D2, Macro > P0+D2, Multi >= P0+D2, FalsePairs < P0+D2, TruePairs_rel >= -1%",
+    "layer2_vs_B10R3": "Micro >= B10+R3, Macro >= B10+R3 - 0.10, Multi >= B10+R3 - 0.10, TruePairs_rel >= -1%, FalsePairs_rel <= +0.5%",
+    "layer3": "Prefer zero-D1, simpler (global alpha or tighter Micro protection), cross-backbone stable; select at most 1 extra simplified candidate from {N3, N4, N5} alongside N0, N1, N2 (deduplicated)."
+  },
+  "statistics": {
+    "seeds": [1, 2, 3],
+    "conditions": ["TA", "TV", "AV", "T", "A", "V"],
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 126,
+    "bootstrap_slice": "[1:]",
+    "two_sided_bootstrap_pvalue_formula": "p = min(1.0, 2.0 * min((1 + sum(d_boot <= 0)) / (B + 1), (1 + sum(d_boot >= 0)) / (B + 1))) where B=2000",
+    "primary_holm_family_group": "ALL_9",
+    "primary_holm_family_metrics": ["Micro", "Macro", "Multi", "TruePairs", "FalsePairs"],
+    "primary_holm_family_contrasts": ["N2_vs_P0D2", "N_sel_vs_P0D2", "N2_vs_N1", "N_sel_vs_N1", "N2_vs_N0", "N_sel_vs_N0"]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "study": "m2_sharedraw_phase3",
+  "nature": "retrospective_benchmark_verification",
+  "disclosure": "Historical test splits have been evaluated in prior CARAT studies. All test results are retrospective verifications on existing benchmarks, NOT first-time independent blind testing. Multiple backbones sharing the same raw-feature M2 and test utterances are evaluated via synchronized dataset-grouped Bootstrap to preserve statistical correlation.",
+  "formal_method": "P0+D2",
+  "trainable_module": "M2_only",
+  "reused_baselines": ["A0_P0", "B1", "B3", "B4", "B5"],
+  "new_candidates": ["B7", "B8", "B9", "B10", "B11"],
+  "protocols": ["MOSEI_U", "MOSEI_A", "M3ED"],
+  "all_nine_cells": [
+    "mosei768_unaligned_carat",
+    "mosei768_unaligned_lddu",
+    "mosei768_unaligned_tailor",
+    "mosei768_aligned_carat",
+    "mosei768_aligned_lddu",
+    "mosei768_aligned_tailor",
+    "m3ed_carat",
+    "m3ed_lddu",
+    "m3ed_tailor"
+  ],
+  "fixed_hyperparameters": {
+    "model": "FlexibleParallelM2(hidden=128, use_prior=True, use_diff=True, zero_hist=False)",
+    "optimizer": "AdamW(lr=1e-3, weight_decay=1e-4)",
+    "batch_size": 256,
+    "epochs": 20,
+    "val_selection": "val_bce_pair_obj",
+    "seeds": [1, 2, 3],
+    "conditions": ["TA", "TV", "AV", "T", "A", "V"],
+    "loss_weights": {
+      "B7": "w_i = 1 + 0.25*I(K>=2), aux=0.1*MultiRank",
+      "B8": "gamma_i = 1 + 0.5*I(sum(m_i)==1), aux=0.1*MissingMultiRank",
+      "B9": "aux=0.1*SmoothL1(C_hat, C_true, beta=1.0)",
+      "B10": "aux=0.1*MultiRank + 0.1*SmoothL1(C_hat, C_true, beta=1.0)",
+      "B11": "aux=0.1*MultiRank + 0.1*SmoothL1(ReLU(C_hat - C_true), 0, beta=1.0)"
+    }
+  },
+  "prelocked_acceptance_rules": {
+    "vs_P0_primary_per_cell": {
+      "dMicro_min": 0.0,
+      "dMacro_min": 0.0,
+      "dmAP_min": -0.10,
+      "dMulti_min": -0.10,
+      "dFalsePairs_max_strict": 0.0,
+      "dTruePairs_rel_min_pct": -1.0
+    },
+    "vs_P0_ideal_per_cell": {
+      "dMicro_min": 0.20,
+      "dMacro_min": 0.50,
+      "dmAP_min": 0.0,
+      "dMulti_min": 0.0,
+      "dFalsePairs_rel_max_pct": -5.0,
+      "dTruePairs_rel_min_pct": 0.0
+    },
+    "vs_B4_9cell_mean_gate": {
+      "dMicro_min": -0.10,
+      "dMacro_min": -0.15,
+      "dmAP_min": -0.10,
+      "dMulti_min": -0.10,
+      "dTruePairs_rel_mean_min_pct": -1.0,
+      "dFalsePairs_rel_mean_max_strict": 0.0
+    },
+    "max_selected_new_candidates": 2
+  },
+  "bootstrap_resamples": 2000,
+  "bootstrap_seed": 126
+}

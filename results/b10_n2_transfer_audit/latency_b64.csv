@@ -1,0 +1,25 @@
+proto,batch_size,component,median_ms,p95_ms,throughput_sps,notes
+MOSEI_U,64,Backbone_LDDU,NA,NA,NA,Not replayed directly
+MOSEI_U,64,M1_kNN_Retrieval,0.1251,2.4138,511508.9,Full train bank (16326) 48-d CCA cosine + Top-16
+MOSEI_U,64,M1_Neural_Forward,0.0201,0.0887,3184713.3,Linear cross_base neural forward
+MOSEI_U,64,M2_History_Gather,0.0139,0.0773,4597701.2,2-neighbor index gather from feature buffer
+MOSEI_U,64,M2_Neural_Forward,1.4305,3.5292,44740.7,"FlexibleParallelM2 (182,098 params)"
+MOSEI_U,64,M3_N2_Decode,0.0441,1.1579,1452432.8,Native-K @0.25 + prior-adjusted Top-K
+MOSEI_U,64,Full_Added_Modules,1.9961,4.2433,32062.6,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+MOSEI_U,64,Full_Online_System,NA,NA,NA,Backbone not replayed directly
+MOSEI_A,64,Backbone_LDDU,NA,NA,NA,Not replayed directly
+MOSEI_A,64,M1_kNN_Retrieval,0.1257,1.3299,509165.0,Full train bank (16326) 48-d CCA cosine + Top-16
+MOSEI_A,64,M1_Neural_Forward,0.0201,0.1445,3177124.6,Linear cross_base neural forward
+MOSEI_A,64,M2_History_Gather,0.0139,0.138,4592422.5,2-neighbor index gather from feature buffer
+MOSEI_A,64,M2_Neural_Forward,1.59,2.9414,40250.4,"FlexibleParallelM2 (182,098 params)"
+MOSEI_A,64,M3_N2_Decode,0.044,1.1529,1453488.4,Native-K @0.25 + prior-adjusted Top-K
+MOSEI_A,64,Full_Added_Modules,1.9862,4.3104,32222.7,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+MOSEI_A,64,Full_Online_System,NA,NA,NA,Backbone not replayed directly
+M3ED,64,Backbone_LDDU,NA,NA,NA,Not replayed directly
+M3ED,64,M1_kNN_Retrieval,0.1287,2.4524,497450.6,Full train bank (17427) 48-d CCA cosine + Top-16
+M3ED,64,M1_Neural_Forward,0.0201,0.0934,3182179.7,Linear cross_base neural forward
+M3ED,64,M2_History_Gather,0.014,0.1495,4576658.9,2-neighbor index gather from feature buffer
+M3ED,64,M2_Neural_Forward,1.4486,3.6745,44179.9,"FlexibleParallelM2 (343,317 params)"
+M3ED,64,M3_N2_Decode,0.0467,1.1713,1369863.0,Native-K @0.25 + prior-adjusted Top-K
+M3ED,64,Full_Added_Modules,2.0438,4.3808,31314.6,M1_kNN + M1_Neural + M2_Gather + M2_Fwd + M3_N2
+M3ED,64,Full_Online_System,NA,NA,NA,Backbone not replayed directly

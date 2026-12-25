@@ -1,0 +1,96 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "cell": "mosei768_unaligned_lddu",
+  "results": [
+    {
+      "batch_size": 1,
+      "component": "Standalone_B10_C4_srr15_GPU",
+      "gpu_mean_ms": 2.1506,
+      "gpu_std_ms": 0.1429,
+      "wall_mean_ms": 2.2249,
+      "wall_std_ms": 0.1289,
+      "e2e_with_bb_lwr_gpu_ms": ""
+    },
+    {
+      "batch_size": 1,
+      "component": "Added_M1_M2_N2_GPU",
+      "gpu_mean_ms": 5.864,
+      "gpu_std_ms": 0.483,
+      "wall_mean_ms": 5.9315,
+      "wall_std_ms": 0.4708,
+      "e2e_with_bb_lwr_gpu_ms": 16.804
+    },
+    {
+      "batch_size": 1,
+      "component": "Added_M1_M2_C4_srr15_GPU",
+      "gpu_mean_ms": 6.2581,
+      "gpu_std_ms": 0.4622,
+      "wall_mean_ms": 6.3411,
+      "wall_std_ms": 0.4541,
+      "e2e_with_bb_lwr_gpu_ms": 17.198
+    },
+    {
+      "batch_size": 1,
+      "component": "Decode_Only_N2_GPU",
+      "gpu_mean_ms": 0.4,
+      "gpu_std_ms": 0.304,
+      "wall_mean_ms": 0.4557,
+      "wall_std_ms": 0.3047,
+      "e2e_with_bb_lwr_gpu_ms": ""
+    },
+    {
+      "batch_size": 1,
+      "component": "Decode_Only_C4_srr15_GPU",
+      "gpu_mean_ms": 0.5434,
+      "gpu_std_ms": 0.3127,
+      "wall_mean_ms": 0.5659,
+      "wall_std_ms": 0.3087,
+      "e2e_with_bb_lwr_gpu_ms": ""
+    },
+    {
+      "batch_size": 64,
+      "component": "Standalone_B10_C4_srr15_GPU",
+      "gpu_mean_ms": 2.2162,
+      "gpu_std_ms": 0.1712,
+      "wall_mean_ms": 2.3434,
+      "wall_std_ms": 0.5746,
+      "e2e_with_bb_lwr_gpu_ms": ""
+    },
+    {
+      "batch_size": 64,
+      "component": "Added_M1_M2_N2_GPU",
+      "gpu_mean_ms": 6.9736,
+      "gpu_std_ms": 0.617,
+      "wall_mean_ms": 7.0472,
+      "wall_std_ms": 0.6155,
+      "e2e_with_bb_lwr_gpu_ms": 18.084
+    },
+    {
+      "batch_size": 64,
+      "component": "Added_M1_M2_C4_srr15_GPU",
+      "gpu_mean_ms": 6.847,
+      "gpu_std_ms": 0.5941,
+      "wall_mean_ms": 6.9248,
+      "wall_std_ms": 0.5873,
+      "e2e_with_bb_lwr_gpu_ms": 17.957
+    },
+    {
+      "batch_size": 64,
+      "component": "Decode_Only_N2_GPU",
+      "gpu_mean_ms": 0.4534,
+      "gpu_std_ms": 0.341,
+      "wall_mean_ms": 0.5058,
+      "wall_std_ms": 0.3414,
+      "e2e_with_bb_lwr_gpu_ms": ""
+    },
+    {
+      "batch_size": 64,
+      "component": "Decode_Only_C4_srr15_GPU",
+      "gpu_mean_ms": 0.5379,
+      "gpu_std_ms": 0.3276,
+      "wall_mean_ms": 0.5883,
+      "wall_std_ms": 0.3258,
+      "e2e_with_bb_lwr_gpu_ms": ""
+    }
+  ]
+}

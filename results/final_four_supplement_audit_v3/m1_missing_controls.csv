@@ -1,0 +1,7 @@
+cell,missing_controls,min_runs_needed,est_gpu_min,paper_value
+mosei768_unaligned_carat,"R1_Mean_noVote, R2_Random_noVote, R4_Mean_Vote",2 variants x 3 seeds = 6 adapter runs,~15-20 min on RTX 5090,Medium (completes MOSEI-U 3/3)
+mosei768_unaligned_lddu,R2_Random_noVote,1 variant x 3 seeds = 3 adapter runs,~10 min on RTX 5090,Low (2x2 CCA x Vote already complete on LDDU MOSEI-U; R2 complete on all 3 TAILOR protocols)
+mosei768_aligned_carat,"R1_Mean_noVote, R2_Random_noVote, R4_Mean_Vote",2 variants x 3 seeds = 6 adapter runs,~15-20 min on RTX 5090,Low (TAILOR already covers all 3 protocols + LDDU covers MOSEI-U)
+mosei768_aligned_lddu,"R1_Mean_noVote, R2_Random_noVote, R4_Mean_Vote",2 variants x 3 seeds = 6 adapter runs,~15-20 min on RTX 5090,Low (TAILOR already covers all 3 protocols + LDDU covers MOSEI-U)
+m3ed_carat,"R1_Mean_noVote, R2_Random_noVote, R4_Mean_Vote",2 variants x 3 seeds = 6 adapter runs,~15-20 min on RTX 5090,Low (TAILOR already covers all 3 protocols + LDDU covers MOSEI-U)
+m3ed_lddu,"R1_Mean_noVote, R2_Random_noVote, R4_Mean_Vote",2 variants x 3 seeds = 6 adapter runs,~15-20 min on RTX 5090,Low (TAILOR already covers all 3 protocols + LDDU covers MOSEI-U)

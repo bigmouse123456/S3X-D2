@@ -1,0 +1,11 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 5090",
+  "gpu_total_vram_gb": 31.36,
+  "pytorch_version": "2.7.1+cu128",
+  "cuda_version": "12.8",
+  "precision": "fp32",
+  "tf32_allowed": false,
+  "warmup_iters": 50,
+  "timed_iters": 200,
+  "timer": "torch.cuda.Event(enable_timing=True)"
+}

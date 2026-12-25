@@ -1,0 +1,86 @@
+{
+  "screen_cells": [
+    "mosei768_unaligned_lddu",
+    "mosei768_aligned_tailor",
+    "m3ed_carat",
+    "m3ed_tailor"
+  ],
+  "always_evaluated_for_partA": [
+    "A0_P0",
+    "A1_P0Retrain",
+    "B1"
+  ],
+  "selected_repair_candidates_for_9cell": [
+    "B5",
+    "B4"
+  ],
+  "all_candidate_validation_summary": [
+    {
+      "arm": "B1",
+      "n_primary_pass": 3,
+      "n_ideal_pass": 0,
+      "mean_dMicro": 0.9367110665166205,
+      "mean_dMacro": 2.434966413113754,
+      "mean_dmAP": 1.6343012303983606,
+      "mean_dMulti": 0.9256984558238806,
+      "mean_dTP_rel": 16.923430030529605,
+      "mean_dFP_rel": -0.7545863640227735
+    },
+    {
+      "arm": "B2",
+      "n_primary_pass": 3,
+      "n_ideal_pass": 0,
+      "mean_dMicro": 0.8571020958837803,
+      "mean_dMacro": 2.472432589344816,
+      "mean_dmAP": 1.5796323398104342,
+      "mean_dMulti": 1.2173926798097714,
+      "mean_dTP_rel": 23.257020975249166,
+      "mean_dFP_rel": -1.2256075447434251
+    },
+    {
+      "arm": "B3",
+      "n_primary_pass": 3,
+      "n_ideal_pass": 0,
+      "mean_dMicro": 0.9377213026145661,
+      "mean_dMacro": 2.442168821712503,
+      "mean_dmAP": 1.6362373360792475,
+      "mean_dMulti": 0.9602069591535365,
+      "mean_dTP_rel": 17.55774782727672,
+      "mean_dFP_rel": -0.7074400345810243
+    },
+    {
+      "arm": "B4",
+      "n_primary_pass": 3,
+      "n_ideal_pass": 0,
+      "mean_dMicro": 0.7226437660157501,
+      "mean_dMacro": 2.1856663903471905,
+      "mean_dmAP": 1.2476792166674642,
+      "mean_dMulti": 1.5714852389602623,
+      "mean_dTP_rel": 21.63348736015075,
+      "mean_dFP_rel": -0.8306079080644593
+    },
+    {
+      "arm": "B5",
+      "n_primary_pass": 4,
+      "n_ideal_pass": 0,
+      "mean_dMicro": 0.6679290539201403,
+      "mean_dMacro": 2.1307080364587225,
+      "mean_dmAP": 1.1615266994924802,
+      "mean_dMulti": 1.8947301883031074,
+      "mean_dTP_rel": 26.628598496989866,
+      "mean_dFP_rel": -1.5597918409648357
+    },
+    {
+      "arm": "B6",
+      "n_primary_pass": 2,
+      "n_ideal_pass": 0,
+      "mean_dMicro": 0.8189676381763924,
+      "mean_dMacro": 2.082247523325135,
+      "mean_dmAP": 1.5563964475592353,
+      "mean_dMulti": 1.080909233003343,
+      "mean_dTP_rel": 15.543389253393556,
+      "mean_dFP_rel": -0.8813262708805863
+    }
+  ],
+  "selection_rule": "Ranked B2..B6 on 4 screen cells by (n_primary_pass, mean_dMulti + 0.5*mean_dMacro + 0.5*mean_dMicro); top 2 locked before any test read."
+}

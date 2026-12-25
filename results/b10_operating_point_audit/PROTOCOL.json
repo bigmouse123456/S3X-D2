@@ -1,0 +1,39 @@
+{
+  "experiment_name": "B10 Operating-Point Necessity and Real Inference Audit",
+  "study_type": "retrospective exploratory analysis",
+  "formal_method_unchanged": "P0+D2",
+  "frozen_candidate": "B10+N2",
+  "training_allowed": false,
+  "seeds": [1, 2, 3],
+  "missing_conditions": ["TA", "TV", "AV", "T", "A", "V"],
+  "cells": [
+    "mosei768_unaligned_carat", "mosei768_unaligned_lddu", "mosei768_unaligned_tailor",
+    "mosei768_aligned_carat", "mosei768_aligned_lddu", "mosei768_aligned_tailor",
+    "m3ed_carat", "m3ed_lddu", "m3ed_tailor"
+  ],
+  "stage1_arms": ["T0_B10_Native", "T1_B1_Native", "T2_B4_Native", "T3_B1_MatchFPair", "T4_B4_MatchFPair", "T5_B1_MatchFP", "T6_B4_MatchFP", "T7_B1_MatchCount", "T8_B4_MatchCount", "T9_B1_Shared1_FPair", "T10_B4_Shared1_FPair"],
+  "stage2_fixed_k_sources": ["K_B1", "K_B4", "K_B10"],
+  "stage2_common_alpha": 0.20,
+  "stage3_budget_ratios": [0.80, 0.85, 0.90, 0.95, 1.00, 1.05, 1.10, 1.15, 1.20],
+  "stage4_to_7_real_efficiency_cells": ["mosei768_unaligned_lddu", "mosei768_aligned_lddu", "m3ed_lddu"],
+  "timing_protocol": {
+    "batch_sizes": [1, 64],
+    "warmup_iters": 50,
+    "timed_iters": 200,
+    "precision": "fp32",
+    "tf32_allowed": false
+  },
+  "bootstrap": {
+    "n_resamples": 2000,
+    "seed": 126,
+    "slice": "[1:]",
+    "mosei_group": "video_id",
+    "m3ed_group": "drama_id"
+  },
+  "primary_holm_family": {
+    "name": "F1_operating_point_vs_T0",
+    "group": "ALL_9",
+    "contrasts": ["T3_vs_T0", "T4_vs_T0", "T9_vs_T0", "T10_vs_T0"],
+    "metrics": ["Micro", "Macro", "Multi", "TruePairs", "FalsePairs"]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "orig_dataset_grouped_rows": 360,
+  "orig_zero_width_ci_rows": 360,
+  "nine_cell_summary_verified_rows": 162,
+  "nine_cell_summary_max_abs_diff": 0.0,
+  "independent_audit_crosscheck": {
+    "Micro": {
+      "recomputed": {
+        "delta": 0.5214,
+        "lo": 0.2756,
+        "hi": 0.7859,
+        "sig": true,
+        "boot_std": 0.1301
+      },
+      "reference": {
+        "delta": 0.5214,
+        "lo": 0.2756,
+        "hi": 0.7859
+      },
+      "abs_diff": {
+        "delta": 2.7e-05,
+        "lo": 1.9e-05,
+        "hi": 2.5e-05
+      }
+    },
+    "Macro": {
+      "recomputed": {
+        "delta": 1.6983,
+        "lo": 1.3629,
+        "hi": 2.0362,
+        "sig": true,
+        "boot_std": 0.1726
+      },
+      "reference": {
+        "delta": 1.6983,
+        "lo": 1.3629,
+        "hi": 2.0362
+      },
+      "abs_diff": {
+        "delta": 1e-06,
+        "lo": 4.5e-05,
+        "hi": 3.7e-05
+      }
+    },
+    "mAP": {
+      "recomputed": {
+        "delta": 1.1118,
+        "lo": 0.7985,
+        "hi": 1.4022,
+        "sig": true,
+        "boot_std": 0.1502
+      },
+      "reference": {
+        "delta": 1.1118,
+        "lo": 0.7985,
+        "hi": 1.4022
+      },
+      "abs_diff": {
+        "delta": 2.6e-05,
+        "lo": 2.7e-05,
+        "hi": 2.2e-05
+      }
+    },
+    "Multi": {
+      "recomputed": {
+        "delta": 0.9766,
+        "lo": 0.5295,
+        "hi": 1.4564,
+        "sig": true,
+        "boot_std": 0.2347
+      },
+      "reference": {
+        "delta": 0.9766,
+        "lo": 0.5295,
+        "hi": 1.4564
+      },
+      "abs_diff": {
+        "delta": 4.8e-05,
+        "lo": 5e-06,
+        "hi": 4.3e-05
+      }
+    },
+    "TruePairs": {
+      "recomputed": {
+        "delta": 29.4938,
+        "lo": 12.8994,
+        "hi": 48.2289,
+        "sig": true,
+        "boot_std": 9.0023
+      },
+      "reference": {
+        "delta": 29.4938,
+        "lo": 12.8994,
+        "hi": 48.2289
+      },
+      "abs_diff": {
+        "delta": 2.7e-05,
+        "lo": 1.7e-05,
+        "hi": 4.2e-05
+      }
+    },
+    "FalsePairs": {
+      "recomputed": {
+        "delta": -51.7531,
+        "lo": -120.7659,
+        "hi": 19.6823,
+        "sig": false,
+        "boot_std": 36.1483
+      },
+      "reference": {
+        "delta": -51.7531,
+        "lo": -120.7659,
+        "hi": 19.6823
+      },
+      "abs_diff": {
+        "delta": 1.4e-05,
+        "lo": 5e-06,
+        "hi": 4.7e-05
+      }
+    }
+  }
+}

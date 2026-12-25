@@ -1,0 +1,12 @@
+{
+  "arm": "mean",
+  "files": {
+    "s1.pt": "eafe34aefd8dc13c6dab4a7eff6e8ccf76b6587ba95e41117197e8dad4bfec7c",
+    "s1_valid.npz": "38826e7e6d9c4ad4351d1a23ebd0a47d9625b5841999582b6dc8bf14db2d9538",
+    "s2.pt": "37bd3dcb2d458fb95136f0ae70f18e92ee34bfcb6727b9038add14c926634437",
+    "s2_valid.npz": "ee9e12aa520678df5bd95c73ec057e55eaadaf2cb6aa76352ff440f484b649d2",
+    "s3.pt": "f1c454b1f4f06470e4c2218bc5aa684dda6aeadff7717e0be9de8d3c6a2d39a4",
+    "s3_valid.npz": "a563ccf009247b442120100ff0a0968920a6ca376ec0f15bb9a590975d09ffbf"
+  },
+  "timestamp": "2026-12-24 23:05:42"
+}

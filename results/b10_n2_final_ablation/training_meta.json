@@ -1,0 +1,446 @@
+{
+  "MOSEI_U::H1": {
+    "proto": "MOSEI_U",
+    "arm": "H1",
+    "spec": {
+      "zero_hist": true,
+      "use_diff": false,
+      "keep_diff_when_zero": false,
+      "random_past": false
+    },
+    "params": 182098,
+    "elapsed_sec": 44.06,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 19,
+        "val_obj": 0.610862,
+        "params": 182098
+      },
+      {
+        "seed": 2,
+        "best_ep": 19,
+        "val_obj": 0.611013,
+        "params": 182098
+      },
+      {
+        "seed": 3,
+        "best_ep": 19,
+        "val_obj": 0.609376,
+        "params": 182098
+      }
+    ]
+  },
+  "MOSEI_U::H2": {
+    "proto": "MOSEI_U",
+    "arm": "H2",
+    "spec": {
+      "zero_hist": true,
+      "use_diff": true,
+      "keep_diff_when_zero": true,
+      "random_past": false
+    },
+    "params": 182098,
+    "elapsed_sec": 43.72,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 19,
+        "val_obj": 0.610972,
+        "params": 182098
+      },
+      {
+        "seed": 2,
+        "best_ep": 19,
+        "val_obj": 0.611073,
+        "params": 182098
+      },
+      {
+        "seed": 3,
+        "best_ep": 19,
+        "val_obj": 0.609329,
+        "params": 182098
+      }
+    ]
+  },
+  "MOSEI_U::H3": {
+    "proto": "MOSEI_U",
+    "arm": "H3",
+    "spec": {
+      "zero_hist": false,
+      "use_diff": false,
+      "keep_diff_when_zero": false,
+      "random_past": false
+    },
+    "params": 182098,
+    "elapsed_sec": 59.72,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 19,
+        "val_obj": 0.609179,
+        "params": 182098
+      },
+      {
+        "seed": 2,
+        "best_ep": 11,
+        "val_obj": 0.608107,
+        "params": 182098
+      },
+      {
+        "seed": 3,
+        "best_ep": 19,
+        "val_obj": 0.608971,
+        "params": 182098
+      }
+    ]
+  },
+  "MOSEI_U::H4": {
+    "proto": "MOSEI_U",
+    "arm": "H4",
+    "spec": {
+      "zero_hist": false,
+      "use_diff": true,
+      "keep_diff_when_zero": false,
+      "random_past": true
+    },
+    "params": 182098,
+    "elapsed_sec": 53.78,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 12,
+        "val_obj": 0.610051,
+        "params": 182098
+      },
+      {
+        "seed": 2,
+        "best_ep": 11,
+        "val_obj": 0.609048,
+        "params": 182098
+      },
+      {
+        "seed": 3,
+        "best_ep": 19,
+        "val_obj": 0.611287,
+        "params": 182098
+      }
+    ]
+  },
+  "MOSEI_A::H1": {
+    "proto": "MOSEI_A",
+    "arm": "H1",
+    "spec": {
+      "zero_hist": true,
+      "use_diff": false,
+      "keep_diff_when_zero": false,
+      "random_past": false
+    },
+    "params": 182098,
+    "elapsed_sec": 39.98,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 12,
+        "val_obj": 0.613836,
+        "params": 182098
+      },
+      {
+        "seed": 2,
+        "best_ep": 7,
+        "val_obj": 0.613861,
+        "params": 182098
+      },
+      {
+        "seed": 3,
+        "best_ep": 19,
+        "val_obj": 0.613068,
+        "params": 182098
+      }
+    ]
+  },
+  "MOSEI_A::H2": {
+    "proto": "MOSEI_A",
+    "arm": "H2",
+    "spec": {
+      "zero_hist": true,
+      "use_diff": true,
+      "keep_diff_when_zero": true,
+      "random_past": false
+    },
+    "params": 182098,
+    "elapsed_sec": 42.14,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 12,
+        "val_obj": 0.613878,
+        "params": 182098
+      },
+      {
+        "seed": 2,
+        "best_ep": 7,
+        "val_obj": 0.613913,
+        "params": 182098
+      },
+      {
+        "seed": 3,
+        "best_ep": 19,
+        "val_obj": 0.613322,
+        "params": 182098
+      }
+    ]
+  },
+  "MOSEI_A::H3": {
+    "proto": "MOSEI_A",
+    "arm": "H3",
+    "spec": {
+      "zero_hist": false,
+      "use_diff": false,
+      "keep_diff_when_zero": false,
+      "random_past": false
+    },
+    "params": 182098,
+    "elapsed_sec": 53.28,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 19,
+        "val_obj": 0.612451,
+        "params": 182098
+      },
+      {
+        "seed": 2,
+        "best_ep": 11,
+        "val_obj": 0.61253,
+        "params": 182098
+      },
+      {
+        "seed": 3,
+        "best_ep": 19,
+        "val_obj": 0.611887,
+        "params": 182098
+      }
+    ]
+  },
+  "MOSEI_A::H4": {
+    "proto": "MOSEI_A",
+    "arm": "H4",
+    "spec": {
+      "zero_hist": false,
+      "use_diff": true,
+      "keep_diff_when_zero": false,
+      "random_past": true
+    },
+    "params": 182098,
+    "elapsed_sec": 52.9,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 12,
+        "val_obj": 0.61304,
+        "params": 182098
+      },
+      {
+        "seed": 2,
+        "best_ep": 8,
+        "val_obj": 0.61157,
+        "params": 182098
+      },
+      {
+        "seed": 3,
+        "best_ep": 20,
+        "val_obj": 0.612976,
+        "params": 182098
+      }
+    ]
+  },
+  "M3ED::H1": {
+    "proto": "M3ED",
+    "arm": "H1",
+    "spec": {
+      "zero_hist": true,
+      "use_diff": false,
+      "keep_diff_when_zero": false,
+      "random_past": false
+    },
+    "params": 343317,
+    "elapsed_sec": 40.83,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 8,
+        "val_obj": 0.386579,
+        "params": 343317
+      },
+      {
+        "seed": 2,
+        "best_ep": 7,
+        "val_obj": 0.386845,
+        "params": 343317
+      },
+      {
+        "seed": 3,
+        "best_ep": 6,
+        "val_obj": 0.386955,
+        "params": 343317
+      }
+    ]
+  },
+  "M3ED::H2": {
+    "proto": "M3ED",
+    "arm": "H2",
+    "spec": {
+      "zero_hist": true,
+      "use_diff": true,
+      "keep_diff_when_zero": true,
+      "random_past": false
+    },
+    "params": 343317,
+    "elapsed_sec": 46.95,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 8,
+        "val_obj": 0.386571,
+        "params": 343317
+      },
+      {
+        "seed": 2,
+        "best_ep": 7,
+        "val_obj": 0.386696,
+        "params": 343317
+      },
+      {
+        "seed": 3,
+        "best_ep": 6,
+        "val_obj": 0.38696,
+        "params": 343317
+      }
+    ]
+  },
+  "M3ED::H3": {
+    "proto": "M3ED",
+    "arm": "H3",
+    "spec": {
+      "zero_hist": false,
+      "use_diff": false,
+      "keep_diff_when_zero": false,
+      "random_past": false
+    },
+    "params": 343317,
+    "elapsed_sec": 61.15,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 8,
+        "val_obj": 0.378407,
+        "params": 343317
+      },
+      {
+        "seed": 2,
+        "best_ep": 7,
+        "val_obj": 0.377761,
+        "params": 343317
+      },
+      {
+        "seed": 3,
+        "best_ep": 6,
+        "val_obj": 0.381653,
+        "params": 343317
+      }
+    ]
+  },
+  "M3ED::H4": {
+    "proto": "M3ED",
+    "arm": "H4",
+    "spec": {
+      "zero_hist": false,
+      "use_diff": true,
+      "keep_diff_when_zero": false,
+      "random_past": true
+    },
+    "params": 343317,
+    "elapsed_sec": 63.19,
+    "leak_max_diff": {
+      "seed_1": 0.0,
+      "seed_2": 0.0,
+      "seed_3": 0.0
+    },
+    "seeds": [
+      {
+        "seed": 1,
+        "best_ep": 4,
+        "val_obj": 0.383237,
+        "params": 343317
+      },
+      {
+        "seed": 2,
+        "best_ep": 7,
+        "val_obj": 0.381972,
+        "params": 343317
+      },
+      {
+        "seed": 3,
+        "best_ep": 6,
+        "val_obj": 0.385542,
+        "params": 343317
+      }
+    ]
+  }
+}

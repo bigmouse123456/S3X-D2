@@ -1,0 +1,14 @@
+item,scope,has_weights,has_train_cfg,has_valid_preds,has_test_preds,can_direct_reuse,needs_offline_replay,needs_retrain,notes
+C0_backbone,9 cells,True,True,True,True,True,False,False,Frozen backbone C0 valid/test predictions reused from s3x_all_matrix_audit/nine & paper_final_9cell.
+M1_S3X_core_knn,9 cells,True,True,True,True,True,False,False,Frozen M1 (CCA+Linear+kNN) valid/test predictions reused directly; ZERO M1 retraining.
+P0_D2_formal,9 cells,True,True,True,True,True,False,False,Historical formal method P0+D2 kept untouched as reference.
+B1_BCE,3 protos x 3 seeds,True,True,True,True,True,False,False,Phase 2 SharedRaw BCE (M3ED from P1_SharedRaw); weights+valid+test reused.
+B4_MultiRank,3 protos x 3 seeds,True,True,True,True,True,False,False,Phase 2 SharedRaw BCE+0.1*MultiRank; weights+valid+test reused.
+B9_PairCount,3 protos x 3 seeds,True,True,True,False,True,False,False,Phase 3 SharedRaw BCE+0.1*PairCount; validation-only per Phase 3 lock (NO test eval).
+B10_H0_Full,3 protos x 3 seeds,True,True,True,True,True,False,False,Phase 3 SharedRaw BCE+0.1*MultiRank+0.1*PairCount; weights+valid+test reused directly.
+B10_N2_and_N5,9 cells,True,True,True,True,True,True,False,Reused B10 probs + locked Native-K N2/N5 alphas from b10_native_calibration; offline verified.
+A6_C0_B10_N2_true,9 cells,True,True,True,True,False,True,False,Independent validation refit of C0+B10 fusion w and Native-K N2 alpha (ZERO M1/kNN; NOT C0+B10+R3).
+H1_Legacy_ZeroHistory,3 protos x 3 seeds,False,True,False,False,False,False,True,"zero_hist=True, use_diff=False (delta=0.5*mlp_out); 3 protos x 3 seeds new M2 weights."
+H2_ZeroContent_Diff,3 protos x 3 seeds,False,True,False,False,False,False,True,"zero_hist=True, use_diff=True, keep_diff_when_zero=True (delta=-s_curr+0.5*mlp_out); 9 new weights."
+H3_RealHistory_NoDiff,3 protos x 3 seeds,False,True,False,False,False,False,True,"zero_hist=False, use_diff=False (real h_past/s_past, no s_past-s_curr); 9 new weights."
+H4_RandomPast_Diff,3 protos x 3 seeds,False,True,False,False,False,False,True,"zero_hist=False, use_diff=True with strictly legal same-group past random neighbors; 9 new weights."

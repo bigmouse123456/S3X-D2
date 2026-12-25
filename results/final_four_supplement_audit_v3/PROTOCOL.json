@@ -1,0 +1,57 @@
+{
+  "experiment_name": "final_four_supplement_audit",
+  "study_nature": "retrospective_exploratory_verification_on_reused_benchmarks",
+  "frozen_main_method": "OrigM1 + SharedRaw_B10_M2 + scalar_w0 + C4_srr15_M3",
+  "m3_formula": {
+    "gamma": 0.5,
+    "beta": 0.1,
+    "rr": 0.15,
+    "threshold": 0.25,
+    "source": "final_unified_c4srr15_ablation/stageA_valid_cv_and_lock.py::apply_c4_srr"
+  },
+  "bootstrap": {
+    "n_resamples": 2000,
+    "seed": 126,
+    "mosei_group": "video_id",
+    "m3ed_group": "drama_id",
+    "index_slice": "boot_vector[1:]",
+    "point_estimate": "boot_vector[0]",
+    "p_value_rule": "finite_sample_two_sided_never_zero"
+  },
+  "holm_families": {
+    "Family_A_Standalone_B10": {
+      "group": "ALL_9",
+      "contrasts": ["S6_vs_S3", "S6_vs_S5", "S6_vs_S4", "S4_vs_S2", "S3_vs_S2", "S6_vs_S0", "S6_vs_S8"],
+      "metrics": ["Micro", "Macro", "mAP", "Multi", "TruePairs", "FalsePairs"]
+    },
+    "Family_B_B10_Budget": {
+      "group": "ALL_9",
+      "contrasts": ["T0_vs_T1", "T0_vs_T2", "T0_vs_T3", "T0_vs_T4", "T0_vs_T5", "T0_vs_T6", "T0_vs_T7", "T0_vs_T8"],
+      "metrics": ["Micro", "Macro", "mAP", "Multi", "TruePairs", "FalsePairs"]
+    },
+    "Family_C_M1_Mechanism": {
+      "cells": ["mosei768_unaligned_tailor", "mosei768_unaligned_lddu", "mosei768_aligned_tailor", "m3ed_tailor"],
+      "tier": "Tier3_B10_C4_srr15",
+      "contrasts": ["R3_vs_R1", "R3_vs_R2", "R5_vs_R3", "R5_vs_R0", "R5_vs_R4"],
+      "metrics": ["Micro", "Macro", "mAP", "Multi", "TruePairs", "FalsePairs"]
+    },
+    "Family_D_MERP3_Transfer": {
+      "group": "MERP_3",
+      "contrasts": ["E4_vs_E0", "E4_vs_E2", "E4_vs_E3", "E4_vs_E5"],
+      "metrics": ["Micro", "Macro", "mAP", "Multi", "TruePairs", "FalsePairs"]
+    },
+    "Family_E_RAMer3_Transfer": {
+      "group": "RAMer_3",
+      "contrasts": ["E4_vs_E0", "E4_vs_E2", "E4_vs_E3", "E4_vs_E5"],
+      "metrics": ["Micro", "Macro", "mAP", "Multi", "TruePairs", "FalsePairs"]
+    }
+  },
+  "metrics_definitions": {
+    "Micro_Macro": "per-(seed, condition) equal-weighted mean",
+    "mAP_fused": "per-(seed, condition) macro AP on continuous fused probability",
+    "mAP_cal": "per-(seed, condition) macro AP on sigmoid(s_i - 0.15*prior), reported separately",
+    "Multi": "sample-averaged 2*TP/(K_pred+K_true)*100 on samples with K_true>=2",
+    "PairPrec_mean_sc": "mean over (seed, cond) of 100*TP/(TP+FP)",
+    "PairPrec_ratio": "100*mean(TP)/(mean(TP)+mean(FP))"
+  }
+}

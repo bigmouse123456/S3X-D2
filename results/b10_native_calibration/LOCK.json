@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-24 13:17:34",
+  "type": "b10_native_calibration_pre_test_lock",
+  "n_files": 10,
+  "files": {
+    "dep::s3x_all_matrix/core.py": "0b4894fe17b790c9940510cf38f2a5be0be802047114a480c9c4a3179fb8a295",
+    "dep::s3x_all_matrix_audit/stats.py": "f45338aec6d96ab95b197b68bd7a2c023b352dea393d64ad6e656c53b39e5adb",
+    "dep::m2_sharedraw_phase3/calibration_configs.json": "a5a9b806e54ca36f12eebabf7600a7c726d39fb4033bb723677bf8e12c340aef",
+    "dep::b10_decoder_compatibility/valid_configs.json": "bfd9c5bb658f01dc6a085d9a3fa52b7b53557c0cf9d9c720040f70e958a8cd1c",
+    "PLAN.md": "8df842081d9803fd1c643743464829d2901310a850180eefca9b6997199904ef",
+    "PROTOCOL.json": "207ea5962398d40cadc553da83c7f053358fdaa94343964b11251fb1406dc07d",
+    "postrerank_budget_configs.json": "719372d28fcb28f2e22d1c8e6cb28f46d404cf8135f4c02eb478a16bbf1c6ca4",
+    "stageA_valid_and_lock.py": "2e7722b21c1c576e3f3c2396bdf72c7d12e422838cbf098c46858908d21d77eb",
+    "stageB_locked_test.py": "72baa4f6568b039a86c435f45db29ca7d98ecd0fe13a506eeb0486a8ae763a6a",
+    "validation_selection.json": "1774391015afb34ad97779acd1f636681bb6219bbc04ea2ca71b59deee27a729"
+  }
+}
