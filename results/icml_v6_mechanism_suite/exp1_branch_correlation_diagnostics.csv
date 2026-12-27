@@ -1,0 +1,17 @@
+scope,branch,pearson_r,logit_pearson_r,pred_disagreement_pct,error_overlap_jaccard_pct,fp_overlap_jaccard_pct
+mosei768_unaligned_carat,DSER_Decoupled_M2,0.8743,0.8554,13.13,57.083,52.941
+mosei768_unaligned_carat,Early_Fusion,0.9123,0.8927,11.307,61.896,58.276
+mosei768_unaligned_carat,Serial_Recovery,0.949,0.9438,7.883,71.878,68.859
+mosei768_unaligned_carat,Joint_Attention,0.9165,0.8973,10.643,63.663,59.974
+mosei768_aligned_tailor,DSER_Decoupled_M2,0.8708,0.8499,13.423,57.183,53.206
+mosei768_aligned_tailor,Early_Fusion,0.8834,0.8633,13.152,57.967,54.416
+mosei768_aligned_tailor,Serial_Recovery,0.9668,0.9447,6.224,77.85,75.381
+mosei768_aligned_tailor,Joint_Attention,0.9036,0.8839,11.666,62.193,58.702
+m3ed_tailor,DSER_Decoupled_M2,0.8579,0.8847,9.853,56.702,51.755
+m3ed_tailor,Early_Fusion,0.9169,0.9274,7.379,65.757,61.815
+m3ed_tailor,Serial_Recovery,0.9374,0.9524,6.08,70.418,66.343
+m3ed_tailor,Joint_Attention,0.9129,0.9274,7.306,65.613,61.096
+MEAN_3CELL,DSER_Decoupled_M2,0.8677,0.8633,12.1353,56.9893,52.634
+MEAN_3CELL,Early_Fusion,0.9042,0.8945,10.6127,61.8733,58.169
+MEAN_3CELL,Serial_Recovery,0.9511,0.947,6.729,73.382,70.1943
+MEAN_3CELL,Joint_Attention,0.911,0.9029,9.8717,63.823,59.924
