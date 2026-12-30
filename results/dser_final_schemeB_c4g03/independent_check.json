@@ -1,0 +1,22 @@
+{
+  "b10_n2_reproduced_all9": {
+    "Micro": 53.59921936772413,
+    "Macro": 35.314234869887,
+    "mAP": 37.4059519311195,
+    "Multi": 51.57758464406924,
+    "TruePairs": 584.2222222222222,
+    "FalsePairs": 3784.3148148148152
+  },
+  "b10_n2_archived_ref": {
+    "Micro": 53.599219,
+    "Macro": 35.314235,
+    "mAP": 37.405952,
+    "Multi": 51.577585,
+    "TruePairs": 584.222222,
+    "FalsePairs": 3784.314815
+  },
+  "b10_n2_max_abs_err": 3.6772413380958824e-07,
+  "pass_repro_check": true,
+  "bootstrap_resamples": 20000,
+  "elapsed_sec": 76.22
+}
